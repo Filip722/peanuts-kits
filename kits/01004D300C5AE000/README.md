@@ -134,6 +134,12 @@ Not run yet: Fill on a screen wider than 16:9, the HUD at 8:7, the menus and the
 
 ## Android
 
+### Mission notice crash while loading Downtown Grassland (1.1.0)
+
+The mission notice checks whether the scene transition effect is visible. The game used to start the UI and base system jobs together. If the UI won the race it read an empty effects manager and faulted at `main+0x6da824`. On an AYN Thor, holding the assignment for 300 ms reproduced the script position and null read from [Peanuts Native #2597](https://github.com/igawa6/peanuts-native/issues/2597).
+
+With [default RomFS overlays](https://github.com/igawa6/peanuts-native/pull/3664), Prepare moves the manager's creation and assignment before the jobs start. The same delay then left a live manager for the notice. With the ordinary main on Turnip 27.0.0-R2, the Warp Star after Wild Edge and the first Waddle Dee loaded the next outdoor area at 30 fps. The Mac Continue crash above has no matching script trace yet.
+
 - 2026-11-13, AYN Thor (Adreno 740), Turnip (PurpleVK 26.3.0): plays at 30 fps (GPU about 10 ms a frame), App 3.0 GiB, from Continue through Point of Arrival and the supermarket door.
 - **Resolved: crashes while loading an area.** The game overwrites hundreds of MiB of write-protected texture storage in its 1.4 GiB pool (`0x40377ec000+0x5aa00000`, placed in 16 MiB parts) when it loads an area; made writable page by page, that passed `vm.max_map_count` ([Write faults made writable page by page split GPU memory past vm.max_map_count](../../peanuts-docs/reference/memory.md#write-faults-made-writable-page-by-page-split-gpu-memory-past-vmmax_map_count-android)).
 - **Resolved: stutters at two spots of the first walk.** [Joining contiguous placed segments holds frames at the same spots](../../peanuts-docs/reference/memory.md#joining-contiguous-placed-segments-holds-frames-at-the-same-spots-android).

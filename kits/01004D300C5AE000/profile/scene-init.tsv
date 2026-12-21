@@ -1,0 +1,9 @@
+# Scn.Step.Modules (1.1.0). Run the Sfx.Manager constructor and assignment at the start of
+# Initialize, before it dispatches InitializeBaseSystem, InitializeInfo and InitializeDecor.
+# Both methods have the same receiver and reference table. The InitializeBaseSystem header moves with its entry point.
+file	basil/Scn.bin	20955982	02baaecd0e7ed90fe549a675ad0d16afb072e6a99a0ea9848557450a5f720c49	20955982	e14f5aa3ef786d0dd4cbdb820c9d46c509bf55e5613c8224d2f6de17be74c045
+# The method table entry and code offset advance by 20 bytes. Initialize needs slots 16 and 17.
+0x663bc	58	6c
+0x66978	0b	12
+0x66c70	70	84
+move	0x66d80	0x14	0x6698c
