@@ -1,0 +1,35 @@
+format	1
+# Mario vs. Donkey Kong 1.0.1 runs one simulation tick per update. At present interval two,
+# request the framework's second update on both paths where it samples the game's request.
+# Leave the request itself alone. w10 and the condition flags are dead at both loads.
+step_site	43ae51ee9766867da5f1272ca0d3d8a6	0x64c114	69625139
+step_label	43ae51ee9766867da5f1272ca0d3d8a6	enter
+step_word	43ae51ee9766867da5f1272ca0d3d8a6	39516269	ldrb w9, [x19, #0x458] (original request)
+step_word	43ae51ee9766867da5f1272ca0d3d8a6	b940880a	ldr w10, [x0, #0x88] (present interval)
+step_word	43ae51ee9766867da5f1272ca0d3d8a6	7100095f	cmp w10, #2
+step_word	43ae51ee9766867da5f1272ca0d3d8a6	1a9f17ea	cset w10, eq
+step_word	43ae51ee9766867da5f1272ca0d3d8a6	2a0a0129	orr w9, w9, w10
+step_b	43ae51ee9766867da5f1272ca0d3d8a6	0x64c118	resume
+step_put	43ae51ee9766867da5f1272ca0d3d8a6	0x64c114	b:enter	start the extra simulation update at present interval two
+step_site	43ae51ee9766867da5f1272ca0d3d8a6	0x64c140	68625139
+step_label	43ae51ee9766867da5f1272ca0d3d8a6	keep
+step_word	43ae51ee9766867da5f1272ca0d3d8a6	39516268	ldrb w8, [x19, #0x458] (original request)
+step_word	43ae51ee9766867da5f1272ca0d3d8a6	b940880a	ldr w10, [x0, #0x88] (present interval)
+step_word	43ae51ee9766867da5f1272ca0d3d8a6	7100095f	cmp w10, #2
+step_word	43ae51ee9766867da5f1272ca0d3d8a6	1a9f17ea	cset w10, eq
+step_word	43ae51ee9766867da5f1272ca0d3d8a6	2a0a0108	orr w8, w8, w10
+step_b	43ae51ee9766867da5f1272ca0d3d8a6	0x64c144	resume
+step_put	43ae51ee9766867da5f1272ca0d3d8a6	0x64c140	b:keep	keep the extra simulation update at present interval two
+# At phase one only the first tick has finished. Its short time would count toward interval one
+# even under continuous load. Use the controller's no-sample path for that phase only.
+step_site	43ae51ee9766867da5f1272ca0d3d8a6	0x4882b4	288c40f9
+step_label	43ae51ee9766867da5f1272ca0d3d8a6	sample
+step_word	43ae51ee9766867da5f1272ca0d3d8a6	3948882a	ldrb w10, [x1, #0x222] (framework phase)
+step_word	43ae51ee9766867da5f1272ca0d3d8a6	1200054a	and w10, w10, #3
+step_word	43ae51ee9766867da5f1272ca0d3d8a6	7100055f	cmp w10, #1
+step_word	43ae51ee9766867da5f1272ca0d3d8a6	f9408c28	ldr x8, [x1, #0x118] (original elapsed ticks)
+step_word	43ae51ee9766867da5f1272ca0d3d8a6	9a8803e8	csel x8, xzr, x8, eq
+step_b	43ae51ee9766867da5f1272ca0d3d8a6	0x4882b8	resume
+step_put	43ae51ee9766867da5f1272ca0d3d8a6	0x4882b4	b:sample	measure the cost of the whole pair when choosing the next interval
+cut	43ae51ee9766867da5f1272ca0d3d8a6	0x4388b0	01102c1e	e103271e	fmov s1, wzr (pair both updates before the present wait)
+binding	what=second simulation update at present interval two	now=build	goal=game	purpose=frame rate	why=the game advances one tick per update even at 30 fps	blocked=the update and interval controller sites are specific to this build

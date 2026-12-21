@@ -69,6 +69,12 @@ General host changes first needed here; each applies to every game:
 
 - **Android (1.0.1, `v65536`):** playable at locked 60 fps with sound, cutscenes, and 0 `[RED]` log lines on Turnip Duo v5.1. All 12,691 shaders translate and validate (`spirv-val --target-env vulkan1.3`, 14,697 modules). The targeted shader split uses 646 of 3,162 RomFS files ([shader_files.tsv](shader_files.tsv)): 2.02 s targeted vs 4.87 s full scan on a PC, tables byte-identical to the profile.
 
+### The countdown ran at half speed at 30 fps (1.0.1)
+
+The game can ask for one presentation every two refreshes and still update only once. In Classic 1-1 the countdown then lost 15 seconds in 30 seconds on the clock. The kit asks the framework to run both updates in the same frame and checks the frame cost once the pair is complete. Counting the first update alone made the game alternate between 30 and 60 fps. Waiting half a frame between updates kept it at 30 after the load ended.
+
+On an AYN Thor (Android 13, Adreno 740), adding 18 ms to the first submission of each frame in a test build let the game choose 30 fps. In 30 real seconds the countdown went from 108 to 78 with Turnip 27.0.0-R2 and from 110 to 80 with the system driver. Both returned to 60 fps when the delay ended. The kit contains no delay. [Peanuts Native #2623](https://github.com/igawa6/peanuts-native/issues/2623) covers the report on the Galaxy A52s.
+
 ## Tested on
 
 - **Moorechip Retroid Pocket Duo** (Adreno 722, 8 GB RAM, Android 16 / SDK 36), Turnip Duo v5.1 (`Mesa 27.0.0-devel`, `git-74920caaa0`), `peanuts-native-0.1.11-dev` (`052a0d193e19`): 1.0.1 (`v65536`, `main=43ae51ee9766867d`), opening cutscene through title and gameplay, 7,788 frames counted (17 dropped), 60.0 / 60.2 / 63.4 fps (min / median / max), frame time p50 16.60 / 16.61 / 16.63 ms, p95 16.84 / 16.98 / 20.20 ms, memory footprint 620 / 1,011 / 1,176 MiB, 0 `[RED]` lines, 284 prewarm pipeline keys recorded.
