@@ -40,6 +40,8 @@ shader_versions	v1114112 v786432
 # ---- Files ----
 modules	main subsdk0 sdk
 romfs_marker	Pack/Bootup_Graphics.pack
+# BOTW 1.9.0. Correct the resource budget for the statue at East Gerudo Ruins (README, Memory).
+variant_romfs	default	statue-heap.tsv	cd57b23fa4bbad65803d9788c01821ee
 zip_store	.sstera:.sbactorpack:.bfstm:.sbfres:.sbmaptex:.bars:.sbitemico:.shknm2:.shktmrb:.sbeventpack:.pack:.sblwp:.sstats:.shksc:.smubin:.ssarc:.sesetlist:.webm:.jpg:.metallib
 
 # ---- Memory ----
