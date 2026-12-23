@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.3.0	2026-12-23	0.2.3
+new	Keep the Satchel slots and HUD in proportion when filling a wide screen in 1.1.1.	Filip722
 version	1.2.4	2026-12-23	0.2.3
 fixed	Restore normal throws, controls, dialogue and battle timing at 60 fps in 1.1.1.	Filip722
 version	1.2.3	2026-12-20	0.2.3
