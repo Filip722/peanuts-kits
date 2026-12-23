@@ -1,0 +1,41 @@
+format = "pnk/1"
+id = "peanuts/01007c6012cc8000"
+title_id = "01007C6012CC8000"
+name = "Minecraft Legends"
+version = "1.0.0"
+released = "2026-12-23"
+authors = ["Filip722"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007C6012CC8000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01007C6012CC8000"
+engine = "custom"
+romfs_marker = "resource_packs/badger/sounds/banks/nx/core_units_bank.assets.bank"
+
+[builds."1.18.11153.0"]
+main = "70cfe9de82f563656dbee48116c985b5"
+sdk = "2aef2cffb104ee7c9e212fd2f4c731e9"
+status = "untested"
+shaders = "base"
+
+[builds."1.18.19068.0"]
+main = "1269c1762052808d3f51637fcc614435"
+sdk = "2aef2cffb104ee7c9e212fd2f4c731e9"
+status = "experimental"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
