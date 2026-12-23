@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/010080b00ad66000"
+title_id = "010080B00AD66000"
+name = "Undertale"
+version = "1.0.0"
+released = "2026-12-23"
+authors = ["Filip722"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010080B00AD66000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "010080B00AD66000"
+engine = "custom"
+romfs_marker = "game.win"
+
+[builds."1.11"]
+main = "24db41fcd513d080b4a3bfe4a0e46cf3"
+sdk = "d95547528dcd684e2813ec83d338a472"
+status = "experimental"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
