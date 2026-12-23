@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/0100ea80032ea000"
+title_id = "0100EA80032EA000"
+name = "New Super Mario Bros. U Deluxe"
+version = "1.0.0"
+released = "2026-12-23"
+authors = ["Filip722"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100EA80032EA000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "0100EA80032EA000"
+engine = "custom"
+romfs_marker = "System/RegionLangMask.txt"
+
+[builds."1.0.2"]
+main = "aee6dccc06d9c05b42061e2019123a61"
+sdk = "f0d9307b48e4e8f147a40e44a9cbc555"
+status = "experimental"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
