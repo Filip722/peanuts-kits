@@ -10,8 +10,8 @@
 
 <!-- badges:start -->
 <p align="center">
-  <img alt="games" src="https://img.shields.io/badge/games-198-1E5B3A">
-  <img alt="coming next" src="https://img.shields.io/badge/coming_next-84-F2B705">
+  <img alt="games" src="https://img.shields.io/badge/games-202-1E5B3A">
+  <img alt="coming next" src="https://img.shields.io/badge/coming_next-92-F2B705">
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--only-blue">
 </p>
 <!-- badges:end -->
@@ -38,8 +38,11 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 
 ## Supported games
 
+> [!IMPORTANT]
+> This list is for Peanuts Native **0.2.3 or newer**. An older version plays only the games it came with, so it can call a game from this list "not supported".
+
 <!-- games:start -->
-198 games have a kit. Game update is the version of the game the kit is made for, Kit the kit's own version, Companion whether the game has a companion for the second screen, and Brought by who brought it to Peanuts Native.
+202 games have a kit. Game update is the version of the game the kit is made for, Kit the kit's own version, Companion whether the game has a companion for the second screen, and Brought by who brought it to Peanuts Native.
 
 | Game | Title ID | Game update | Kit | Companion | Brought by |
 |---|---|---|---|---|---|
@@ -68,6 +71,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Captain Tsubasa: Rise of New Champions | `0100EAE010560000` | 1048576 | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100EAE010560000) | No |  |
 | Castlevania: Belmont's Curse | `0100BA4026E94000` | 1.1.0 | [1.2.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100BA4026E94000) | Yes |  |
 | Chained Echoes | `0100C510166F0000` | 1.41 | [1.1.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100C510166F0000) | Yes |  |
+| Constance | `010030B01DC52000` | 1.1.2.18259 | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010030B01DC52000) | No | <a href="https://github.com/marcinsz89"><img src="https://img.shields.io/badge/marcinsz89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="marcinsz89"></a> |
 | Crash Bandicoot 4: It's About Time | `010073401175E000` | 1.2 | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010073401175E000) | No | <a href="https://github.com/aaron4567891-prog"><img src="https://img.shields.io/badge/aaron4567891--prog-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="aaron4567891-prog"></a> |
 | Crash Bandicoot N. Sane Trilogy | `0100D1B006744000` | 1.0.0 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100D1B006744000) | No | <a href="https://github.com/Sed-El"><img src="https://img.shields.io/badge/Sed--El-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Sed-El"></a> |
 | Crash Team Racing Nitro-Fueled | `0100F9F00C696000` | 1.0.15 | [1.1.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100F9F00C696000) | Yes |  |
@@ -144,6 +148,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Monster Hunter Rise | `0100B04011742000` | 16.0.2 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100B04011742000) | No | <a href="https://github.com/bombastompa"><img src="https://img.shields.io/badge/bombastompa-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="bombastompa"></a> <a href="https://github.com/stiben7"><img src="https://img.shields.io/badge/stiben7-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="stiben7"></a> |
 | Monster Hunter Stories 2: Wings of Ruin | `0100E21011446000` | 1.5.2, 1.6.1 | [1.1.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E21011446000) | No | <a href="https://github.com/Alliance-Sky"><img src="https://img.shields.io/badge/Alliance--Sky-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Alliance-Sky"></a> |
 | Monster Sanctuary | `0100A0F00DA68000` | 2.1.0 | [1.1.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100A0F00DA68000) | Yes |  |
+| Moomin: Midsummer Madness | `010009E0263CA000` | 1.0.4 | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010009E0263CA000) | No | <a href="https://github.com/marcinsz89"><img src="https://img.shields.io/badge/marcinsz89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="marcinsz89"></a> |
 | MotoGP 25 | `01006C7021024000` | 1.0.4 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01006C7021024000) | No | <a href="https://github.com/ridhanwara"><img src="https://img.shields.io/badge/ridhanwara-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ridhanwara"></a> |
 | My Time at Sandrock | `0100B63016916000` | 1.4.2.0 | [1.1.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100B63016916000) | Yes |  |
 | NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS | `01005A20190A6000` | 1.70 | [1.1.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005A20190A6000) | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
@@ -165,16 +170,16 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Pepper Grinder | `0100B98019068000` | 1.0.4 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100B98019068000) | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
 | Persona 4 Golden | `010062B01525C000` | 1.0.2 | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010062B01525C000) | No | <a href="https://github.com/Alliance-Sky"><img src="https://img.shields.io/badge/Alliance--Sky-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Alliance-Sky"></a> |
 | Persona 5 Royal | `01005CA01580E000` | 1.0.2 | [1.3.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005CA01580E000) | Yes |  |
-| PICROSS S | `0100BA0003EEA000` | 1.6.2 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100BA0003EEA000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
-| PICROSS S GENESIS & Master System edition | `010089701567A000` | 1.1.0 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010089701567A000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
-| PICROSS S2 | `0100C9600A88E000` | 1.5.3 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100C9600A88E000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
-| PICROSS S3 | `010079200D330000` | 1.5.3 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010079200D330000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
-| PICROSS S4 | `0100C250115DC000` | 1.4.2 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100C250115DC000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
-| PICROSS S5 | `0100AC30133EC000` | 1.3.2 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100AC30133EC000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
-| PICROSS S6 | `010025901432A000` | 1.3.0 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010025901432A000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
-| PICROSS S7 | `01009B2016104000` | 1.2.0 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01009B2016104000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
-| PICROSS S8 | `01002CE017D26000` | 1.0.0 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01002CE017D26000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
-| PICROSS S9 | `010021A0197BA000` | 1.0.0 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010021A0197BA000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
+| PICROSS S | `0100BA0003EEA000` | 1.6.2 | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100BA0003EEA000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
+| PICROSS S GENESIS & Master System edition | `010089701567A000` | 1.1.0 | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010089701567A000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
+| PICROSS S2 | `0100C9600A88E000` | 1.5.3 | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100C9600A88E000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
+| PICROSS S3 | `010079200D330000` | 1.5.3 | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010079200D330000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
+| PICROSS S4 | `0100C250115DC000` | 1.4.2 | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100C250115DC000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
+| PICROSS S5 | `0100AC30133EC000` | 1.3.2 | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100AC30133EC000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
+| PICROSS S6 | `010025901432A000` | 1.3.0 | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010025901432A000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
+| PICROSS S7 | `01009B2016104000` | 1.2.0 | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01009B2016104000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
+| PICROSS S8 | `01002CE017D26000` | 1.0.0 | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01002CE017D26000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
+| PICROSS S9 | `010021A0197BA000` | 1.0.0 | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010021A0197BA000) | No | <a href="https://github.com/zeedif"><img src="https://img.shields.io/badge/zeedif-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zeedif"></a> |
 | Pokémon Brilliant Diamond | `0100000011D90000` | 1.3.0 | [1.3.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100000011D90000) | Yes |  |
 | Pokémon Legends: Arceus | `01001F5010DFA000` | 1.1.1 | [1.2.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01001F5010DFA000) | Yes |  |
 | Pokémon Legends: Z-A | `0100F43008C44000` | 2.0.2 | [1.1.5](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100F43008C44000) | Yes |  |
@@ -217,11 +222,12 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | The Hundred Line -Last Defense Academy- | `010093C0215B4000` | 1.2.1 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010093C0215B4000) | No | <a href="https://github.com/buinghia98"><img src="https://img.shields.io/badge/buinghia98-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="buinghia98"></a> |
 | The Legend of Heroes: Trails beyond the Horizon | `01007B102141A000` | 1.0.6 | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007B102141A000) | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
 | The Legend of Heroes: Trails through Daybreak II | `0100F6701FED4000` | 1.0.0 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100F6701FED4000) | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
-| The Legend of Zelda: Breath of the Wild | `01007EF00011E000` | 1.9.0, 1.6.0 | [1.3.10](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007EF00011E000) | Yes |  |
+| The Legend of Zelda: Breath of the Wild | `01007EF00011E000` | 1.9.0, 1.6.0 | [1.3.9](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007EF00011E000) | Yes |  |
 | The Legend of Zelda: Echoes of Wisdom | `01008CF01BAAC000` | 1.1.0 | [1.1.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008CF01BAAC000) | Yes |  |
 | The Legend of Zelda: Link's Awakening | `01006BB00C6F0000` | 1.1.0 | [1.2.5](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01006BB00C6F0000) | Yes |  |
 | The Legend of Zelda: Skyward Sword HD | `01002DA013484000` | 1.0.1 | [1.2.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01002DA013484000) | Yes |  |
 | The Legend of Zelda: Tears of the Kingdom | `0100F2C0115B6000` | 1.4.3 | [1.1.6](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100F2C0115B6000) | Yes |  |
+| The Rogue Prince of Persia | `01008D9022462000` | 1.1.0 | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008D9022462000) | No | <a href="https://github.com/marcinsz89"><img src="https://img.shields.io/badge/marcinsz89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="marcinsz89"></a> |
 | The Witcher 3: Wild Hunt - Complete Edition | `01003D100E9C6000` | 4.04b | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01003D100E9C6000) | No |  |
 | Tiebreak: Official Game of the ATP and WTA | `010008301AA96000` | 1.5.0 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010008301AA96000) | No |  |
 | Tomodachi Life: Living the Dream | `010051F0207B2000` | 1.0.4 | [1.2.5](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010051F0207B2000) | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> <a href="https://github.com/davdxpx"><img src="https://img.shields.io/badge/davdxpx-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="davdxpx"></a> |
@@ -234,6 +240,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Viewfinder | `0100F9D023176000` | 1.0.0 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100F9D023176000) | No | <a href="https://github.com/dnyan007"><img src="https://img.shields.io/badge/dnyan007-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="dnyan007"></a> |
 | WarioWare: Get It Together! | `0100563010E0C000` | 1.0.0 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100563010E0C000) | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | We Love Katamari REROLL + Royal Reverie | `010089D018D18000` | 1.0.2, 1.0.3 | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010089D018D18000) | No | <a href="https://github.com/Filip722"><img src="https://img.shields.io/badge/Filip722-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Filip722"></a> |
+| Woodo | `01001B90277BE000` | 1.1 | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01001B90277BE000) | No | <a href="https://github.com/marcinsz89"><img src="https://img.shields.io/badge/marcinsz89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="marcinsz89"></a> |
 | Xenoblade Chronicles 2 | `0100E95004038000` | 2.1.0 | [1.1.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E95004038000) | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
 | Xenoblade Chronicles 3 | `010074F013262000` | 2.2.1 | [1.1.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010074F013262000) | Yes | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
 | Xenoblade Chronicles X: Definitive Edition | `0100453019AA8000` | 1.0.2 | [1.1.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100453019AA8000) | Yes |  |
@@ -273,10 +280,13 @@ These games have a kit here that is still being worked on and tested. They are n
 | Contra: Operation Galuga | `0100CF401A98E000` | 1.0.2 |
 | Cuphead | `0100A5C00D162000` | 1.3.7 |
 | DARK SOULS: REMASTERED | `01004AB00A260000` | 1.0.3 |
+| Darkest Dungeon II | `0100E5E01C098000` | 1.0.9 |
 | Devil May Cry 3 Special Edition | `01007B600D5BC000` | 1.0.0, 1.0.1 |
 | Digimon Story Cyber Sleuth: Complete Edition | `010014E00DB56000` | 1.0.3 |
 | Disco Elysium - The Final Cut | `01006C5015E84000` | ? |
+| Disney Dreamlight Valley | `0100D39012C1A000` | 1.25.3 |
 | DOOM Eternal | `0100B1A00D8CE000` | 1.15 |
+| DRAGON QUEST MONSTERS: The Withered World | `01000F1021FB0000` | 1.0.1 |
 | Dying Light Platinum Edition | `01008C8012920000` | 1.0.5 |
 | FINAL FANTASY CRYSTAL CHRONICLES Remastered Edition | `0100CE4010AAC000` | 1.0.3 |
 | FINAL FANTASY X/X-2 HD Remaster | `0100BC300CB48000` | 1.0.0 |
@@ -296,6 +306,8 @@ These games have a kit here that is still being worked on and tested. They are n
 | Paper Mario: The Origami King | `0100A3900C3E2000` | 1.0.1 |
 | Patrick's Parabox | `0100E44016C22000` | 1.0.1 |
 | Persona 5 Royal (Asia) | `01004B10157F2000` | 1.0.2 |
+| PICROSS S NAMCO LEGENDARY edition | `010015101DEF8000` | 1.0.2 |
+| Picross S＋ | `0100D7B01AE58000` | 1.0.1 |
 | Pikmin 4 | `0100B7C00933A000` | 1.1.1, 2.0.0 |
 | Portal | `01007BB017812000` | 1.0.3 |
 | Portal 2 | `0100ABD01785C000` | 1.0.3 |
@@ -304,6 +316,8 @@ These games have a kit here that is still being worked on and tested. They are n
 | Return of the Obra Dinn | `010032E00E6E2000` | 1.0.1 |
 | ROMANCE OF THE THREE KINGDOMS 8 REMAKE | `0100C2A01A730000` | 1.1.3 |
 | Romance of the Three Kingdoms XIV with Power Up Kit (KR) | `01006C5012DCE000` | 1.0.8 |
+| Shin Megami Tensei III Nocturne HD Remaster | `01003B0012DC2000` | 1.0.3 |
+| SHINOBI: Art of Vengeance | `010046701B488000` | 1.21 |
 | Silver Pines | `0100D5B026844000` | 1.0.0 |
 | Spiritfarer | `0100BD400DC52000` | 1.14 |
 | SpongeBob SquarePants: Titans of the Tide | `0100A0902789A000` | 1.4.0 |
@@ -327,6 +341,7 @@ These games have a kit here that is still being worked on and tested. They are n
 | The Great Ace Attorney Chronicles | `010036E00FB20000` | 1.0.0 |
 | The Stretchers | `0100AA400A238000` | 1.0.0 |
 | The Walking Dead: The Complete First Season | `010029200B6AA000` | 1.0.1 |
+| The Witcher 3: Wild Hunt | `0100E67012924000` | 4.04b |
 | Tools Up! Ultimate Edition | `010075001CDAA000` | 1.0.1 |
 | Trails in the Sky 1st Chapter (Asia) | `01001E9023920000` | 1.0.6.1 |
 | Trails in the Sky 2nd Chapter (Asia) | `0100E8B028B54000` | 1.0.3a |
