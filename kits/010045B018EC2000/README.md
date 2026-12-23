@@ -7,11 +7,13 @@ The desktop packer rewrote the Android code modules for 1.0.0. The full and targ
 
 ## Tested on
 
-Linux desktop. The full split took 50.794s and the targeted split took 14.115s. The device results below predate the kit import.
+Linux desktop. The full split took 50.794s and the targeted split took 14.115s. The first Story run used the earlier profile.
 
 On AYN Thor (12 GB, Android 13, Turnip 27.0.0-R2), the earlier profile stopped at startup with error 0x58cca. [HOME button handling](https://github.com/igawa6/peanuts-native/pull/3583) reached the controller instructions. With a local port of [paired controllers](https://github.com/igawa6/peanuts-native/pull/2249) too, Story reached four microgames.
 
 From a fresh save, choose Story, one player and the right hand. Hold ZL and ZR for Grip, then start Stone-Cold Welcome. Shake worked in Escape. Outrace and the bells failed with both hands receiving the same motion. The log also reported eight unbound textures for shader `d90cdbfe284b0f4d`.
+
+On the same Thor, Android Prepare translated all 27,773 shaders with the installed kit. The test app included both controller changes and [the fix for missing baseline tables](https://github.com/igawa6/peanuts-native/commit/efbdc2696). From an empty save I reached Stone-Cold Welcome. One launch crashed in `Bezel:Load` at `main+0xfbe038` before the first frame.
 
 ## Builds
 
@@ -21,4 +23,4 @@ From a fresh save, choose Story, one player and the right hand. Hold ZL and ZR f
 
 ## Open
 
-Repeat the Story route with the installed kit. Check separate motion for each hand, grip changes, the right controller's IR camera and the texture warnings. The heap and alias sizes are estimates. Check memory use, audio and game speed during sustained play.
+Investigate the intermittent startup crash. Check separate motion for each hand, grip changes, the right controller's IR camera and the texture warnings. The heap and alias sizes are estimates. Check memory use, audio and game speed during sustained play.
