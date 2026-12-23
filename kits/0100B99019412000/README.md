@@ -71,9 +71,11 @@ General host changes first needed here; each applies to every game:
 
 ### The countdown ran at half speed at 30 fps (1.0.1)
 
-The game can ask for one presentation every two refreshes and still update only once. In Classic 1-1 the countdown then lost 15 seconds in 30 seconds on the clock. The kit asks the framework to run both updates in the same frame and checks the frame cost once the pair is complete. Counting the first update alone made the game alternate between 30 and 60 fps. Waiting half a frame between updates kept it at 30 after the load ended.
+In Classic 1-1 the countdown lost only 15 seconds in 30 when the game dropped to 30 fps. Display pacing alone showed more frames, but each frame still advanced the game by just one tick.
 
-On an AYN Thor (Android 13, Adreno 740), adding 18 ms to the first submission of each frame in a test build let the game choose 30 fps. In 30 real seconds the countdown went from 108 to 78 with Turnip 27.0.0-R2 and from 110 to 80 with the system driver. Both returned to 60 fps when the delay ended. The kit contains no delay. [Peanuts Native #2623](https://github.com/igawa6/peanuts-native/issues/2623) covers the report on the Galaxy A52s.
+The 1.0.1 patch uses the framework's second update when the simulation falls a full tick behind. It keeps fractional ticks on the frame step state page and caps the backlog at three ticks so a long pause cannot cause a burst of updates. Both updates run before the presentation wait. At most two updates can run in a frame, so the game still slows down below 30 fps. The display pacing setting also applies to 1.0.0, whose main has no clock patch.
+
+On AYN Thor (Android 13, Adreno 740, native `23a3e5f38`), I added 18 ms to the first submission of each frame in a test APK. In 30 real seconds, the timer went from 111 to 81 with Turnip 27.0.0-R2 and from 109 to 79 with the system driver. The two runs averaged 38.9 and 34.4 fps under load. With the delay removed, a separate Turnip run went from 115 to 85. The kit contains no delay. [Peanuts Native #2623](https://github.com/igawa6/peanuts-native/issues/2623)
 
 ## Tested on
 
