@@ -3,8 +3,8 @@ driver_rules = []
 options = []
 
 [engine]
-family = "custom"
-preset = "custom_v1"
+family = "guest_vk_spirv"
+preset = "guest_vk_spirv_v1"
 
 [memory]
 mem_reserve = 1073741824
