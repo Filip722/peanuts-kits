@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/0100c2500fc20000"
+title_id = "0100C2500FC20000"
+name = "Splatoon 3"
+version = "1.0.0"
+released = "2026-12-23"
+authors = ["Filip722"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100C2500FC20000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+engine_baseline = 3
+
+[game]
+program_id = "0100C2500FC20000"
+engine = "custom"
+romfs_marker = "Model/Fld_PlayerMake.bfres.zs"
+
+[builds."12.0.1"]
+main = "90550d9101b015325e1a1c2d4195adb4"
+sdk = "6a0a2600867712cd6f6c4dec53ae0d9c"
+status = "experimental"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
