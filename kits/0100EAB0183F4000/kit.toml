@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/0100eab0183f4000"
+title_id = "0100EAB0183F4000"
+name = "Harvest Moon - The Winds of Anthos"
+version = "1.0.0"
+released = "2026-12-24"
+authors = ["Filip722"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100EAB0183F4000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "0100EAB0183F4000"
+engine = "unity"
+romfs_marker = "Data/StreamingAssets/AssetBundle/Switch/movie"
+
+[builds."1.4.3"]
+main = "a753e6cfc9a3a3d9b4fe564fb52e1fb2"
+sdk = "2aef2cffb104ee7c9e212fd2f4c731e9"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
