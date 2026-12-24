@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/010042d00d900000"
+title_id = "010042D00D900000"
+name = "LEGO Star Wars: The Skywalker Saga"
+version = "1.0.0"
+released = "2026-12-24"
+authors = ["Filip722"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010042D00D900000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+engine_baseline = 4
+
+[game]
+program_id = "010042D00D900000"
+engine = "custom"
+romfs_marker = "GAME0.DAT"
+
+[builds."1.10.0"]
+main = "ec593a5f9552100a9fe95c4ca9e34873"
+sdk = "26dfae95ca29ae3c49dfd84d69f8b7fd"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
