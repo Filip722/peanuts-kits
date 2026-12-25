@@ -4,27 +4,28 @@
 //! A kit folder (`kits/<title ID>/`) and the `.pnk` made from it.
 //!
 //! The folder holds the archive's files as they are in the archive, plus files that stay in the repository:
-//! `README.md` (the game's notes), `NOTES.tsv` (the kit's versions and what each changed) and `extra/` (files the app
+//! `README.md` (the game's notes), `NOTES.tsv` (the kit's versions and what each changed), `tests.toml` (who played it, on what) and `extra/` (files the app
 //! release and the PC builder take, which no kit carries: code, `vk_programs.bin` and `pc_build.tsv`). `kit.toml` in the
 //! folder has no `[modules]` table; packing adds it from the files, so a digest is never edited by hand.
 
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
 use std::path::{Path, PathBuf};
 
 use pnk_format::{
-    MAX_ARCHIVE_BYTES, MAX_MANIFEST_BYTES, MAX_TABLE_BYTES, MAX_UNPACKED_BYTES, TrustPolicy, build_pnk_zip_with_cert,
-    canonical_tree_digest, is_shader_table, module_for_path, parse_kit_manifest, sha256_hex, sign_kit_toml, validate_zero_game_data,
+    MAX_ARCHIVE_BYTES, MAX_UNPACKED_BYTES, TrustPolicy, build_pnk_zip_with_cert,
+    canonical_tree_digest, check_needs, is_feature_name, max_entry_bytes, module_for_path, parse_kit_manifest, sha256_hex, sign_kit_toml, unknown_words, validate_zero_game_data,
 };
 
 use crate::Res;
 use crate::feed::Index;
-use crate::notes::Notes;
+use crate::notes::{Notes, newer, semver};
+use crate::reports;
 
 /// The cross-game fix kit's folder name (pnk-kits.md, "Fix table").
 pub const FIXES_ID: &str = "fixes";
 /// Files and folders of a kit folder that never go into its archive.
-pub const REPO_ONLY: [&str; 3] = ["README.md", "NOTES.tsv", "extra"];
+pub const REPO_ONLY: [&str; 4] = ["README.md", "NOTES.tsv", "extra", crate::reports::FILE];
 /// What `extra/` may hold: code (the app's tools.zip carries it), `vk_programs.bin` and the PC builder's file.
 pub const EXTRA_FILES: [&str; 2] = ["vk_programs.bin", "pc_build.tsv"];
 
@@ -86,9 +87,61 @@ impl KitToml {
     }
 }
 
+/// A row of catalog/features.tsv: a feature of the app a kit can need, its first release and the game.tsv keys that need it.
+pub struct Feature {
+    pub name: String,
+    pub app: String,
+    pub keys: Vec<String>,
+}
+
+pub fn parse_features(text: &str) -> Res<Vec<Feature>> {
+    let mut out: Vec<Feature> = Vec::new();
+    for (i, line) in text.lines().enumerate().filter(|(_, l)| !l.is_empty() && !l.starts_with('#')) {
+        let at = |m: &str| format!("catalog/features.tsv line {}: {m}", i + 1);
+        let c: Vec<&str> = line.split('\t').collect();
+        let [name, app, keys, _what] = c[..] else { return Err(at("a row is name, app, keys, what")) };
+        if !is_feature_name(name) || !semver(app) {
+            return Err(at("a feature's name is lower-case words joined by . - or _, its app a version X.Y.Z"));
+        }
+        if out.iter().any(|f| f.name == name) {
+            return Err(at("this feature is there twice"));
+        }
+        let keys = keys.split(',').filter(|k| !k.is_empty()).map(String::from).collect();
+        out.push(Feature { name: name.into(), app: app.into(), keys });
+    }
+    Ok(out)
+}
+
+/// What is wrong with a kit's `needs` and `min_app`: every name is a known feature, a game.tsv key that works only with a feature
+/// newer than the first app that reads kits (`base`) has its feature named, and min_app is the newest app the needs come with.
+pub fn needs_problems(needs: &[String], min_app: &str, keys: &BTreeSet<&str>, features: &[Feature], base: &str) -> Vec<String> {
+    let mut p = Vec::new();
+    if let Err(e) = check_needs(needs) {
+        p.push(format!("kit.toml: [abi] {e}"));
+    }
+    let mut app = base;
+    for n in needs {
+        match features.iter().find(|f| f.name == *n) {
+            Some(f) if newer(&f.app, app) => app = &f.app,
+            Some(_) => {}
+            None => p.push(format!("kit.toml: [abi] needs {n:?}, which catalog/features.tsv does not list")),
+        }
+    }
+    for f in features.iter().filter(|f| newer(&f.app, base) && !needs.contains(&f.name)) {
+        if let Some(k) = f.keys.iter().find(|k| keys.contains(k.as_str())) {
+            p.push(format!("kit.toml: [abi] needs must name {:?}: game.tsv has {k}", f.name));
+        }
+    }
+    if min_app != app {
+        p.push(format!("kit.toml: [abi] min_app must be {app:?}, the first app with all the kit needs"));
+    }
+    p
+}
+
 /// core.lock: the peanuts-native and pnk-crates commits this catalog is checked against, and the ABI every kit names.
 pub struct CoreLock {
     pub abi: toml::Table,
+    pub features: Vec<Feature>,
 }
 
 impl CoreLock {
@@ -100,7 +153,8 @@ impl CoreLock {
         if commit.len() != 40 || !include_str!("../Cargo.toml").contains(&format!("rev = \"{commit}\"")) {
             return Err(format!("core.lock names pnk-crates {commit:?}, tools/kitctl/Cargo.toml pins another: move both together"));
         }
-        Ok(Self { abi })
+        let features = fs::read_to_string(repo.join("catalog/features.tsv")).map_err(|e| format!("catalog/features.tsv: {e}"))?;
+        Ok(Self { abi, features: parse_features(&features)? })
     }
 }
 
@@ -218,7 +272,7 @@ pub fn check(repo: &Path, id: &str, lock: &CoreLock, index: Option<&Index>) -> V
     if id != FIXES_ID && kit.title_id != id {
         p.push(format!("kit.toml: title_id is {:?}, the folder is {id}", kit.title_id));
     }
-    for (k, want) in &lock.abi {
+    for (k, want) in lock.abi.iter().filter(|(k, _)| *k != "min_app") {
         if kit.abi.get(k) != Some(want) {
             p.push(format!("kit.toml: [abi] {k} must be {want} as core.lock names it (a core bump moves every kit at once)"));
         }
@@ -227,6 +281,22 @@ pub fn check(repo: &Path, id: &str, lock: &CoreLock, index: Option<&Index>) -> V
         Ok(f) => f,
         Err(e) => return vec![e],
     };
+    let needs: Vec<String> = match kit.abi.get("needs").map(|v| v.clone().try_into()) {
+        None => Vec::new(),
+        Some(Ok(n)) => n,
+        Some(Err(_)) => return vec!["kit.toml: [abi] needs must be a list of feature names".into()],
+    };
+    let game_tsv = files.iter().find(|(f, _)| f == "profile/game.tsv").map(|(_, b)| String::from_utf8_lossy(b)).unwrap_or_default();
+    let keys: BTreeSet<&str> =
+        game_tsv.lines().filter(|l| !l.starts_with('#')).filter_map(|l| l.split('\t').next()).map(str::trim).collect();
+    let text = |t: &toml::Table| t.get("min_app").and_then(|v| v.as_str()).unwrap_or("").to_string();
+    let baseline = |v: Option<&str>| v.and_then(|v| v.trim().parse::<i64>().ok()).unwrap_or(0);
+    let in_profile = baseline(game_tsv.lines().find_map(|l| l.strip_prefix("baseline\t")));
+    let in_manifest = kit.abi.get("engine_baseline").and_then(|v| v.as_integer()).unwrap_or(0);
+    if in_profile != in_manifest {
+        p.push(format!("kit.toml: [abi] engine_baseline is {in_manifest}, game.tsv says baseline {in_profile}: both say the same"));
+    }
+    p.extend(needs_problems(&needs, &text(&kit.abi), &keys, &lock.features, &text(&lock.abi)));
     let mut total = 0usize;
     for (path, bytes) in &files {
         total += bytes.len();
@@ -239,7 +309,7 @@ pub fn check(repo: &Path, id: &str, lock: &CoreLock, index: Option<&Index>) -> V
         if path.ends_with(".py") {
             p.push(format!("{path}: code goes in extra/ (the app's own tools carry it), a kit holds data only"));
         }
-        let limit = if is_shader_table(path) { MAX_TABLE_BYTES } else { MAX_MANIFEST_BYTES };
+        let limit = max_entry_bytes(path);
         if (path.ends_with(".tsv") || path.ends_with(".toml")) && bytes.len() > limit {
             p.push(format!("{path}: {} MiB, the app takes {} MiB for this file", mib(bytes.len()), mib(limit)));
         }
@@ -306,10 +376,24 @@ pub fn check(repo: &Path, id: &str, lock: &CoreLock, index: Option<&Index>) -> V
                 p.push(format!("the .pnk is {} MiB, the app takes {} MiB", mib(zip.len()), mib(MAX_ARCHIVE_BYTES)));
             }
             let sealed = sealed_toml(&kit, &files).unwrap_or_default();
-            if let Err(e) = parse_kit_manifest(sealed.as_bytes()) {
-                p.push(format!("kit.toml: {e}"));
-            } else if let Err(e) = pnk::probe_kit_bytes(&zip, &TrustPolicy::default(), None) {
-                p.push(format!("the .pnk does not open: {e}"));
+            match parse_kit_manifest(sealed.as_bytes()) {
+                Err(e) => p.push(format!("kit.toml: {e}")),
+                Ok(m) => {
+                    if let Err(e) = pnk::probe_kit_bytes(&zip, &TrustPolicy::default(), None) {
+                        p.push(format!("the .pnk does not open: {e}"));
+                    }
+                    // The app reads a word it does not know; a kit is written with the ones there are.
+                    p.extend(unknown_words(sealed.as_bytes(), files.iter().find(|(f, _)| f == "compat.toml").map(|(_, b)| b.as_slice())));
+                    for b in m.builds.values().filter(|b| reports::only_from_reports(b.status)) {
+                        p.push(format!(
+                            "kit.toml: {} is {:?}, which only {} can say: write supported, experimental or untested (peanuts-docs/creators/how-far-tested.md)",
+                            b.version,
+                            b.status.as_str(),
+                            reports::FILE
+                        ));
+                    }
+                    p.extend(reports::problems(&dir, &m.version, &m.build_order, &pnk_keys::today_utc()));
+                }
             }
             if let Some(entry) = index.and_then(|i| i.kits.get(id)) {
                 if entry.version == kit.version && entry.payload_sha256 != payload_digest(&sealed) {
@@ -331,7 +415,8 @@ pub fn verify_signed(dist: &Path, root_keys: &Path) -> Res<bool> {
     let text = fs::read(root_keys).map_err(|e| format!("{}: {e}", root_keys.display()))?;
     let roots = pnk_format::parse_root_keys_bytes(&text).map_err(|e| format!("{}: {e}", root_keys.display()))?;
     let today = crate::feed::now_rfc3339()[..10].to_string();
-    let policy = TrustPolicy { root_keys: roots, now_utc_date: Some(today), ..TrustPolicy::default() };
+    let mut policy = TrustPolicy::default();
+    (policy.root_keys, policy.now_utc_date) = (roots, Some(today));
     let (mut good, mut bad) = (0, 0);
     let mut names: Vec<_> = fs::read_dir(dist).map_err(|e| format!("{}: {e}", dist.display()))?.filter_map(|e| e.ok()).map(|e| e.path()).collect();
     names.sort();
@@ -427,5 +512,22 @@ mod tests {
     #[test]
     fn title_ids_are_sixteen_upper_hex() {
         assert!(is_title_id("0100152000022000") && !is_title_id("0100152000022000a") && !is_title_id("0100152000022o00"));
+    }
+
+    #[test]
+    fn a_kit_names_what_it_needs_and_min_app_follows() {
+        let features = parse_features("# c\nkit.options\t0.2.3\toption\tx\nfix.a\t0.2.4\t\tx\nkey.b\t0.3.0\tb\tx\n").unwrap();
+        let check = |needs: &[&str], app: &str, keys: &[&str]| {
+            let needs: Vec<String> = needs.iter().map(|n| n.to_string()).collect();
+            needs_problems(&needs, app, &keys.iter().copied().collect(), &features, "0.2.3")
+        };
+        assert!(check(&[], "0.2.3", &["option", "name"]).is_empty());
+        assert!(check(&["fix.a"], "0.2.4", &[]).is_empty());
+        assert!(check(&["key.b", "fix.a"], "0.3.0", &["b"]).is_empty());
+        assert!(check(&[], "0.2.4", &[])[0].contains("min_app must be \"0.2.3\""));
+        assert!(check(&["fix.a"], "0.2.3", &[])[0].contains("min_app must be \"0.2.4\""));
+        assert!(check(&[], "0.2.3", &["b"])[0].contains("must name \"key.b\""));
+        assert!(check(&["fix.z"], "0.2.3", &[])[0].contains("does not list"));
+        assert!(parse_features("Fix A\t0.2.4\t\tx\n").is_err() && parse_features("fix.a\t0.2.4\tx\n").is_err());
     }
 }
