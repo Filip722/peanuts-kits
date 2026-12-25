@@ -110,13 +110,20 @@ jobs:
         run: |
           pr_json=$(gh pr list --repo "$GITHUB_REPOSITORY" --base "$BASE" --head "$BRANCH" --state open --json number,body --jq '.[0] // empty')
           pr_num=""
+          rebuilt=0
           : > "$RUNNER_TEMP/existing-body.md"
           if [ -n "$pr_json" ]; then
             pr_num=$(printf '%s' "$pr_json" | jq -r '.number')
-            printf '%s' "$pr_json" | jq -r '.body // ""' > "$RUNNER_TEMP/existing-body.md"
             git fetch origin "$BRANCH"
-            git checkout -B "$BRANCH" "origin/$BRANCH"
-            echo "Updating open standing PR #$pr_num"
+            if git merge-tree --write-tree --quiet "origin/$BASE" "origin/$BRANCH" >/dev/null 2>&1; then
+              printf '%s' "$pr_json" | jq -r '.body // ""' > "$RUNNER_TEMP/existing-body.md"
+              git checkout -B "$BRANCH" "origin/$BRANCH"
+              echo "Updating open standing PR #$pr_num"
+            else
+              rebuilt=1
+              git checkout -B "$BRANCH" "origin/$BASE"
+              echo "Standing PR #$pr_num conflicts with origin/$BASE; rebuilding cleanly from origin/$BASE"
+            fi
           else
             git checkout -B "$BRANCH" "origin/$BASE"
             echo "No open standing PR found; starting fresh from origin/$BASE"
@@ -150,7 +157,11 @@ jobs:
             total_added=$(jq -r '.added_ids | length' "$RUNNER_TEMP/summary.json")
             git commit -m "Test reports: add $added report(s) from open issues"
             if [ -n "$pr_num" ]; then
-              git push origin "HEAD:refs/heads/$BRANCH"
+              if [ "$rebuilt" -eq 1 ]; then
+                git push --force-with-lease origin "HEAD:refs/heads/$BRANCH"
+              else
+                git push origin "HEAD:refs/heads/$BRANCH"
+              fi
               gh pr edit "$pr_num" --repo "$GITHUB_REPOSITORY" \
                 --title "Test reports: collect $total_added report(s)" \
                 --body-file "$RUNNER_TEMP/pr-body.md"
@@ -163,7 +174,11 @@ jobs:
                 --body-file "$RUNNER_TEMP/pr-body.md"
             fi
           elif [ -n "$pr_num" ]; then
-            if ! diff -q "$RUNNER_TEMP/existing-body.md" "$RUNNER_TEMP/pr-body.md" > /dev/null 2>&1; then
+            if [ "$rebuilt" -eq 1 ]; then
+              gh pr close "$pr_num" --repo "$GITHUB_REPOSITORY" \
+                --comment "All previously collected reports are already on \`$BASE\`; closing this stale batch."
+              echo "Closed stale conflicting standing PR #$pr_num"
+            elif ! diff -q "$RUNNER_TEMP/existing-body.md" "$RUNNER_TEMP/pr-body.md" > /dev/null 2>&1; then
               gh pr edit "$pr_num" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/pr-body.md"
               echo "Updated standing PR #$pr_num body (no new commits)"
             else
