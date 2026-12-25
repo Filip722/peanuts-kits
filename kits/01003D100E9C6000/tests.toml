@@ -17,3 +17,15 @@ game_version = "4.04b"
 status = "menus"
 tested_on = "2026-11-24"
 notes = "From README.md: Opening at about 38 fps with wrong shading: hair flat white, body nearly black. (GPU by the device.)"
+
+[[device_reports]]
+device = "OnePlus CPH2771"
+gpu = "Adreno 829"
+driver = "Turnip Gen8 V41 (Vulkan 1.4.370)"
+game_version = "4.04b"
+app_version = "0.2.3"
+status = "playable"
+minutes = 35
+tested_on = "2026-12-24"
+by = "elder5"
+notes = "Latest update works really good, no issues so far. Almost 3 hours into the story."

@@ -54,10 +54,28 @@ def norm_key(row):
     return tuple(str(row.get(k, '') or '').strip().casefold() for k in DUP_KEYS)
 
 
+def normalize_gpu(gpu):
+    """Strip stray unbalanced trailing closing parentheses from GPU names (e.g. 'Xclipse 540)')."""
+    text = str(gpu or '').strip()
+    while text.endswith(')') and text.count(')') > text.count('('):
+        text = text[:-1].rstrip()
+    return text
+
+
+def normalize_driver(driver):
+    """Prefix bare TurnipZ driver names with 'Turnip ' so kitctl recognizes the driver family."""
+    text = str(driver or '').strip()
+    if text.casefold().startswith('turnipz'):
+        return 'Turnip ' + text
+    return text
+
+
 def match_build_version(game_version, kit):
-    """Match a reported game_version uniquely to a key in kit.toml [builds]."""
+    """Match a reported game_version uniquely to a key in kit.toml [builds], or infer it when only one build exists."""
     builds = list((kit or {}).get('builds', {}).keys())
-    if not game_version or not builds or game_version in builds:
+    if not game_version:
+        return builds[0] if len(builds) == 1 else game_version
+    if not builds or game_version in builds:
         return game_version
     matches = [b for b in builds if game_version in (b.split(' (')[0], b.strip('()'))]
     return matches[0] if len(matches) == 1 else game_version
@@ -208,8 +226,13 @@ def collect(issues, existing_body='', kitctl=None, root=ROOT, dry_run=False):
 
             if not row.get('by') and author:
                 row['by'] = author
-            if row.get('game_version'):
-                row['game_version'] = match_build_version(str(row['game_version']), kit)
+            if row.get('gpu'):
+                row['gpu'] = normalize_gpu(row['gpu'])
+            if row.get('driver'):
+                row['driver'] = normalize_driver(row['driver'])
+            gv = match_build_version(str(row.get('game_version') or '').strip(), kit)
+            if gv:
+                row['game_version'] = gv
 
             # Keep column order consistent with triage.REPORT_KEYS.
             ordered = {k: row[k] for k in triage.REPORT_KEYS if k in row and row[k] != ''}

@@ -232,6 +232,38 @@ class CollectReports(unittest.TestCase):
             self.assertEqual(summary['added_count'], 1)
             self.assertFalse(p.exists())
 
+    def test_normalizes_gpu_driver_and_infers_single_build_version(self):
+        import tomllib
+        with tempfile.TemporaryDirectory() as d:
+            root = fake_repo(d)
+            (root / 'kits/0100152000022000/kit.toml').write_text(
+                'name = "Mario Kart 8 Deluxe"\nversion = "1.4.0"\nauthors = ["davdxpx"]\n'
+                '[builds."4.0.1"]\nmain = "bb"\nstatus = "supported"\n',
+                encoding='utf-8', newline='\n',
+            )
+            issue = {
+                'number': 230,
+                'author': {'login': 'tester'},
+                'body': (
+                    '### Report from the app\n\n'
+                    '# Mario Kart 8 Deluxe, 0100152000022000\n'
+                    '[[device_reports]]\n'
+                    'device = "Phone X"\n'
+                    'gpu = "Xclipse 540)"\n'
+                    'driver = "TurnipZ 0.3.0 (Mesa 27.0.0-devel)"\n'
+                    'app_version = "0.2.3"\n'
+                    'status = "ingame"\n'
+                    'minutes = 10\n'
+                    'tested_on = "2026-12-25"\n'
+                ),
+            }
+            summary, _ = collect_reports.collect([issue], root=root)
+            self.assertEqual(summary['added_count'], 1)
+            rows = tomllib.loads((root / 'kits/0100152000022000/tests.toml').read_text(encoding='utf-8'))['device_reports']
+            self.assertEqual(rows[0]['gpu'], 'Xclipse 540')
+            self.assertEqual(rows[0]['driver'], 'Turnip TurnipZ 0.3.0 (Mesa 27.0.0-devel)')
+            self.assertEqual(rows[0]['game_version'], '4.0.1')
+
 
 if __name__ == '__main__':
     unittest.main()

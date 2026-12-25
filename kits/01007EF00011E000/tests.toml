@@ -63,3 +63,29 @@ minutes = 2
 tested_on = "2026-12-25"
 by = "tmoroll911-crypto"
 notes = "Redmagic Astra Res x1,5 Fsr1 Max 60fps stable Great!!!"
+
+[[device_reports]]
+device = "motorola moto g75 5G"
+gpu = "Adreno 710"
+driver = "Turnip 710 720 & 722 v4.9-unified (Mesa 27.0.0 Vulkan 1.4.370)"
+game_version = "1.9.0"
+kit_version = "1.3.9"
+app_version = "0.2.3"
+status = "playable"
+minutes = 4
+tested_on = "2026-12-25"
+by = "JulioM18"
+
+[[device_reports]]
+device = "Xiaomi 2510EPC8BG"
+gpu = "Adreno 810"
+driver = "Turnip Gen8 V39-patched (Vulkan 1.4.367)"
+game_version = "1.9.0"
+kit_version = "1.3.9"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 12
+tested_on = "2026-12-25"
+log = "https://github.com/user-attachments/files/36846749/01007EF00011E000-20261225-091523.zip"
+by = "PedroLA26"
+notes = "El videojuego no es estable en 30 fps, incluso le baje a 0.5 y no llegaba a ser estables"
