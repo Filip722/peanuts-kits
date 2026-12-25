@@ -3,17 +3,15 @@
 
 ## Status
 
-The desktop packer rewrote the Android code modules for 1.0.12. The full and targeted splits found 520,394 shaders and produced identical map, facts, shader pair and pipeline pair tables.
+I built 1.0.12 from the installed kit on an AYN Thor and served two orders in Intro Apocalypse. The castle and world map loaded. This run used two proposed changes to Peanuts Native. A stock app can still run out of memory during Prepare.
 
 ## Tested on
 
-Linux desktop. The full split took 66.947s and the targeted split took 126.628s.
+AYN Thor, Snapdragon 8 Gen 2, Adreno 740, 12 GB, Android 13, Turnip 27.0.0-R2. I imported the local 1.0.0 kit into a 0.3.0 development build with the [shader scan](https://github.com/igawa6/peanuts-native/pull/3599) and [Vulkan library](https://github.com/igawa6/peanuts-native/pull/3907) changes. Android scanned all 329 files and prepared all 520,394 shaders in one process. The four tables, seven packages and final library matched the desktop build byte for byte.
 
-The shader map is 104,058,780 bytes. Its four parts preserve the original row order and line endings. The app must join them at build time. See [the table size report](https://github.com/igawa6/peanuts-native/issues/2637).
+The 104,058,780-byte shader map is split across four files at row boundaries. Android joins them in order. The full and targeted desktop scans produced the same tables. See [the preparation issue](https://github.com/igawa6/peanuts-native/issues/2637).
 
-On AYN Thor (12 GB, Android 13, Turnip 27.0.0-R2), the earlier profile completed the 329-file scan and map comparison with [smaller scan batches](https://github.com/igawa6/peanuts-native/pull/3599) and [streamed comparison](https://github.com/igawa6/peanuts-native/pull/3587). The run stopped during shader translation. A separate desktop build reached the first kitchen with [the preparation guard](https://github.com/igawa6/peanuts-native/pull/3590). Switching chefs, chopping lettuce and putting it on a plate worked.
-
-On the same Thor, concatenating the four installed map parts reproduced the desktop map byte for byte. The Android smoke route checks cold startup and opens the player picker. That screen needs confirmation in the Android app. In a separate manual run of the desktop-prepared build I switched chefs and served two orders in Intro Apocalypse. The game advanced to the castle and the map. I did not unlock 1-1.
+On a fresh save I confirmed the player in the Android picker, switched chefs, chopped lettuce and tomato, and served the first two orders. I scored 32. The game used its own pacing and averaged 29.99 fps during 151 seconds of kitchen play. The kitchen timer counted down 20 seconds in 20 seconds. Peak sampled process PSS in the kitchen was 4,738 MiB. The full session included stalls outside those intervals. [Run log, screenshot, timings and Vulkan pipeline identifiers](https://gist.githubusercontent.com/Filip722/810226c8b5115ed757dabf867d9a573e/raw/983f8d3d312b5c6f16a63b9ae20d81aa80298482/Overcooked-AYCE-1.0.12-Turnip-R2.zip).
 
 ## Builds
 
@@ -23,4 +21,4 @@ On the same Thor, concatenating the four installed map parts reproduced the desk
 
 ## Open
 
-Finish a clean Android build with the installed kit. Earn the first star in Intro Apocalypse and check that 1-1 loads. Check co-op and the Swedish Chef add-on separately. The heap and alias sizes are estimates. Check memory use, audio and game speed during sustained play.
+The first star takes 40 points. I haven’t tested 1-1, sustained play, co-op, the Swedish Chef add-on, audio or the system driver. The heap and alias sizes are estimates. Check Prepare again when both core changes ship.
