@@ -5,6 +5,10 @@
 name: Collect test reports
 
 on:
+  issues:
+    types: [opened, edited, labeled]
+  pull_request:
+    types: [closed]
   schedule:
     - cron: '23 */4 * * *'
   workflow_dispatch:
@@ -22,6 +26,11 @@ defaults:
 jobs:
   collect:
     name: Collect test reports
+    if: >-
+      github.event_name == 'schedule' ||
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'issues' && contains(github.event.issue.labels.*.name, 'test-report')) ||
+      (github.event_name == 'pull_request' && github.event.pull_request.merged == true && github.event.pull_request.head.ref == 'bot/test-reports')
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     env:
@@ -68,6 +77,30 @@ jobs:
         if: steps.app.outputs.ready == '1'
         working-directory: tools/kitctl
         run: cargo build --release --locked
+
+      - name: Close issues from merged PR
+        if: steps.app.outputs.ready == '1' && github.event_name == 'pull_request' && github.event.pull_request.merged == true && github.event.pull_request.head.ref == 'bot/test-reports'
+        env:
+          GH_TOKEN: ${{ steps.token.outputs.token }}
+          MERGED_PR: ${{ github.event.pull_request.number }}
+          MERGED_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          printf '%s' "$MERGED_BODY" > "$RUNNER_TEMP/merged-body.md"
+          ids=$(python3 -c '
+          import re, sys
+          txt = open(sys.argv[1], encoding="utf-8", errors="replace").read()
+          m = re.search(r"<!--\s*peanuts-kits-reports-added:\s*([0-9,\s]*?)\s*-->", txt)
+          if m:
+              for n in re.findall(r"\d+", m.group(1)):
+                  print(n)
+          ' "$RUNNER_TEMP/merged-body.md")
+          for n in $ids; do
+            state=$(gh issue view "$n" --repo "$GITHUB_REPOSITORY" --json state --jq '.state' 2>/dev/null || echo "")
+            if [ "$state" = "OPEN" ]; then
+              gh issue close "$n" --repo "$GITHUB_REPOSITORY" --comment "Added in #$MERGED_PR. Thanks for the report!" || true
+              echo "Closed #$n from merged PR #$MERGED_PR"
+            fi
+          done
 
       - name: Collect open test reports
         if: steps.app.outputs.ready == '1'
