@@ -115,7 +115,7 @@ jobs:
           if [ -n "$pr_json" ]; then
             pr_num=$(printf '%s' "$pr_json" | jq -r '.number')
             git fetch origin "$BRANCH"
-            if git merge-tree --write-tree --quiet "origin/$BASE" "origin/$BRANCH" >/dev/null 2>&1; then
+            if git merge-tree --write-tree "origin/$BASE" "origin/$BRANCH" >/dev/null 2>&1; then
               printf '%s' "$pr_json" | jq -r '.body // ""' > "$RUNNER_TEMP/existing-body.md"
               git checkout -B "$BRANCH" "origin/$BRANCH"
               echo "Updating open standing PR #$pr_num"
