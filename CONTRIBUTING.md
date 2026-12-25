@@ -3,14 +3,14 @@
 Thanks for helping a game run better. Most contributions here are one kit: a new game, another version of one, or a fix. This page has the
 rules a pull request is held to; [Make a kit](peanuts-docs/creators/README.md) walks through the work itself.
 
-Pull requests go to **`dev`**, the default branch. A kit moves on to `main`, and from there into a release, once it has been built from its
+Pull requests go to **`dev`**: pick it as the base on the compare page, GitHub suggests `main`. A kit moves on to `main`, and from there into a release, once it has been built from its
 `.pnk` file and played on a device ([from dev to main](peanuts-docs/maintainers/releases.md#from-dev-to-main)). If you can try the `.pnk` of
 your pull request yourself, say so in it: that is the quickest way into a release.
 
 ## Issues
 
 Use a form ([New issue](https://github.com/davdxpx/peanuts-kits/issues/new/choose)): Game problem, Build problem, Kit download or install
-problem, Kit in progress, Core fix request, Kit tooling or docs problem, Question. Requests for new games are not accepted as issues.
+problem, Kit in progress, Core fix request, Kit tooling or docs problem, Question, Test report. Requests for new games are not accepted as issues.
 Problems of the app itself go to [Peanuts Native](https://github.com/igawa6/peanuts-native/issues/new/choose).
 
 ## A new kit
@@ -20,6 +20,7 @@ Problems of the app itself go to [Peanuts Native](https://github.com/igawa6/pean
 - `kitctl check <title ID>` says the kit is good. Kit rules runs it again, against the latest release.
 - Played on a real device, with the log attached: minutes of play past the first scene on each driver that ran; title screens, menus,
   cutscenes and loading do not count. A build that succeeds is not a game that plays.
+- Your run is a report in `tests.toml` ([how far tested](peanuts-docs/creators/how-far-tested.md)).
 - `catalog/games.tsv` is left out: a maintainer adds the row when the kit is released.
 - The rules a profile is held to, from Peanuts Native: [profile rules](peanuts-docs/development/profile-rules.md) (the smoke route, the
   standard set, the kit notes of a change) and the [new-game pull request](peanuts-docs/development/new-game-pr.md) (device evidence).
