@@ -11,7 +11,7 @@
 <!-- badges:start -->
 <p align="center">
   <img alt="games" src="https://img.shields.io/badge/games-287-1E5B3A">
-  <img alt="coming next" src="https://img.shields.io/badge/coming_next-74-F2B705">
+  <img alt="coming next" src="https://img.shields.io/badge/coming_next-92-F2B705">
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--only-blue">
 </p>
 <!-- badges:end -->
@@ -345,19 +345,27 @@ These games have a kit here that is still being worked on and tested. They are n
 | Alan Wake Remastered | `0100623017A58000` | 1.0.1 |
 | Alien: Isolation | `010075D00E8BA000` | 1.1 |
 | Atelier Ayesha: The Alchemist of Dusk DX | `0100D9D00EE8C000` | 1.0.0 |
+| Atelier Yumia: The Alchemist of Memories & the Envisioned Land | `0100544020572000` | 1.7.0 |
 | Bayonetta Origins: Cereza and the Lost Demon | `0100CF5010FEC000` | 1.0.0 |
+| Biomutant | `01004BA017CD6000` | ? |
 | Boomerang Fu | `010081A00EE62000` | 1.4.0 |
+| Borderlands: Game of the Year Edition | `010064800F66A000` | 1.0.2 |
 | BRAVELY DEFAULT II | `01006DC010326000` | 1.0.0 |
 | Circuit Superstars | `010001000EB0C000` | 1.6.0 |
 | Cricket 24 | `010026501B4C6000` | 1.0.0, 1.2.0 |
+| DAEMON X MACHINA | `0100B6400CA56000` | 1.4.2 |
 | Dark Auction | `010029A0250DE000` | 1.0.7 |
 | Darkest Dungeon II | `0100E5E01C098000` | 1.0.9 |
 | Destroy All Humans! | `01009E701356A000` | 1.0.0, 1.0.1 |
 | Disgaea 4 Complete+ | `0100A9800E9B4000` | 1.1.0 |
 | Disney Dreamlight Valley | `0100D39012C1A000` | 1.25.3 |
+| Dog Man: Mission Impawsible | `0100D90020486000` | ? |
 | Dragon Quest Monsters: The Dark Prince | `0100A77018EA0000` | 1.0.0 |
 | DRAGON QUEST MONSTERS: The Withered World | `01000F1021FB0000` | 1.0.1 |
+| Dragon's Dogma: Dark Arisen | `010032C00AC58000` | 1.0.0, 1.0.1 |
+| FIFA 18 | `0100F7B002340000` | 1.0.0 |
 | FIFA 23 Legacy Edition | `01001C8016B4E000` | 1.0.3 |
+| FINAL FANTASY VI (Pixel Remaster) | `0100AA001415E000` | 1.2.1_5 |
 | Gabby's Dollhouse: Ready to Party | `0100F69020BD8000` | 1.0.2 |
 | Guilty Gear -Strive- | `0100AB401F136000` | 1.08 |
 | It Takes Two | `010092A0172E4000` | 1.0.2 |
@@ -368,6 +376,7 @@ These games have a kit here that is still being worked on and tested. They are n
 | LIVE A LIVE | `0100C29017106000` | 1.0.0 |
 | LOLLIPOP CHAINSAW RePOP | `0100DD301A686000` | 1.0.0 |
 | Marvel Ultimate Alliance 3: The Black Order | `010060700AC50000` | 4.0.1 |
+| Metro 2033 Redux | `0100D4900E82C000` | 1.0.0 |
 | Minecraft Dungeons | `01006C100EC08000` | 1.17.0.0 |
 | Minecraft: Story Mode - Season Two | `01003EF007ABA000` | 1.0.0 |
 | Moving Out | `0100C4C00E73E000` | 1.0.6 |
@@ -381,16 +390,22 @@ These games have a kit here that is still being worked on and tested. They are n
 | Persona 3 Portable | `0100DCD01525A000` | 1.0.2 |
 | Persona 5 Strikers | `0100801011C3E000` | 1.0.0 |
 | Persona 5 Tactica | `010087701B092000` | 1.1.0 |
+| Phoenix Wright: Ace Attorney Trilogy | `0100CB000A142000` | 1.1.0 |
 | Phoenotopia: Awakening | `01005E100A4F0000` | 1.3.3 |
 | PICROSS S NAMCO LEGENDARY edition | `010015101DEF8000` | 1.0.2 |
 | Picross S＋ | `0100D7B01AE58000` | 1.0.1 |
+| Planet of Lana | `01003AD01D316000` | 1.2.3.0 |
+| Planet of Lana II | `010015401F89E000` | 1.0.3 |
 | Princess Peach: Showtime! | `01007A3009184000` | 1.0.0 |
 | Pummel Party | `01007BA01B9B2000` | 1.14.1i |
 | Puyo Puyo Tetris 2 | `010038E011940000` | 1.3.2 |
+| Rayman Legends: Definitive Edition | `01005FF002E2A000` | 1.2 |
 | Resident Evil | `010050F00BC1A000` | 1.0.0 |
 | Resident Evil 5 | `010018100CD46000` | 1.0.3 |
 | Resident Evil Revelations | `0100643002136000` | 1.0.1 |
 | Romancing SaGa 2: Revenge of the Seven | `010045301B86C000` | 1.1.0 |
+| Rune Factory: Guardians of Azuma | `01003AF0200B0000` | 1.1.4 |
+| Salt and Sanctuary | `0100D250083B4000` | 1.0.0, 1.0.3 |
 | SD GUNDAM BATTLE ALLIANCE | `010080001783A000` | 1.4.0 |
 | Shantae: Half-Genie Hero | `0100AE0003424000` | 1.0.5 |
 | Shin chan: Me and the Professor on Summer Vacation -The Endless Seven-Day Journey- | `01005F0017566000` | 1.0.0 |
@@ -407,6 +422,8 @@ These games have a kit here that is still being worked on and tested. They are n
 | Spyro Reignited Trilogy | `010077B00E046000` | 1.01 |
 | Super Mario Party | `010036B0034E4000` | 1.1.0 |
 | SUPER ROBOT WARS X | `010026800E304000` | 1.0.1 |
+| Taiko no Tatsujin: Drum 'n' Fun! | `01002C000B552000` | 1.4.12 |
+| Tales from the Borderlands | `0100F0C011A68000` | 1.0.0 |
 | Tales of Vesperia: Definitive Edition | `01002C0008E52000` | 1.0.2 |
 | The Legend of Heroes: Trails from Zero | `01001920156C2000` | 1.5.8 |
 | The Legend of Heroes: Trails to Azure | `0100FBE015910000` | 1.2.8 |
@@ -415,6 +432,7 @@ These games have a kit here that is still being worked on and tested. They are n
 | The Witcher 3: Wild Hunt | `0100E67012924000` | 4.04b |
 | Tomb Raider: Definitive Edition | `0100092021C80000` | 1.0.1 |
 | Wolfenstein II: The New Colossus | `01009040091E0000` | 1.2 |
+| Yakuza Kiwami | `0100C9801FEE6000` | 1.01 |
 | Ys Memoire: The Oath in Felghana | `0100F4001E3A0000` | 1.0.1 |
 <!-- next:end -->
 
