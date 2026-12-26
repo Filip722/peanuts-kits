@@ -599,6 +599,11 @@ mod tests {
                 "friends.play-history-key",
                 "rewriter.jump-masked-tbnz",
                 "movies.eos-last-time",
+                "shader.ttdat-v13",
+                "shader.nvn-copy-source",
+                "vk.b2t-volume",
+                "vk.b2t-grid",
+                "vk.gw-upload",
             ]
         );
         let check = |needs: &[&str], app: &str, keys: &[&str], baseline: i64| {
@@ -618,7 +623,18 @@ mod tests {
         assert!(check(&[], "0.2.3", &["code_word"], 0)[0].contains("must name \"kit.code_word\""));
         assert!(check(&["kit.code_word"], "0.3.0", &["code_word"], 0).is_empty());
         assert!(check(&["kit.code_word"], "0.2.3", &["code_word"], 0)[0].contains("min_app must be \"0.3.0\""));
-        for gate in ["arch.arm32", "hid.vibration-session", "friends.play-history-key", "rewriter.jump-masked-tbnz", "movies.eos-last-time"] {
+        for gate in [
+            "arch.arm32",
+            "hid.vibration-session",
+            "friends.play-history-key",
+            "rewriter.jump-masked-tbnz",
+            "movies.eos-last-time",
+            "shader.ttdat-v13",
+            "shader.nvn-copy-source",
+            "vk.b2t-volume",
+            "vk.b2t-grid",
+            "vk.gw-upload",
+        ] {
             assert!(check(&[gate], "0.3.0", &[], 0).is_empty(), "{gate}");
             assert!(check(&[gate], "0.2.3", &[], 0)[0].contains("min_app must be \"0.3.0\""), "{gate}");
         }
