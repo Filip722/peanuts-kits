@@ -1,0 +1,31 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "OPPO OPD2409"
+gpu = "Adreno 830"
+driver = "Turnip Gen8 patched V41"
+game_version = "1.0.2"
+status = "playable"
+tested_on = "2026-12-19"
+by = "GJR787878"
+notes = "Earlier combined profile with the version-aware reader, before kit packaging. All 32,118 shaders built. See igawa6/peanuts-native#3310."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.0.5"
+status = "playable"
+tested_on = "2026-12-19"
+by = "Filip722"
+notes = "Before kit packaging, both players joined Play Local and moved independently in the opening shed with the Full Game add-on."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm 512.676"
+game_version = "1.0.5"
+status = "broken"
+tested_on = "2026-12-19"
+by = "Filip722"
+notes = "Before kit packaging, driver 0x802a4035 crashed twice before local co-op started. See GJR787878/peanuts-native#1."

@@ -88,11 +88,14 @@ thermal_cap_30fps = false
 title_id = "010092A0172E4000"
 program_id = "010092A0172E4000"
 name = "It Takes Two"
-package = "v131072"
+package = "v327680"
 romfs_marker = "Nuts/Content/Paks/Nuts-Switch.pak"
 shader_note = "It Takes Two shaders"
 baseline = 3
-builds = ["v131072\t1.0.2\tmain=c4067e8cb3258656d8e9b448ee31aa38\tsubsdk0=d0f13015e5badf2243d60a2bc9b978dd\tsdk=3644a6760469451cabc99f00c540acc2"]
+builds = [
+    "v131072\t1.0.2\tmain=c4067e8cb3258656d8e9b448ee31aa38\tsubsdk0=d0f13015e5badf2243d60a2bc9b978dd\tsdk=3644a6760469451cabc99f00c540acc2",
+    "v327680\t1.0.5\tmain=c33bba0dd553dc5ccce667f61d9856c0\tsubsdk0=d0f13015e5badf2243d60a2bc9b978dd\tsdk=3644a6760469451cabc99f00c540acc2",
+]
 android_builds = []
 cheats = []
 devtools = []
