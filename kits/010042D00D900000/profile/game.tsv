@@ -33,5 +33,11 @@ address_space	39
 shader_groups	/=romfs
 shader_note	NVN shaders from the 1.10.0 executable and TT Games DAT archives.
 
-# The background build missed draws in the opening of Episode IV.
+# ---- Frame rate ----
+# Keep the original 30 fps cap. See Frame rate in README.md for the 60 fps test.
+present_interval	display
+fps_limit	30
+fps_modes	30,60
+
+# See Prepare and rendering in README.md. Background compilation missed draws in the opening.
 recommend	any	pso_async=off

@@ -1,0 +1,7 @@
+# Fresh save at 30 fps. Move the outline to Polski, choose it and decline the accessibility tour.
+android_save	new
+android_keys	f510:LDown~f5,f540:LDown~f5,f570:LRight~f5,f600:LRight~f5,f675:A~f7,f1155:A~f7,f1215:B~f7
+android_secs	115
+android_reach	1800@95
+android_window	82	25
+android_shots	24,43,82,104

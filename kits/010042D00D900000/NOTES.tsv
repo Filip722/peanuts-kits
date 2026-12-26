@@ -1,4 +1,6 @@
 # kit notes	format 1
-known	Requires the updated DAT reader and the large texture mirror fix for Episode IV.
+known	Use a build with both shader readers and the texture copy fixes. Prepare again if the language flags are missing.
+version	1.1.0	2026-12-26	0.2.3
+new	Choose 30 or 60 fps in Game settings. The default is 30 fps.	Filip722
 version	1.0.0	2026-12-24	0.2.3
 new	Adds experimental support for LEGO Star Wars: The Skywalker Saga 1.10.0.	Filip722
