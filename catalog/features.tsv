@@ -7,3 +7,7 @@
 # A kit names no feature of the first app that reads kits (core.lock's min_app): every app has those.
 kit.options	0.2.3	option,option_group,option_patch	A signed kit's own switches
 kit.recommend	0.2.3	recommend	A kit's recommended settings
+shader.ttdat-v13	0.3.0		TT Games version -13 DAT archives and relocated BNSH tables
+shader.nvn-copy-source	0.3.0		Embedded NVN shaders whose code is copied separately from their control sections
+vk.b2t-volume	0.3.0		Vulkan storage mirrors for complete slices of 3D textures
+vk.b2t-grid	0.3.0		Vulkan storage mirrors for uploads above the one-dimensional dispatch limit
