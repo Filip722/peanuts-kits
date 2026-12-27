@@ -4,11 +4,14 @@ This kit covers **1.10.0** (update v589824, main `ec593a5f9552100a9fe95c4ca9e348
 
 ## Prepare and rendering
 
+Kit 2.0.0 requires baseline 4 and five app features. The first targeted release is 0.3.0. Until the changes land, it needs a build with all five. If the app lists missing requirements, update it before building the game.
+
 If you can read the language names but can't see the flags or the selection, check the Prepare log. On Thor an incomplete build went ahead with only 589 of 98,315 shaders. The menu still took input and the subtitles kept playing over black scenes. Polish worked once I rebuilt the game with both readers.
 
 - Use a build with the [DAT reader](https://github.com/igawa6/peanuts-native/pull/2961) and the [executable reader](https://github.com/igawa6/peanuts-native/pull/2962). Rebuild this game once if the old pack is incomplete. Keep the save. The split should find 97,648 shaders in the archives and 667 in the executable. The full and targeted scans agreed on all five tables.
 - Keep the recommended **Background pipelines** setting off. Compiling in the background missed draws in the opening on an earlier build.
 - The [large texture copy fix](https://github.com/igawa6/peanuts-native/pull/3155) at baseline 4 lets Thor dispatch two rows of 32,768 groups. With it disabled the driver limit of 65,535 per row meant skipping those copies. An earlier build showed rainbow lighting in the first Episode IV corridor.
+- The [3D texture fix](https://github.com/igawa6/peanuts-native/pull/2982) keeps all slices of the lighting textures. I also used [uploads after pending copies](https://github.com/igawa6/peanuts-native/pull/4017). Without that change the first draw after a move could briefly use the old contents of a temporary buffer.
 
 ## Frame rate
 
@@ -25,18 +28,22 @@ On Turnip the flags and selection outline appeared, the outline moved to Polski,
 | 30 | 123 s | 29.92 | 33.32 ms | 133.30 ms | 4,012 MiB |
 | 60 | 738 s | 59.10 | 16.67 ms | 200.03 ms | 3,864 MiB |
 
-I sampled the game surface from the first movement, including the intervening short cutscenes and stalls. These are warm-cache presentation intervals. The 60 fps run included at least ten minutes under player control. The longest interval was in the Vader sequence.
+I took these measurements on kit 1.1.0. I sampled the game surface from the first movement, including the intervening short cutscenes and stalls. These are warm-cache presentation intervals. The 60 fps run included at least ten minutes under player control. The longest interval was in the Vader sequence.
+
+I repeated the 60 fps run on kit 2.0.0 with the upload fix. I played past the firefights and used Leia and Captain Antilles to cross the electrified corridor. Over 764 seconds from the first movement I measured 59.09 fps, a 16.67 ms median, 33.33 ms at the 99th percentile and a 199.99 ms stall during Vader's entrance. Peak sampled PSS was 3,975 MiB. This included at least ten minutes under player control. The ten-second crawl comparison came out within 0.02 seconds.
 
 ## Tested on
 
 AYN Thor, Snapdragon 8 Gen 2, Adreno 740, 12 GB, Android 13. I imported kit 1.1.0 from a file, rebuilt on the phone and used Turnip 27.0.0-R2. The test app was a local 0.2.3-skyfix-dev build on `15348bac7` with the two readers, [source gathering](https://github.com/igawa6/peanuts-native/pull/2980), [3D texture uploads](https://github.com/igawa6/peanuts-native/pull/2982) and the large texture fix. The game had the Polish Language Pack and Mumble Mode installed.
 
-I also tried kit 1.0.0 with the same app on Qualcomm 0x802a4035. The Polish opening reached the title lineup. I didn't test gameplay or 60 fps on that driver.
+On Qualcomm 0x802a4035, the Polish opening reached the title lineup on kits 1.0.0, 1.1.0 and 2.0.0. I observed a long pause just before the title on 2.0.0. I didn't test gameplay or 60 fps on that driver.
+
+I imported 2.0.0 from a file and rebuilt on Thor with the additional upload fix. The only change inside the kit is the compatibility manifest. The full build took 10 minutes 28 seconds. It found all 98,315 shaders. With an empty pipeline cache on Turnip, I moved the cursor to Polski and watched the intro to the title.
 
 ## Open
 
 - A texture ID warning (262402 or 262403) still appears. Neither cap logged a missing shader or a skipped 65,536-group copy.
-- I saw a few brief bright flashes in the intro. This is separate from the missing shaders that left the scene black.
+- The upload fix removed flashes on moved lighting textures. I still saw one bright frame at a scene cut in some runs.
 - I have not checked other episodes, multiplayer, other devices or a released app.
 
 [Shader map discussion](https://github.com/igawa6/peanuts-native/issues/2949)

@@ -1,5 +1,7 @@
 # kit notes	format 1
-known	Use a build with both shader readers and the texture copy fixes. Prepare again if the language flags are missing.
+known	If the language flags are missing, rebuild the game after updating the app.
+version	2.0.0	2026-12-27	0.3.0
+fixed	Check for the shader readers and texture copy fixes before building the game.	Filip722
 version	1.1.0	2026-12-26	0.2.3
 new	Choose 30 or 60 fps in Game settings. The default is 30 fps.	Filip722
 version	1.0.0	2026-12-24	0.2.3
