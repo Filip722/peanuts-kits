@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.0.02"
+app_version = "0.1.11-dev"
+status = "playable"
+tested_on = "2026-12-10"
+log = "https://github.com/user-attachments/files/36186341/Brothers-1.0.02-Turnip-R2-30min-and-current-smoke.zip"
+by = "Filip722"
+notes = "Local single-player profile. Moved both brothers and the cart across the bridge, climbed the rope and reached the doctor and village. The long run used the earlier 982-shader profile. The final 984-shader set only had a shorter smoke test."
