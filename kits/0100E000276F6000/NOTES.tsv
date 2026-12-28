@@ -1,6 +1,6 @@
 # kit notes	format 1
 known	Progress is lost when you use Stop the game: the game writes its save when the console asks it to quit, and Peanuts Native 0.2.3 does not ask.
 version	1.0.1	2026-12-28	0.2.3
-fixed	The game no longer closes by itself at startup for lack of memory.	alexispiron
+fixed	The game no longer closes by itself at startup for lack of memory.	Shimirus
 version	1.0.0	2026-12-28	0.2.3
-new	First kit for version 1.0.0.	alexispiron
+new	First kit for version 1.0.0.	Shimirus

@@ -10,5 +10,6 @@ app_version = "0.2.3"
 status = "ingame"
 minutes = 15
 tested_on = "2026-12-28"
-by = "alexispiron"
+log = "https://github.com/user-attachments/files/36941243/journal-wolf.zip"
+by = "Shimirus"
 notes = "To the start of the second chapter, about 15 minutes of play in a 26 minute run. No fault in picture, sound or controls, but progress is lost with Stop the game: no save is written."
