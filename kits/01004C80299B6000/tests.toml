@@ -1,0 +1,29 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Samsung Galaxy Tab S9"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-T31v2"
+game_version = "1.0.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 10
+tested_on = "2026-12-28"
+log = "https://gist.github.com/dusphorosia/1227d27dfd006766a3f69dff98e18dea"
+by = "dusphorosia"
+notes = "10.7 minutes (38,400 frames) covering save loading, exploration, and combat at steady 60 fps (~1,048 MiB peak footprint, 28+ save commits, 170,000 audio callbacks with 0 underruns). One DrawTexture (op 51) skip logged at Bitmap.snap with no visual defect seen."
+
+[[device_reports]]
+device = "Samsung Galaxy Tab S9"
+gpu = "Adreno 740"
+driver = "Qualcomm 512.676.1"
+game_version = "1.0.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 10
+tested_on = "2026-12-28"
+log = "https://gist.github.com/dusphorosia/341ac86ab821ec797cda5d3afdddad83"
+by = "dusphorosia"
+notes = "10.2 minutes (36,900 frames) covering save loading, exploration, and combat at steady 60 fps (~1,221 MiB peak footprint, 164,000 audio callbacks with 0 underruns). One DrawTexture (op 51) skip logged at Bitmap.snap with no visual defect seen."
