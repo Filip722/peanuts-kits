@@ -1,0 +1,20 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.4.3"
+status = "playable"
+minutes = 10
+by = "Filip722"
+notes = "Local profile on abd711aff1ff with a rewriter change. Tilled, planted and watered all nine plots in Lectenbury, then explored during the chicken quest. See igawa6/peanuts-native#1754 and peanuts-kits #172. The original notes did not record the test date."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm 512.676.53"
+game_version = "1.4.3"
+status = "playable"
+by = "Filip722"
+notes = "Same local profile and rewriter change. Reached the tilling tutorial. See the earlier device results in peanuts-kits #172. The original notes did not record the test date."
