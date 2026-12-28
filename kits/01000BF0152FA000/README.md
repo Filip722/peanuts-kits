@@ -15,9 +15,10 @@ Rebellion's Asura engine (NintendoSDK `13_3_0`, 64-bit).
 ## What it needs
 
 - `DM_NVN_CMD_OVERFLOW_HOST=1` (`option` + `recommend` in `game.tsv`, `baseline 2`): the game records its static G-buffer `SetRenderTargets` setup once at load into a small guest command slot and `CALL`s it every frame. Because the host's command records are larger than hardware commands, the slot overflows into the per-frame command ring and gets overwritten, leaving the main geometry pass depth-only (`ncolor=0`) while deferred lighting samples a frozen G-buffer.
+- `present_interval display`, `fps_limit 60`, `fps_limit_max 120`: the game is time-based and normally asks for present interval 2 (30 fps). Overriding the present interval unlocks 60 fps (and selectable caps up to 120) at `1.000x` game speed.
 
 ## Status
 
 - **Playable** on Samsung Galaxy S24 Ultra (`SM-S928B`, Adreno 750):
-  - **Turnip `v27.0.0-R4` (`DM_VK_DRIVER`):** boots and plays through street combat at **30.0–30.1 fps** (`33.2–33.3 ms` frame time) with **0 `[RED]`** or `[YELLOW]` engine errors across 21,900+ frames.
+  - **Turnip `v27.0.0-R4` (`DM_VK_DRIVER`):** boots and plays through street combat at **30.0–30.1 fps** (`33.2–33.3 ms` frame time) at stock interval 2, and **60.1 fps** (`14.9–15.2 ms` GPU busy, `1.000x` game speed) with `present_interval display` + `fps_limit 60`, with **0 `[RED]`** engine errors.
   - **Qualcomm system driver:** tested for ~10 minutes with no graphic glitches (lower frame rate than Turnip).

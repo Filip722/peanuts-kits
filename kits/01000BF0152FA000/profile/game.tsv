@@ -19,6 +19,11 @@ option	DM_NVN_CMD_OVERFLOW_HOST	Host command overflow	Keeps static command slots
 recommend	any	option.DM_NVN_CMD_OVERFLOW_HOST=on
 baseline	2
 
+# ---- Frame rate ----
+present_interval	display
+fps_limit	60
+fps_limit_max	120
+
 # ---- Files ----
 # every module main imports from
 modules	main subsdk0 sdk
