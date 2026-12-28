@@ -55,3 +55,17 @@ driver = "Turnip 26.3.0-T30"
 game_version = "1.0.0"
 status = "playable"
 notes = "From README.md: Battle at 60 fps with correct clock speed and no audio underruns."
+
+[[device_reports]]
+device = "HONOR REA-NX9"
+gpu = "Adreno 644"
+driver = "Turnip Mesa Turnip driver v26.0.0 - R7 (Vulkan 1.4.335)"
+game_version = "2.0.76"
+kit_version = "1.2.2"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 2
+tested_on = "2026-12-25"
+log = "https://github.com/user-attachments/files/36850295/010035F022078000-20261225-135653.log"
+by = "elinsano8765662-create"
+notes = "I played the game on the base version 2.0.7, and I've been trying to test it on 2.0.76. It starts up and runs at good FPS, however, the fights seem to be in slow motion."

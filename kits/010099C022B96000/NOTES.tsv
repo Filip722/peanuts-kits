@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	2.0.0	2026-12-28	0.3.0
+fixed	Require a version of the app that keeps the guest Vulkan settings when importing this kit.	Filip722
 version	1.1.0	2026-12-23	0.2.3
 new	Enable Android Vulkan for Super Mario Galaxy version 1.3.1.	Filip722
 version	1.0.0	2026-12-18	0.3.0
