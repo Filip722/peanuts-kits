@@ -1,0 +1,10 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.0.0"
+status = "ingame"
+by = "Filip722"
+notes = "Local test app with the HOME button fix, the controller changes and efbdc2696. One player reached Stone-Cold Welcome with Grip Hold. One launch crashed in Bezel:Load before the first input. The identical retry passed. Motion and IR still need checking. See peanuts-kits #16. The original notes did not record the test date."
