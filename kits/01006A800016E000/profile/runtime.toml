@@ -91,6 +91,7 @@ builds = ["v2031616\t13.0.5\tmain=21450c647b8c5940ed5b68218ea128fd\tsubsdk0=60c6
 android_builds = []
 cheats = []
 devtools = []
+online_play = "rustendo:ssbu@13.0.5 openpak@latest"
 graphics_scale = []
 scene_arg = []
 

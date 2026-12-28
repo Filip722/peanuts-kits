@@ -42,3 +42,5 @@ address_space	39
 # ---- Shader split ----
 shader_groups	/ubin/=ubin /gfx/=gfx /msg/=msg /snd/=snd /yaml/=yaml /lyt/=lyt /hidvib/=hidvib /font/=font /ptcl/=ptcl /shader/=shader /exlyml/=exlyml /param/=param /basil/=basil /mov/=mov /fdg/=fdg
 shader_note	Kirby's Dream Buffet shaders
+
+online_play	openpak@latest

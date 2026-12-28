@@ -19,3 +19,5 @@ fps_modes	30,60
 
 shader_groups	ShaderArchive-Global-=global ShaderArchive-=game
 shader_note	Minecraft Dungeons NVN shaders
+
+online_play	openpak@latest

@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.2.2	2026-12-28	0.2.3
+changed	Add OpenPak (latest) online_play metadata.	davdxpx
 version	1.2.1	2026-12-20	0.2.3
 changed	Available from Peanuts Native 0.2.3.	davdxpx
 version	1.2.0	2026-12-08	0.2.0	24a625566dda7b5e56446aa0a4ffdc247856418a2c2b03a9b1e70328b0166020

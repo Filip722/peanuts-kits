@@ -95,3 +95,6 @@ fpslocker_plan	ff773e90972d544eb79406eaa65396d5	m0x17290a0	e4ffff17	e4ffff17
 # rows that prove wrong, and list the game in peanuts/aspect-tested.tsv once a device has shown the rest right (the note says what was seen).
 aspect_plan	ff773e90972d544eb79406eaa65396d5	width_movz	m0x69b190	08f080d2
 # PEANUTS end
+
+# Online play providers (dev.peanuts.online): offered, not tested yet on a device
+online_play	openpak@latest

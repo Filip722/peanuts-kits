@@ -599,6 +599,7 @@ mod tests {
                 "friends.play-history-key",
                 "rewriter.jump-masked-tbnz",
                 "movies.eos-last-time",
+                "kit.guest_vulkan",
                 "shader.ttdat-v13",
                 "shader.nvn-copy-source",
                 "vk.b2t-volume",
