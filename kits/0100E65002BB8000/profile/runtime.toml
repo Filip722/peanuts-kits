@@ -91,6 +91,7 @@ builds = ["v1310720\t1.6.15.13\tmain=e7f845093e8cbc68dacf011ccb620d66\tsdk=c3c9b
 android_builds = []
 cheats = []
 devtools = []
+online_play = "openpak@latest"
 graphics_scale = []
 scene_arg = []
 

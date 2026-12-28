@@ -11,7 +11,7 @@ every time.
 | `profile/runtime.toml` | yes | `game.tsv` in pnk-profile's form (`pnk-runtime/1`), which the app compiles into `profile.bin`. Written by `kitctl runtime`; `kitctl check` refuses one that says something else than `game.tsv`. |
 | `profile/patches.tsv` and the files its rows name | yes | The patch tables ([game patches](../agents/game-patches.md)). |
 | `profile/smoke.tsv`, `profile/*.tsv`, licences | yes | The smoke route, the profile's other tables, and the licence of anything a table was made from. |
-| `shaders/base/` | yes | The shader chain's tables: `shader_map.tsv`, `shader_pairs.tsv`, `shader_facts.tsv`, `pso_*.tsv`, `bf_want.tsv`, `vk_delta.tsv` and the others. |
+| `shaders/base/` | yes | The shader chain's tables: `shader_map.tsv`, `shader_pairs.tsv`, `shader_facts.tsv`, `shader_edits.bin`, `shader_edits_optional.bin`, `shader_first.tsv`, `pso_*.tsv`, `bf_want.tsv`, `vk_delta.tsv` and the others. |
 | `compat.toml`, `compat/`, `display/`, `seeds/`, `ux/` | yes | Optional modules ([portable .pnk kits](../development/pnk-kits.md)): device reports, the fix table, screen fill, prewarm seeds, controller layouts. |
 | `README.md` | no | The game's notes: what it is, what works, what was checked and on what. |
 | `NOTES.tsv` | no | The kit's versions and what each changed ([below](#notes)). |
@@ -38,12 +38,13 @@ min_app = "0.2.4"
 needs = ["fix.some-name"]
 ```
 
-- `needs`: names from [catalog/features.tsv](../../catalog/features.tsv). The app has its own list and takes the kit when it has them all,
+- `needs`: names from [catalog/features.tsv](../../catalog/features.tsv), formatted as `<area>.<feature>` (for example `kit.*`, `nvn2.*`, `hid.*`, `friends.*`, `rewriter.*`, `movies.*`, `arch.*`). The app has its own list and takes the kit when it has them all,
   whatever its version is called. So a kit runs in a build from source that already has the fix. Name only what the game does not start or
-  play right without. A `game.tsv` key that an older app does not know must be named, and `kitctl check` says which.
-- `min_app`: the first release with all of them, from the same table: words for the player. Without `needs` it is `core.lock`'s.
+  play right without, and omit features already in `core.lock`'s `min_app` (`0.2.3`: `kitctl check` refuses base features in `needs`). A `game.tsv` key that an older app does not know must be named, and `kitctl check` says which.
+- `min_app`: the first release with all of them, from the same table: words for the player. Without `needs` it is `core.lock`'s, except that `engine_baseline >= 4` requires at least `"0.3.0"` because `0.2.3` supports up to epoch `3`.
 
 A player whose app lacks something keeps the newest version of the kit that works there, and the app says which one waits for its update.
+See [Feature gates and architecture gating](../development/feature-gates.md) for how `[abi].needs`, `FEATURES`, 32-bit builds, and UI refusals work together.
 
 ## Notes
 
