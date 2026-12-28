@@ -1,0 +1,29 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.1.1"
+status = "playable"
+notes = "From README.md: Opening, first field, battles and Kleavor entrance played, about 60 fps with timing fix. Later areas not validated."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm"
+game_version = "1.1.1"
+status = "playable"
+notes = "From README.md: Saving works. Field runs at only 35 to 38 fps at the 60 cap. Short check only."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.1.1"
+app_version = "0.2.3-dev"
+status = "playable"
+tested_on = "2026-12-28"
+by = "Filip722"
+notes = "Signed 1.2.4 on a separate build of v0.2.3-1. Reached Grandtree Arena and beat Irida. Kleavor’s entrance took about 24 seconds at both 30 and 60 fps, then the battle tutorial appeared. This was the normal 16:9 view. The widescreen changes in 1.3.0 still need a separate run."
+kit_version = "1.2.4"
