@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.1.0"
+app_version = "0.2.1-dev"
+status = "playable"
+tested_on = "2026-12-12"
+log = "https://github.com/user-attachments/files/36268858/Pikmin-2-1.1.0-Thor-Turnip-R2-2927.zip"
+by = "Filip722"
+notes = "Before packaging, with the Hagi changes. Collected the Courage Reactor and Utter Scrap, saved at sunset and loaded Day 3 with 52 Reds. A separate run collected all three treasures in Emergence Cave."
