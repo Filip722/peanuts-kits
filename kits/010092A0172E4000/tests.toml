@@ -39,3 +39,12 @@ status = "playable"
 tested_on = "2026-12-26"
 by = "Filip722"
 notes = "Local data-only build without the frame cap patches. All 32,102 shaders built on the device. Both players moved independently in the shed with the Full Game add-on. There were slowdowns during the opening and the transition to gameplay."
+
+[[device_reports]]
+device = "OPPO OPD2409"
+gpu = "Adreno 830"
+driver = "Turnip Gen8 V39-patched (Mesa 27.0.0-devel)"
+game_version = "1.0.2"
+status = "playable"
+minutes = 13
+notes = "Carried over from README.md: 816 s run at 120 fps cap with sound and player control, no problem reported."

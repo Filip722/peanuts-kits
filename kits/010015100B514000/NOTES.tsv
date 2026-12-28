@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	2.2.4	2026-12-28	0.2.3
+changed	Add OpenPak (latest) online_play metadata.	davdxpx
 version	2.2.3	2026-12-23	0.2.3
 fixed	Keep conversations moving at 90 and 120 fps in 1.2.1.	Filip722
 version	2.2.2	2026-12-20	0.2.3
