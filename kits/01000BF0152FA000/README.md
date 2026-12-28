@@ -16,6 +16,7 @@ Rebellion's Asura engine (NintendoSDK `13_3_0`, 64-bit).
 
 - `DM_NVN_CMD_OVERFLOW_HOST=1` (`option` + `recommend` in `game.tsv`, `baseline 2`): the game records its static G-buffer `SetRenderTargets` setup once at load into a small guest command slot and `CALL`s it every frame. Because the host's command records are larger than hardware commands, the slot overflows into the per-frame command ring and gets overwritten, leaving the main geometry pass depth-only (`ncolor=0`) while deferred lighting samples a frozen G-buffer.
 - `present_interval display`, `fps_limit 60`, `fps_limit_max 120`: the game is time-based and normally asks for present interval 2 (30 fps). Overriding the present interval unlocks 60 fps (and selectable caps up to 120) at `1.000x` game speed.
+- `aspect_plan` (`v65536` `main`, 3 `ratio_fmov` + 24 `ratio_movz`/`ratio_movk` rows): replaces the `width / height` division and 16:9 ratio constants so **Display > Fill** renders the 3D world Hor+ unstretched at the screen's aspect ratio (2D HUD elements still stretch).
 
 ## Status
 
