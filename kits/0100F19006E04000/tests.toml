@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.0.2"
+app_version = "0.2.1-dev"
+status = "playable"
+tested_on = "2026-12-13"
+log = "https://github.com/user-attachments/files/36271841/LEGO-Incredibles-1.0.2-Thor-Turnip-R2.zip"
+by = "Filip722"
+notes = "Local profile with both texture upload fixes. Played the Polish opening, drill fight and all three street rescues. Compared movement and jumps at 30 and 60 fps for 20 seconds each. Co-op untested."
