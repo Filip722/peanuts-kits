@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/0100e000276f6000"
+title_id = "0100E000276F6000"
+name = "The Wolf Among Us Remastered"
+version = "1.0.1"
+released = "2026-12-28"
+authors = ["alexispiron"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E000276F6000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "0100E000276F6000"
+engine = "custom"
+romfs_marker = "Fables_nx_ReBase_ar_txmesh.ttarch2"
+
+[builds."1.0.0"]
+main = "db4bdcde753000a91639f5c2fc36cf75"
+subsdk0 = "bd9af3397f38608dba3f01510fd206e8"
+sdk = "b33804825108340e4cad9d080a636a3f"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
