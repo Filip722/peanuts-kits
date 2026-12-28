@@ -1,0 +1,24 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.26.62"
+status = "playable"
+minutes = 10
+tested_on = "2026-12-02"
+log = "https://github.com/user-attachments/files/35735108/Peanuts-Minecraft-1.26.62-Thor-evidence.zip"
+by = "Filip722"
+notes = "Local Android profile before packaging. Played Creative offline, moved and interacted with blocks, then used Save & Quit. See the earlier combined run in igawa6/peanuts-native#1399."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm system"
+game_version = "1.26.62"
+status = "playable"
+tested_on = "2026-12-02"
+log = "https://github.com/user-attachments/files/35735108/Peanuts-Minecraft-1.26.62-Thor-evidence.zip"
+by = "Filip722"
+notes = "Earlier local profile. Reloaded the saved Creative world, moved and interacted with blocks for about 20 seconds. See igawa6/peanuts-native#1399."
