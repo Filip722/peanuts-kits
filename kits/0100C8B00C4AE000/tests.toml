@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip_A6xx_A7xx_P1-Fix (Mesa 27.0.0-devel git-2648b2059f)"
+game_version = "1.0.0"
+kit_version = "1.0.0"
+app_version = "0.1-bringup"
+status = "playable"
+tested_on = "2026-12-28"
+by = "marcinsz89"
+notes = "Built on-device from the kit's unsigned .pnk in Devnuts and played the base game. The cold-cache session lasted 650.3 seconds including startup and loading, with a median of 59.8 fps and a clean user exit. Active play time was not measured separately."
