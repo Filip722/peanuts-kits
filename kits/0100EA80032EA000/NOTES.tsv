@@ -1,3 +1,5 @@
 # kit notes	format 1
+version	2.0.0	2026-12-28	0.3.0
+fixed	Require a version of the app that can run 32-bit ARM games.	Filip722
 version	1.0.0	2026-12-23	0.2.3
 new	Add New Super Mario Bros. U Deluxe 1.0.2 for the ARM32 runtime.	Filip722

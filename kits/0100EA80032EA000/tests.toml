@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.0.2"
+app_version = "0.1-bringup"
+status = "playable"
+minutes = 31
+tested_on = "2026-12-17"
+by = "Filip722"
+notes = "Experimental 32-bit build de158ba9 before packaging. Played as Nabbit in Acorn Plains Way, reached the checkpoint and reloaded a Quick Save. See igawa6/peanuts-native#3371. The core-v2 runtime is untested."
