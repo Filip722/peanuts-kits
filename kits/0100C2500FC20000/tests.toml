@@ -1,0 +1,25 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "12.0.1"
+app_version = "0.1.11-dev"
+status = "ingame"
+tested_on = "2026-12-09"
+log = "https://github.com/user-attachments/files/36094812/Splatoon-3-12.0.1-Thor-Turnip-R2-Qualcomm-2026-12-09-part-2-of-2.zip"
+by = "Filip722"
+notes = "Local profile with the add-on reader and compressed render-target fixes. Reached player control in the offline tutorial. Lighting or ground ink could disappear during cold background compilation. Full precompile also ran out of memory."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm system"
+game_version = "12.0.1"
+app_version = "0.1.11-dev"
+status = "menus"
+tested_on = "2026-12-09"
+log = "https://github.com/user-attachments/files/36094812/Splatoon-3-12.0.1-Thor-Turnip-R2-Qualcomm-2026-12-09-part-2-of-2.zip"
+by = "Filip722"
+notes = "Local profile. Corrupted character geometry at character creation. Android stopped the process before the tutorial became playable, even with RAM saver enabled."
