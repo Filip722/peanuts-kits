@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	2.0.0	2026-12-29	0.3.0
+fixed	Check that the app can keep the HUD in proportion on a wide screen.	Filip722
 version	1.3.0	2026-12-23	0.2.3
 new	Keep the Satchel slots and HUD in proportion when filling a wide screen in 1.1.1.	Filip722
 version	1.2.4	2026-12-23	0.2.3
