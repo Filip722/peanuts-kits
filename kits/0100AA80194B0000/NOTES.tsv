@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	2.0.1	2026-12-29	0.3.0
+fixed	Check for Hagi support before building the game.	Filip722
 version	2.0.0	2026-12-28	0.3.0
 fixed	Require a version of the app that keeps the guest Vulkan settings when importing this kit.	Filip722
 version	1.0.0	2026-12-23	0.2.3
