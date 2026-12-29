@@ -1,3 +1,5 @@
 # kit notes	format 1
+version	2.0.0	2026-12-29	0.3.0
+fixed	Require support for preparing shaders from recorded draws to avoid running out of memory.	Filip722
 version	1.0.0	2026-12-23	0.2.3
 new	Add Splatoon 3 version 12.0.1 with shaders for the expansion content.	Filip722
