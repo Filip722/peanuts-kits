@@ -1,0 +1,27 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor Max"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R1"
+game_version = "1.0.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 9
+tested_on = "2026-12-29"
+by = "Shimirus"
+notes = "About 9 minutes in Episode 1 without menus and loading (estimate, cutscenes may be included), in a run of 11 min 9 s. No fault seen in picture or sound, and the save was kept, but it resumed at the start of the episode: a later checkpoint was probably not reached."
+
+[[device_reports]]
+device = "AYN Thor Max"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R1"
+game_version = "1.0.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 20
+tested_on = "2026-12-29"
+by = "Shimirus"
+notes = "About 20 minutes in Episode 1 without menus and loading (estimate, cutscenes may be included), in a second run of 26 min 6 s, past the tutorial. No fault seen. After closing and starting again, the game resumed from the save at the end of the tutorial."
