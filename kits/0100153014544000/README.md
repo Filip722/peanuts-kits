@@ -19,7 +19,7 @@ Without it the game closes at startup, before the first picture. In the game's s
 DM_GAME_ARGS_ADD=a a a a a a a a a a a a a a a a a a a a
 ```
 
-The cause is in the app. The game writes a zero at the end of each of its arguments (`main+0x2d0870`), and the host gives it `argv[0]` as a string literal (`engine/host/main.c`), which is read-only. The line helps because the game ignores its arguments when it gets more than 20 (`main+0x27f4fc`). It is no longer needed once `argv[0]` is writable.
+The cause is in the app. The game writes a zero at the end of each of its arguments (`main+0x2d0870`), and the host gives it `argv[0]` as a string literal (`engine/host/main.c`), which is read-only. The line helps because the game ignores its arguments when it gets more than 20 (`main+0x27f4fc`). Reported as igawa6/peanuts-native#4149; the line is no longer needed once `argv[0]` is writable.
 
 ## Open
 
