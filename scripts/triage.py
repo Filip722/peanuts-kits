@@ -58,6 +58,8 @@ def newer(a, b):
 
 REPORT_KEYS = ['device', 'gpu', 'driver', 'game_version', 'kit_version', 'app_version', 'status', 'minutes', 'tested_on', 'log', 'by', 'notes']
 
+ATTACHED = r'<img\b[^>]*>|!?\[[^\]]*\]\(https://github\.com/user-attachments/[^)\s]*\)'
+
 
 def reported(s, root=ROOT):
     """A Test report's title ID and its row: the app's block, or the answers without one. (None, {}) when it names no game"""
@@ -97,9 +99,11 @@ def reported(s, root=ROOT):
 
 
 def as_toml(row):
-    """A report for tests.toml. One line each: json's escapes are TOML's too. No backtick, so the text stays inside a comment's block"""
+    """A report for tests.toml. One line each: json's escapes are TOML's too. No backtick, so the text stays inside a comment's block. The notes
+    lose the pictures and files dropped into the form: the app shows the notes as plain text, and the log has a key of its own"""
     said = lambda v: json.dumps(' '.join(v.split())[:300].replace('`', "'"), ensure_ascii=False) if isinstance(v, str) else v
-    return '[[device_reports]]\n' + ''.join(f'{k} = {said(v)}\n' for k, v in row.items())
+    row = {**row, 'notes': re.sub(ATTACHED, ' ', str(row.get('notes', '')))}
+    return '[[device_reports]]\n' + ''.join(f'{k} = {said(v)}\n' for k, v in row.items() if k != 'notes' or v.strip())
 
 
 def test_report(s, root=ROOT):
