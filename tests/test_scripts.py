@@ -105,6 +105,11 @@ class Triage(unittest.TestCase):
         self.assertEqual(title, '0100152000022000')
         self.assertEqual((row['game_version'], row['minutes']), ('1.308e', 21))
 
+    def test_notes_lose_dropped_pictures_and_files(self):
+        said = 'Black shadows. <img width="9" alt="a" src="https://github.com/user-attachments/assets/1" />\n[a.log](https://github.com/user-attachments/files/1/a.log)'
+        self.assertIn('notes = "Black shadows."\n', triage.as_toml({'device': 'Phone', 'notes': said}))
+        self.assertNotIn('notes', triage.as_toml({'device': 'Phone', 'notes': '<img src="https://github.com/user-attachments/assets/1">'}))
+
     def test_app_block_extracts_log_from_what_you_saw(self):
         url = 'https://github.com/user-attachments/files/999/0100152000022000-test.log'
         block = ('# Mario Kart 8 Deluxe, 0100152000022000\n[[device_reports]]\ndevice = "Phone"\ngpu = "Adreno 650"\n'
