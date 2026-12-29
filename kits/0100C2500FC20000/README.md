@@ -24,6 +24,10 @@ The full and targeted scans agreed on 31,224 shader keys, including 3,937 first 
 
 The game uses near = -w. Without a seed or a depth hint, the host prepared shader parts for near = 0 and reported the mismatch when the game started. With `depth_mode gl` the first launch selected near = -w.
 
+On a local build of `3086b5186` with [#3361](https://github.com/igawa6/peanuts-native/pull/3361), Android Prepare built all 31,224 shaders from the 2.0.0 file. The launcher only takes new game switches from a signed kit. With the unsigned file it dropped the recommendation and began preparing all 27,707 pairs. I stopped that launch.
+
+With the same profile bundled in the app, I started on an empty cache, swam, opened the crate and popped three balloons. The floor and ink stayed visible. The game surface averaged 56.96 fps over 75 seconds with a longest interval of 367 ms. The log still reported an unbound color target and a full view format table. On the next launch Turnip prepared all 350 saved pipeline keys in 0.5 s. A signed kit still needs a run.
+
 ## Shader preparation
 
 On an empty cache Android killed the game while preparing 27,707 pairs. Even one worker compiling pair 4 (zero-based) pushed process RSS from 1.35 to 3.92 GiB in 1.2 seconds. The profile recommends Prepare shaders from gameplay (`DM_VK_PSO_DRAW_ONLY=1`). This keeps the complete shader library and reuses pipelines from actual play. The game no longer has to compile the entire pair list at startup. First use can still pause.
