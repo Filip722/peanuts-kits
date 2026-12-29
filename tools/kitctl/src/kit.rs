@@ -603,6 +603,7 @@ mod tests {
                 "shader.ttdat-v13",
                 "shader.nvn-copy-source",
                 "vk.b2t-volume",
+                "vk.b2t-gather",
                 "vk.b2t-grid",
                 "vk.gw-upload",
             ]
@@ -633,6 +634,7 @@ mod tests {
             "shader.ttdat-v13",
             "shader.nvn-copy-source",
             "vk.b2t-volume",
+            "vk.b2t-gather",
             "vk.b2t-grid",
             "vk.gw-upload",
         ] {

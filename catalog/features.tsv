@@ -20,5 +20,6 @@ kit.guest_vulkan	0.3.0	guest_vulkan,guest_spirv	Guest Vulkan and SPIR-V profile 
 shader.ttdat-v13	0.3.0		TT Games version -13 DAT archives and relocated BNSH tables
 shader.nvn-copy-source	0.3.0		Embedded NVN shaders whose code is copied separately from their control sections
 vk.b2t-volume	0.3.0		Vulkan storage mirrors for complete slices of 3D textures
+vk.b2t-gather	0.3.0		Vulkan texture uploads that cross a source buffer boundary
 vk.b2t-grid	0.3.0		Vulkan storage mirrors for uploads above the one-dimensional dispatch limit
 vk.gw-upload	0.3.0		Vulkan uploads of compressed textures after pending GPU copies
