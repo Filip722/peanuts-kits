@@ -609,6 +609,16 @@ mod tests {
                 "vk.hagi",
                 "rewriter.large-modules",
                 "vk.sdk-resolver",
+                "rewriter.il2cpp-tail",
+                "rewriter.scheduled-guard",
+                "shader.renderdragon",
+                "shader.casc",
+                "shader.phyre-compute",
+                "shader.phyre-kit",
+                "nvn.sdk-zero",
+                "vk.pso-draw-only",
+                "kit.aspect-hud",
+                "kit.default-romfs",
             ]
         );
         let check = |needs: &[&str], app: &str, keys: &[&str], baseline: i64| {
@@ -643,6 +653,16 @@ mod tests {
             "vk.hagi",
             "rewriter.large-modules",
             "vk.sdk-resolver",
+            "rewriter.il2cpp-tail",
+            "rewriter.scheduled-guard",
+            "shader.renderdragon",
+            "shader.casc",
+            "shader.phyre-compute",
+            "shader.phyre-kit",
+            "nvn.sdk-zero",
+            "vk.pso-draw-only",
+            "kit.aspect-hud",
+            "kit.default-romfs",
         ] {
             assert!(check(&[gate], "0.3.0", &[], 0).is_empty(), "{gate}");
             assert!(check(&[gate], "0.2.3", &[], 0)[0].contains("min_app must be \"0.3.0\""), "{gate}");
