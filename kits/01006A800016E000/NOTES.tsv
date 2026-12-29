@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.0.3	2026-12-28	0.2.3
+changed	Add Rustendo (13.0.5) and OpenPak (latest) online_play metadata.	davdxpx
 version	1.0.2	2026-12-20	0.2.3
 changed	Available from Peanuts Native 0.2.3.	davdxpx
 version	1.0.1	2026-12-06	0.2.0	0b8b6b9e109d74286ff81ea31a9cc4cc7e0416a8768c6d5b9ec9bc4c8bc94c93
