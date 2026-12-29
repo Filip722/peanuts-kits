@@ -91,6 +91,7 @@ builds = ["v983040\t1.0.15\tmain=1c689518406930512c13ddf4217e7676\tsubsdk0=c8a3c
 android_builds = []
 cheats = []
 devtools = []
+online_play = "openpak@latest"
 capture_keys = "8:A*45/3"
 graphics_scale = []
 scene_arg = []
