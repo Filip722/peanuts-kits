@@ -2,18 +2,19 @@ format = "pnk/1"
 id = "peanuts/0100f19006e04000"
 title_id = "0100F19006E04000"
 name = "LEGO The Incredibles"
-version = "1.0.0"
-released = "2026-12-23"
+version = "2.0.0"
+released = "2026-12-29"
 authors = ["Filip722"]
 license = "GPL-3.0-only"
 source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100F19006E04000"
 
 [abi]
 core_api = 2
-min_app = "0.2.3"
+min_app = "0.3.0"
+needs = ["vk.b2t-volume", "vk.b2t-gather"]
 profile_schema = 8
 shader_chain = 2
-engine_baseline = 3
+engine_baseline = 4
 
 [game]
 program_id = "0100F19006E04000"

@@ -28,8 +28,7 @@ sys_resource	0x0
 address_space	39
 
 # ---- Renderer ----
-# Raise to the volume-mirror gate after the Vulkan dependency lands.
-baseline	3
+baseline	4
 
 # ---- Shader split ----
 shader_groups	/=romfs

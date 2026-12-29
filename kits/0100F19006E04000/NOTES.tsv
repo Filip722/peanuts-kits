@@ -1,3 +1,5 @@
 # kit notes	format 1
+version	2.0.0	2026-12-29	0.3.0
+fixed	Require both texture upload fixes and enable the 3D color table copy when leaving the drill.	Filip722
 version	1.0.0	2026-12-23	0.2.3
 new	Add LEGO The Incredibles 1.0.2 with an optional 60 fps mode.	Filip722

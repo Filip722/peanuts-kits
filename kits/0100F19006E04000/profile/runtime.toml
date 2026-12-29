@@ -89,7 +89,7 @@ name = "LEGO The Incredibles"
 package = "v131072"
 romfs_marker = "GAME.DAT"
 shader_note = "LEGO The Incredibles NVN shaders"
-baseline = 3
+baseline = 4
 builds = ["v131072\t1.0.2\tmain=414d247f3fd8084ebecb2de9c6b07f6e\tsubsdk0=3758eb95355911f578cd54846e006a5a\tsubsdk1=b9f54e24ea38aa8a4971f3ca35d60955\tsdk=9de92bad67c4150268943ab4843ace65"]
 android_builds = []
 cheats = []

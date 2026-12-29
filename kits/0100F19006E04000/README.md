@@ -8,7 +8,9 @@ The profile starts at 30 fps. Display pacing at 60 fps is experimental. In a sho
 
 ## Tested on
 
-AYN Thor, Snapdragon 8 Gen 2, Adreno 740, 12 GB, Android 13, Turnip 27.0.0-R2. The volume fix was tested through the drill transition and all three rescues. The combined build was also tested from a copied street save. Polish speech, text and subtitles were checked. On the first language screen, select Polski.
+AYN Thor, Snapdragon 8 Gen 2, Adreno 740, 12 GB, Android 13. With kit 2.0.0 and both upload fixes on Turnip 27.0.0-R2, the Polish opening and drill fight led to the street with normal colors. Use a new slot and select Polski to repeat this check. Earlier local profile runs covered all three rescues, speech and subtitles.
+
+From a copied street checkpoint, the 60 fps option averaged 55.09 displayed fps over 46 seconds on Turnip. The system driver reached the fight at the default 30 fps. This checkpoint skips the color change.
 
 ## Builds
 
@@ -16,4 +18,4 @@ AYN Thor, Snapdragon 8 Gen 2, Adreno 740, 12 GB, Android 13, Turnip 27.0.0-R2. T
 
 ## Open
 
-The draft needs both shared upload fixes and a baseline that enables the volume mirror before review. The stock driver, two-player play, later missions and selection of the add-on characters remain untested.
+The kit requires both Vulkan upload fixes. Two-player play, later missions, selection of the add-on characters and the drill transition on the system driver remain untested.
