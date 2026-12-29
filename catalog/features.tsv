@@ -17,3 +17,22 @@ friends.play-history-key	0.3.0		Host friends play history key without co-op node
 rewriter.jump-masked-tbnz	0.3.0		NSO rewriter masked tbnz jump-table recognizer (peanuts-native#856)
 movies.eos-last-time	0.3.0		Movie decoder end-of-stream last frame timestamp fix (peanuts-native#1311)
 kit.guest_vulkan	0.3.0	guest_vulkan,guest_spirv	Guest Vulkan and SPIR-V profile keys preserved in .pnk index overlay (peanuts-native#4010)
+shader.ttdat-v13	0.3.0		TT Games version -13 DAT archives and relocated BNSH tables
+shader.nvn-copy-source	0.3.0		Embedded NVN shaders whose code is copied separately from their control sections
+vk.b2t-volume	0.3.0		Vulkan storage mirrors for complete slices of 3D textures
+vk.b2t-gather	0.3.0		Vulkan texture uploads that cross a source buffer boundary
+vk.b2t-grid	0.3.0		Vulkan storage mirrors for uploads above the one-dimensional dispatch limit
+vk.gw-upload	0.3.0		Vulkan uploads of compressed textures after pending GPU copies
+vk.hagi	0.3.0		Hagi Vulkan surfaces and presentation on Android (peanuts-native#2818)
+rewriter.large-modules	0.3.0		ARM64 branch rewriting for modules beyond direct branch range (peanuts-native#1392)
+vk.sdk-resolver	0.3.0		Vulkan function lookup through the guest SDK on Android (peanuts-native#1394)
+rewriter.il2cpp-tail	0.3.0		IL2CPP tail calls through a method and context pair (peanuts-native#2495)
+rewriter.scheduled-guard	0.3.0		ARM64 jump table guards separated by stores and argument moves (peanuts-native#2513)
+shader.renderdragon	0.3.0		NVN material shaders in RenderDragon archives (peanuts-native#1396)
+shader.casc	0.3.0		NVN shaders in Blizzard CASC archives (peanuts-native#1798)
+shader.phyre-compute	0.3.0		Phyre compute programs without graphics headers (peanuts-native#2561)
+shader.phyre-kit	0.3.0		Phyre shader data in split KIT archives (peanuts-native#3525)
+nvn.sdk-zero	0.3.0		NVN initialization with SDK 0.12.17 (peanuts-native#2883)
+vk.pso-draw-only	0.3.0		Vulkan pipeline preparation from recorded draw calls only (peanuts-native#3361)
+kit.aspect-hud	0.3.0		Aspect plans that keep the HUD at its original proportions (peanuts-native#3648)
+kit.default-romfs	0.3.0		Apply a profile resource overlay without a player selecting a variant (peanuts-native#3664)
