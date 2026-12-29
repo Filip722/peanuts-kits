@@ -542,7 +542,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Wife Quest | `010082D014B98000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Wolfenstein II: The New Colossus | `01009040091E0000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 830 (turnip) |
 | Woodo | `01001B90277BE000` | Released | 0.2.3 | - | 3 | Verified | - | shaders | Adreno 740 (turnip) |
-| Xenoblade Chronicles 2 | `0100E95004038000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip) |
+| Xenoblade Chronicles 2 | `0100E95004038000` | Released | 0.2.3 | - | - | 2.1.0: Supported, 3.0.1: Untested | - | fps, shaders | Adreno 740 (turnip) |
 | Xenoblade Chronicles 2 (Japan) | `0100F3400332C000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 840 (turnip), Adreno 840 (qualcomm) |
 | Xenoblade Chronicles 3 | `010074F013262000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Xenoblade Chronicles X: Definitive Edition | `0100453019AA8000` | Released | 0.2.3 | - | - | Experimental | - | fps, aspect, shaders | - |

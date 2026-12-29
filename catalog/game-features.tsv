@@ -485,7 +485,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100E7A019246000	Library Of Ruina	yes	0.2.3		custom		Untested	patches	shaders	
 0100E870163CA000	Batman: Arkham Asylum	yes	0.2.3		custom	3	Verified		fps,shaders	Adreno 735 (qualcomm), Adreno 735 (turnip)
 0100E8B028B54000	Trails in the Sky 2nd Chapter (Asia)	yes	0.2.3		custom	1	Experimental	d16-pass-end	shaders	Adreno 750 (turnip)
-0100E95004038000	Xenoblade Chronicles 2	yes	0.2.3		custom		Supported		fps,shaders	Adreno 740 (turnip)
+0100E95004038000	Xenoblade Chronicles 2	yes	0.2.3		custom		2.1.0: Supported, 3.0.1: Untested		fps,shaders	Adreno 740 (turnip)
 0100EAE010560000	Captain Tsubasa: Rise of New Champions	yes	0.2.3		custom		Supported		fps,shaders	Adreno 825 (turnip), Adreno 740 (turnip), Xclipse 540 (radv)
 0100EB100AB42000	FINAL FANTASY XII THE ZODIAC AGE	yes	0.2.3		custom		Experimental		shaders	Adreno 740 (turnip)
 0100EBF00E702000	STAR OCEAN First Departure R	yes	0.2.3		custom		Untested		shaders	
