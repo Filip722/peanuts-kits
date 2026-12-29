@@ -7,3 +7,19 @@ driver = "Turnip Gen8 V39-patched (Mesa 27.0.0-devel)"
 game_version = "1.1"
 status = "playable"
 notes = "Carried over from README.md: boots through all seven intro movies and title screen into gameplay at 60.0 fps, 0 failed pipelines, no crash."
+
+[[device_reports]]
+device = "AYANEO Pocket FIT"
+gpu = "Adreno 750"
+driver = "Qualcomm 43c70540de"
+game_version = "1.1"
+status = "playable"
+notes = "Kit 1.0.1, Android 14, 0.3.0.6-core.1.6 with the launch metadata workaround described in README.md. Reached Explore the Torrens with lighting and controls. At frame 6300, 260 graphics and 2 compute pipelines, 0 failed. Only the opening room was tested."
+
+[[device_reports]]
+device = "AYANEO Pocket FIT"
+gpu = "Adreno 750"
+driver = "Turnip 27.0.0-R4-patched"
+game_version = "1.1"
+status = "playable"
+notes = "Kit 1.0.1, Android 14, 0.3.0.6-core.1.6 with the launch metadata workaround described in README.md. Reached Explore the Torrens with lighting and controls. At frame 6000, 541 graphics and 6 compute pipelines, 0 failed. Only the opening room was tested."
