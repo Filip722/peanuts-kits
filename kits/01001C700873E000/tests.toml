@@ -1,0 +1,15 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "ayn Odin3"
+gpu = "Adreno 830"
+driver = "Turnip Gen8 V39-patched (Vulkan 1.4.367)"
+game_version = "2.5.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "broken"
+minutes = 0
+tested_on = "2026-12-28"
+log = "https://github.com/user-attachments/files/36938332/01001C700873E000-20261228-183301.log"
+by = "mursaat99"
+notes = "Dont launch direct crash"

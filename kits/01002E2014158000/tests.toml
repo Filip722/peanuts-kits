@@ -1,0 +1,15 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Retroid Pocket 6"
+gpu = "Adreno 740"
+driver = "Turnip 26.3.0-devel"
+game_version = "1.2.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 14
+tested_on = "2026-12-29"
+log = "https://github.com/user-attachments/files/36952807/ff3-kit-1.0.0-retroid-pocket-6.log"
+by = "AlexanderOttenhoff"
+notes = "Update v196608. Played up to getting the airship, nothing looked or sounded wrong. App built from source (0.2.3-dev), Mr. Purple's T30 driver."

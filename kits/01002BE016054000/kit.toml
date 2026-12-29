@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/01002be016054000"
+title_id = "01002BE016054000"
+name = "SD GUNDAM BATTLE ALLIANCE"
+version = "1.0.0"
+released = "2026-12-28"
+authors = ["SolberLight"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01002BE016054000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+engine_baseline = 3
+
+[game]
+program_id = "01002BE016054000"
+engine = "ue4"
+romfs_marker = "Gus/Content/Paks/pakchunk1-Switch.pak"
+
+[builds."1.0.1"]
+main = "0b9f1b331a7d6e73bdacc80200e272e5"
+sdk = "3644a6760469451cabc99f00c540acc2"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

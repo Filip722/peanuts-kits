@@ -1,0 +1,51 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Retroid Pocket 6"
+gpu = "Adreno 740"
+driver = "Qualcomm 676.53"
+game_version = "1.1.3"
+status = "playable"
+tested_on = "2026-12-29"
+notes = "Bundled profile and desktop pack, Korean, Cao Cao in April 195. Sent a spy to Xiaopei and inspected the city report. Short test only."
+
+[[device_reports]]
+device = "Retroid Pocket 6"
+gpu = "Adreno 740"
+driver = "Turnip 26.0.0-R8"
+game_version = "1.1.3"
+status = "playable"
+tested_on = "2026-12-29"
+notes = "Bundled profile and desktop pack, Korean, Cao Cao in April 195. Sent a spy to Xiaopei and inspected the city report. Continued to domestic orders. Short test only."
+
+[[device_reports]]
+device = "Retroid Pocket 6"
+gpu = "Adreno 740"
+driver = "Turnip 26.0.0-R8"
+game_version = "1.1.3"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 10
+tested_on = "2026-12-29"
+notes = "Unsigned kit imported on 0.2.3-dev (3086b51), on-device build, Korean. At least ten minutes of play in a 21-minute session. Council, sworn brother event, debate, mounted duel, save and reload, public order, training and Zhao Yun reunion. See game note for rendering warnings."
+
+[[device_reports]]
+device = "Retroid Pocket 6"
+gpu = "Adreno 740"
+driver = "Turnip 26.0.0-R8"
+game_version = "1.1.3"
+app_version = "0.2.3"
+status = "playable"
+tested_on = "2026-12-29"
+notes = "Bundled profile on 0.2.3-dev (3086b51). Loaded a copied save at the default 30 FPS and with the experimental 60 FPS option. Played three rounds against Xiahou Dun at each rate. Matched motion in the two captures and checked that disabling the option restored 30 FPS after restart."
+
+[[device_reports]]
+device = "Retroid Pocket 6"
+gpu = "Adreno 740"
+driver = "Turnip 26.0.0-R8"
+game_version = "1.1.3"
+app_version = "0.2.3"
+status = "playable"
+tested_on = "2026-12-29"
+notes = "Bundled profile on 0.2.3-dev (3086b51) with the 60 FPS option and frame generation off. SurfaceFlinger measured 59.76 FPS in town and 59.67 in the mounted duel with Xiahou Dun in handheld mode, 59.75 and 59.65 in docked mode. One 37 s town sample and one 47 s recorded duel sample per mode."

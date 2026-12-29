@@ -14,7 +14,7 @@ Profile made from a survey of the user's own `.nup`, read in place (no unpacking
 ## Memory
 
 - NPDM declares **0 MB of system resource** (`sys_resource 0x0`, `IsVirtualAddressMemoryEnabled` false).
-- `main` sets its own heap of at most pool − 64 MB − 96 MB of bss (96 MB `main` bss counted as used); no profile key from a boot yet.
+- `main` sets its own heap of at most pool − 64 MB − 96 MB of bss (96 MB `main` bss counted as used). The rewritten modules take `0x5dac000` (93.7 MiB), so the default 64 MiB made it ask for a heap of `0xc3400000`, more than the pool has beside them, and it stopped in `nninitStartup` on three phones ([#468](https://github.com/davdxpx/peanuts-kits/issues/468), [#431](https://github.com/davdxpx/peanuts-kits/issues/431), [#521](https://github.com/davdxpx/peanuts-kits/issues/521)). `mem_used 0x6000000` is from that sum; no run with it yet.
 - Initial keys from `dm/games/profile_guess.py` (provisional, refine on a real boot): `mem_reserve 0x100000000`, `mem_alias 0x10000000`, `mem_stack 0x10000000`, `app_pool 0xCD500000`, `sys_resource 0x0`.
 
 ## Files and shaders
