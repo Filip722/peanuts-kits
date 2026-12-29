@@ -1,5 +1,7 @@
 # kit notes	format 1
 known	If the language flags are missing, rebuild the game after updating the app.
+version	2.0.1	2026-12-29	0.3.0
+fixed	Check that the app can upload a texture from more than one buffer before building the game.	Filip722
 version	2.0.0	2026-12-27	0.3.0
 fixed	Check for the shader readers and texture copy fixes before building the game.	Filip722
 version	1.1.0	2026-12-26	0.2.3

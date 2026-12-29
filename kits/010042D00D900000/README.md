@@ -4,12 +4,13 @@ This kit covers **1.10.0** (update v589824, main `ec593a5f9552100a9fe95c4ca9e348
 
 ## Prepare and rendering
 
-Kit 2.0.0 requires baseline 4 and five app features. The first targeted release is 0.3.0. Until the changes land, it needs a build with all five. If the app lists missing requirements, update it before building the game.
+Kit 2.0.1 requires baseline 4 and six app features. The first targeted release is 0.3.0. If the app lists missing requirements, update it before building the game.
 
 If you can read the language names but can't see the flags or the selection, check the Prepare log. On Thor an incomplete build went ahead with only 589 of 98,315 shaders. The menu still took input and the subtitles kept playing over black scenes. Polish worked once I rebuilt the game with both readers.
 
 - Use a build with the [DAT reader](https://github.com/igawa6/peanuts-native/pull/2961) and the [executable reader](https://github.com/igawa6/peanuts-native/pull/2962). Rebuild this game once if the old pack is incomplete. Keep the save. The split should find 97,648 shaders in the archives and 667 in the executable. The full and targeted scans agreed on all five tables.
 - Keep the recommended **Background pipelines** setting off. Compiling in the background missed draws in the opening on an earlier build.
+- The [source buffer fix](https://github.com/igawa6/peanuts-native/pull/2980) keeps a texture upload when it spans more than one buffer. An earlier build dropped five such uploads. With the fix I saw a 4 MiB upload cross a boundary during the opening.
 - The [large texture copy fix](https://github.com/igawa6/peanuts-native/pull/3155) at baseline 4 lets Thor dispatch two rows of 32,768 groups. With it disabled the driver limit of 65,535 per row meant skipping those copies. An earlier build showed rainbow lighting in the first Episode IV corridor.
 - The [3D texture fix](https://github.com/igawa6/peanuts-native/pull/2982) keeps all slices of the lighting textures. I also used [uploads after pending copies](https://github.com/igawa6/peanuts-native/pull/4017). Without that change the first draw after a move could briefly use the old contents of a temporary buffer.
 
@@ -40,8 +41,11 @@ On Qualcomm 0x802a4035, the Polish opening reached the title lineup on kits 1.0.
 
 I imported 2.0.0 from a file and rebuilt on Thor with the additional upload fix. The only change inside the kit is the compatibility manifest. The full build took 10 minutes 28 seconds. It found all 98,315 shaders. With an empty pipeline cache on Turnip, I moved the cursor to Polski and watched the intro to the title.
 
+I imported 2.0.1 on a local build of `3086b5186` with all six features. Prepare reused 97,314 shaders and checked 1,001 against fresh translations. All matched. On Turnip I loaded a copy of the Polish Episode IV save, practiced aiming and fought the stormtroopers as Leia. At the 60 fps setting the game surface averaged 57.88 fps over 120 seconds, with a 16.67 ms median and a longest interval of 183.35 ms.
+
 ## Open
 
+- On one 2.0.1 run the renderer bound 747,520 bytes of a 1 MiB storage buffer. I didn't see a visual problem I could tie to it.
 - A texture ID warning (262402 or 262403) still appears. Neither cap logged a missing shader or a skipped 65,536-group copy.
 - The upload fix removed flashes on moved lighting textures. I still saw one bright frame at a scene cut in some runs.
 - I have not checked other episodes, multiplayer, other devices or a released app.
