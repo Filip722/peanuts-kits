@@ -606,6 +606,9 @@ mod tests {
                 "vk.b2t-gather",
                 "vk.b2t-grid",
                 "vk.gw-upload",
+                "vk.hagi",
+                "rewriter.large-modules",
+                "vk.sdk-resolver",
             ]
         );
         let check = |needs: &[&str], app: &str, keys: &[&str], baseline: i64| {
@@ -637,6 +640,9 @@ mod tests {
             "vk.b2t-gather",
             "vk.b2t-grid",
             "vk.gw-upload",
+            "vk.hagi",
+            "rewriter.large-modules",
+            "vk.sdk-resolver",
         ] {
             assert!(check(&[gate], "0.3.0", &[], 0).is_empty(), "{gate}");
             assert!(check(&[gate], "0.2.3", &[], 0)[0].contains("min_app must be \"0.3.0\""), "{gate}");

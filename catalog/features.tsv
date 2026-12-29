@@ -23,3 +23,6 @@ vk.b2t-volume	0.3.0		Vulkan storage mirrors for complete slices of 3D textures
 vk.b2t-gather	0.3.0		Vulkan texture uploads that cross a source buffer boundary
 vk.b2t-grid	0.3.0		Vulkan storage mirrors for uploads above the one-dimensional dispatch limit
 vk.gw-upload	0.3.0		Vulkan uploads of compressed textures after pending GPU copies
+vk.hagi	0.3.0		Hagi Vulkan surfaces and presentation on Android (peanuts-native#2818)
+rewriter.large-modules	0.3.0		ARM64 branch rewriting for modules beyond direct branch range (peanuts-native#1392)
+vk.sdk-resolver	0.3.0		Vulkan function lookup through the guest SDK on Android (peanuts-native#1394)
