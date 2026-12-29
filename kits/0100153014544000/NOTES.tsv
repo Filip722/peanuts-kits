@@ -1,0 +1,4 @@
+# kit notes	format 1
+known	With Peanuts Native 0.2.3 the game closes at startup unless its Extra environment has this line: DM_GAME_ARGS_ADD=a a a a a a a a a a a a a a a a a a a a
+version	1.0.0	2026-12-29	0.2.3
+new	First kit for version 1.0.4.	Shimirus

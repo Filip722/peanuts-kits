@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/01007cd01fae0000"
+title_id = "01007CD01FAE0000"
+name = "BAKERU"
+version = "1.0.0"
+released = "2026-12-29"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007CD01FAE0000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01007CD01FAE0000"
+engine = "unity"
+romfs_marker = "Data/data.unity3d"
+
+[builds."1.0.2.1"]
+main = "a0a5b35fb696ae31e7397596b7015a48"
+sdk = "1ea0b9fe6cd6867b18e374a5d53d7950"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

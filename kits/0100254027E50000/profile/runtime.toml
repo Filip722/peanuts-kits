@@ -87,7 +87,10 @@ package = "v131072"
 romfs_marker = "data/map_1_00.dat"
 shader_note = "Village in the Shade shaders"
 baseline = 0
-builds = ["v131072\t1.3.1\tmain=8a367b36955ba1c7dd93e8ee25a161b7\tsdk=190030518b5d64e5d87b84bc54661af9"]
+builds = [
+    "v0\t1.0.0\tmain=4c36bd67effc6f7a51f6fb85715c60b6\tsdk=190030518b5d64e5d87b84bc54661af9",
+    "v131072\t1.3.1\tmain=8a367b36955ba1c7dd93e8ee25a161b7\tsdk=190030518b5d64e5d87b84bc54661af9",
+]
 android_builds = []
 cheats = []
 devtools = []

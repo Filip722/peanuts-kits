@@ -2,9 +2,9 @@ format = "pnk/1"
 id = "peanuts/0100254027e50000"
 title_id = "0100254027E50000"
 name = "Village in the Shade"
-version = "1.0.0"
-released = "2026-12-18"
-authors = ["intermission88"]
+version = "1.1.0"
+released = "2026-12-24"
+authors = ["intermission88", "vfvx001"]
 license = "GPL-3.0-only"
 source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100254027E50000"
 
@@ -18,6 +18,12 @@ shader_chain = 2
 program_id = "0100254027E50000"
 engine = "custom"
 romfs_marker = "data/map_1_00.dat"
+
+[builds."1.0.0"]
+main = "4c36bd67effc6f7a51f6fb85715c60b6"
+sdk = "190030518b5d64e5d87b84bc54661af9"
+status = "supported"
+shaders = "base"
 
 [builds."1.3.1"]
 main = "8a367b36955ba1c7dd93e8ee25a161b7"
