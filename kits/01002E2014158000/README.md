@@ -4,13 +4,14 @@ SQUARE ENIX CO., LTD. **Unity 2020.3.37f1** (`Data/globalgamemanagers`), renderi
 
 ## Status
 
-**Reaches the frame loop and runs at about 60 fps on a Turnip driver.** `game.tsv` and the shader tables are the generated ones; the memory keys and `romfs_marker` were set by hand.
+**Playable at about 60 fps on a Turnip driver, up to the airship so far.** `game.tsv` and the shader tables are the generated ones; the memory keys and `romfs_marker` were set by hand.
 
 ## Tested on
 
-Retroid Pocket 6 (Adreno 740, Android 13), Turnip (PurpleVK 26.3.0-devel, git-62ac221a33), the game at v196608. The app's own profile was used, with the same settings as this kit.
+Retroid Pocket 6 (Adreno 740, Android 13), Turnip (PurpleVK 26.3.0-devel, git-62ac221a33), the game at v196608.
 
-- 2026-12-01, app 0.1.9-dev: 30,288 frames, median 59.9 fps, frame time p50 16.73 ms, footprint up to 1,669 MiB. No `[RED]` line beyond the expected stubs. How far the game was played is not in the log.
+- 2026-12-29, kit 1.0.0, app 0.2.3-dev: played up to getting the airship. 64,804 frames (about 18 minutes, 14.7 from the first save to the last), median 59.8 fps, frame time p50 16.73 ms, footprint up to 1,901 MiB, no `[RED]` line. The footprint rose through the run, more slowly near its end.
+- 2026-12-01, app 0.1.9-dev with the same settings in the app's own profile: 30,288 frames, median 59.9 fps, footprint up to 1,669 MiB.
 
 ## Builds
 
@@ -29,7 +30,7 @@ The kit is for v196608, display version 1.2.0.
 
 ## Memory
 
-`mem_reserve 0x440000000`, `mem_alias 0x400000000`, `mem_stack 0x28000000`, `app_pool 0xCD500000` and `sys_resource 0x1000000` are FINAL FANTASY's values, not measured on this game. The generated defaults (4.375 GB alias, 256 MB stack) crashed [FINAL FANTASY](../01000EA014150000/README.md#memory) on area loads.
+`mem_reserve 0x440000000`, `mem_alias 0x400000000`, `mem_stack 0x28000000`, `app_pool 0xCD500000` and `sys_resource 0x1000000` are FINAL FANTASY's values, unchanged here. The generated defaults (4.375 GB alias, 256 MB stack) crashed [FINAL FANTASY](../01000EA014150000/README.md#memory) on area loads.
 
 ## Found on this game
 
