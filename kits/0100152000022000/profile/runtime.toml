@@ -95,7 +95,7 @@ android_builds = []
 cheats = []
 devtools = []
 local_play = "tested\tMario Kart|Wireless Play|race"
-online_play = "nextendo"
+online_play = "rustendo:mk8dx@4.0.1/tested openpak@latest/tested"
 graphics_scale = []
 scene_arg = []
 
