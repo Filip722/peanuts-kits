@@ -4,7 +4,6 @@ program_id	010019D01D736000
 name	ROMANCE OF THE THREE KINGDOMS 8 REMAKE (Asia)
 ipa	RomanceOfTheThreeKingdoms8RemakeAsia.ipa
 app_category	public.app-category.strategy-games
-pad_layout	full
 
 build	v851968	1.1.3	main=b02fc04bb9b9ad3c694d28b6af62725c	subsdk0=2f9e7f4ec017bb00e214af7c2fd70f4b	sdk=311deab1f062b504f3d646a49ddcd4e8
 package	v851968
@@ -12,8 +11,9 @@ shader_versions	v851968
 
 modules	main subsdk0 sdk
 romfs_marker	0002/root.rdb
-zip_store	.fdata:.file:.rdb:.webm:.metallib
+zip_store	.fdata:.file:.rdb:.webm
 
+# guess: Memory layout and allowance follow the other regional build.
 mem_reserve	0x100000000
 mem_alias	0x10000000
 mem_stack	0x10000000

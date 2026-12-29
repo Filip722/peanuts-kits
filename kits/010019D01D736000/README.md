@@ -4,7 +4,7 @@
 
 Reached player control on Android 13 on a Retroid Pocket 6 (Adreno 740, 12 GB). Only update 1.1.3 (v851968), program 0, is profiled. No DLC was included in the local build.
 
-## Build
+## Builds
 
 The game uses KTGL, NVN and SDK 17.5.3. The SDK and movie module match the [other regional release](../0100C2A01A730000/README.md). The main build differs. The Asian shader split found the same shader keys and pairs, but all 149 locations in main differ. The remaining 59,214 shaders come from RDB archives. The pipeline manifest and binding requests come from the other kit.
 
@@ -12,7 +12,9 @@ The game uses KTGL, NVN and SDK 17.5.3. The SDK and movie module match the [othe
 
 The macOS packer rewrote main, subsdk0 and sdk and built a 2,147.1 MiB Android pack. All 59,363 shaders translated. All 89,598 SPIR-V modules, including variants, passed spirv-val for Vulkan 1.3. The packed library matched the validated library byte for byte.
 
-## Device tests
+On macOS the full scan of 417 files took 10.72 s. A targeted scan of the three files with shaders took 8.24 s. Both produced byte-identical shader maps, shader facts, shader pairs and pipeline pairs.
+
+## Tested on
 
 Peanuts Native 0.2.3-dev (3086b51) with the bundled profile and desktop pack, separate empty saves and fresh caches. Both runs used Korean and the default frame rate. In the April 195 scenario as Cao Cao, the player selected Xiaopei for espionage, sent an officer and opened the city report. Turnip also reached domestic orders.
 
@@ -22,6 +24,10 @@ Peanuts Native 0.2.3-dev (3086b51) with the bundled profile and desktop pack, se
 | Turnip 26.0.0 R8 | 29.7 fps | 24 fps | 33.38 ms | 1105.42 ms | 2571 MiB |
 
 Session figures include startup, movies and menus. Each run included about two minutes after reaching the council. Both were stopped from the test app. These were short functional checks with screen recording, not a sustained performance comparison.
+
+### Android smoke test
+
+The included route starts with an empty save. On the RP6 with Turnip R8 and the bundled profile at 30 FPS, the new game guide appeared by 33 s. By 55 s the game had presented at least 1,431 frames and was waiting at the new game selection screen.
 
 ### Imported kit on RP6
 
