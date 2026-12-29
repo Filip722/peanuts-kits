@@ -99,6 +99,7 @@ android_builds = [
 ]
 cheats = []
 devtools = []
+online_play = "openpak@latest"
 graphics_scale = []
 scene_arg = []
 
