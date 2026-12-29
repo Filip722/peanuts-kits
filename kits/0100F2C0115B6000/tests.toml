@@ -68,3 +68,27 @@ status = "playable"
 minutes = 13
 tested_on = "2026-12-28"
 by = "Code317"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip Adreno Driver T31v2 (@Mr_Purple_666) (27.0.0-T31v2-1.4.368)"
+game_version = "1.4.3"
+kit_version = "1.1.6"
+app_version = "0.2.3"
+status = "playable"
+tested_on = "2026-12-28"
+by = "manutortosa"
+
+[[device_reports]]
+device = "motorola moto g56 5G"
+gpu = "PowerVR BXM-8-256"
+driver = "PowerVR 25.1@6715691"
+game_version = "1.4.3"
+kit_version = "1.1.6"
+app_version = "0.2.3"
+status = "menus"
+minutes = 1
+tested_on = "2026-12-28"
+by = "Jgamer69"
+notes = "<img width=\"2400\" height=\"1080\" alt=\"Screenshot_20261228-183651_Peanuts Native\" src=\"https://github.com/user-attachments/assets/f4572ad5-5301-4ce5-a98e-6cf3f7e72c21\" /> <img width=\"2400\" height=\"1080\" alt=\"Screenshot_20261228-183634_Peanuts Native\" src=\"https://github.com/user-attachments/assets/c62"

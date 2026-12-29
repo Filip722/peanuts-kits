@@ -8,3 +8,17 @@ game_version = "1.0.2"
 status = "playable"
 minutes = 12.9
 notes = "From README.md: Played from a new game past the first boss. No crash. Frame rate drops to about 49 fps at the boss."
+
+[[device_reports]]
+device = "ayn Odin3 Portal"
+gpu = "Adreno 830"
+driver = "Turnip v27.0.0-R4-patched (Vulkan 1.4.370)"
+game_version = "1.0.3"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 20
+tested_on = "2026-12-29"
+log = "https://github.com/user-attachments/files/36949352/010056B015FE8000-20261229-100822.log"
+by = "Lma333Prog"
+notes = "Runs very well no bugs [010056B015FE8000-20261229-100822.log](https://github.com/user-attachments/files/36949347/010056B015FE8000-20261229-100822.log)"

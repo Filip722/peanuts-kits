@@ -17,3 +17,16 @@ game_version = "2.0.2.2"
 app_version = "0.1.9"
 status = "ingame"
 notes = "From igawa6/peanuts-native#990: Played. The frame rate drops to between 20 and 40 with many pieces on the screen."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip Adreno Driver T30 (@Mr_Purple_666) (26.3.0-T30-1.4.359)"
+game_version = "2.0.2.2"
+kit_version = "1.0.3"
+app_version = "0.2.3"
+status = "playable"
+minutes = 10
+tested_on = "2026-12-28"
+by = "gonzy24"
+notes = "No issues. See my log."

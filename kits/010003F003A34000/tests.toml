@@ -16,3 +16,16 @@ game_version = "1.0.2"
 status = "menus"
 tested_on = "2026-11-20"
 notes = "From README.md: Black 3D scenes fixed; title and Oak's lab draw, a few dark pixels flicker; intro not rerun."
+
+[[device_reports]]
+device = "Google Pixel 11"
+gpu = "ANGLE (Imagination Technologies, Vulkan 1.4.344 (PowerVR C-Series CXTP-48-1536 MC1 (0x70061042)), PowerVR C-Series Vulkan Driver-1.677.310)"
+driver = "PowerVR 26.1@6967606"
+game_version = "1.0.2"
+kit_version = "1.0.3"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 1
+tested_on = "2026-12-28"
+by = "SuperSonicB11"
+notes = "Only the silhouette of assets are displaying while playing the game: characters appear as shadows, as well as the starting menu. <img width=\"2424\" height=\"1080\" alt=\"Screenshot_20261228-171119\" src=\"https://github.com/user-attachments/assets/f7304536-d9cb-491f-a755-a59e14332639\" /> <img width=\"2424\""

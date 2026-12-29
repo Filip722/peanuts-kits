@@ -1,0 +1,14 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Redmagic 11 pro"
+gpu = "Adreno 840"
+driver = "Turnip Adreno Driver T30 Mr. Purple"
+game_version = "1.60"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "broken"
+tested_on = "2026-12-29"
+log = "https://github.com/user-attachments/files/36949253/build-log-0100BF500207C000-20261229-085410-df3e00fd572a41fbb908bdf2a9e19f9b.zip"
+by = "eraseredz6691"
+notes = "<img width=\"1215\" height=\"1245\" alt=\"Screenshot_Peanuts Native_20261229_093545\" src=\"https://github.com/user-attachments/assets/60a18f33-1ee0-465d-978f-cfe022c0149b\" />"
