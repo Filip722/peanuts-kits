@@ -2,15 +2,16 @@ format = "pnk/1"
 id = "peanuts/01008cd0172d6000"
 title_id = "01008CD0172D6000"
 name = "DREDGE"
-version = "1.0.0"
-released = "2026-12-23"
+version = "2.0.0"
+released = "2026-12-29"
 authors = ["Filip722"]
 license = "GPL-3.0-only"
 source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008CD0172D6000"
 
 [abi]
 core_api = 2
-min_app = "0.2.3"
+min_app = "0.3.0"
+needs = ["rewriter.il2cpp-tail"]
 profile_schema = 8
 shader_chain = 2
 engine_baseline = 3

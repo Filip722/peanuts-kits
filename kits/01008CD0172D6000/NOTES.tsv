@@ -1,3 +1,5 @@
 # kit notes	format 1
+version	2.0.0	2026-12-29	0.3.0
+fixed	Check that Prepare can handle the method calls in this build.	Filip722
 version	1.0.0	2026-12-23	0.2.3
 new	Add DREDGE 1.5.3 with four add-ons and an optional 60 fps mode.	Filip722
