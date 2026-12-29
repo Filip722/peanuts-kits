@@ -37,7 +37,9 @@ I repeated the 60 fps run on kit 2.0.0 with the upload fix. I played past the fi
 
 AYN Thor, Snapdragon 8 Gen 2, Adreno 740, 12 GB, Android 13. I imported kit 1.1.0 from a file, rebuilt on the phone and used Turnip 27.0.0-R2. The test app was a local 0.2.3-skyfix-dev build on `15348bac7` with the two readers, [source gathering](https://github.com/igawa6/peanuts-native/pull/2980), [3D texture uploads](https://github.com/igawa6/peanuts-native/pull/2982) and the large texture fix. The game had the Polish Language Pack and Mumble Mode installed.
 
-On Qualcomm 0x802a4035, the Polish opening reached the title lineup on kits 1.0.0, 1.1.0 and 2.0.0. I observed a long pause just before the title on 2.0.0. I didn't test gameplay or 60 fps on that driver.
+On Qualcomm 0x802a4035, the Polish opening reached the title lineup on kits 1.0.0, 1.1.0 and 2.0.0. I observed a long pause just before the title on 2.0.0. I only checked the opening on those versions.
+
+On Qualcomm 0x802a4035 with 2.0.1 I got through the Polish intro and moved Leia around the first corridor in Episode IV. With the cap set to 60 fps, the game surface averaged 35.11 fps over 35 seconds there. I saw longer pauses near the title, including one frame that took about three seconds.
 
 I imported 2.0.0 from a file and rebuilt on Thor with the additional upload fix. The only change inside the kit is the compatibility manifest. The full build took 10 minutes 28 seconds. It found all 98,315 shaders. With an empty pipeline cache on Turnip, I moved the cursor to Polski and watched the intro to the title.
 
