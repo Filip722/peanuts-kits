@@ -75,3 +75,16 @@ minutes = 70
 tested_on = "2026-12-26"
 by = "far82east-dev"
 notes = "Game is playable on ayn odin2 portal 8gb ram. But after awhile roughly after half an hour slowly it is getting twitchy the fps getting lower and lower until the game crash. I suspect the ram usage keep increasing until it max out without the ability to flush out unused old files / textures on the ra"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.0.5"
+kit_version = "1.1.6"
+app_version = "0.2.3-dev"
+status = "playable"
+minutes = 10
+tested_on = "2026-12-29"
+by = "Filip722"
+notes = "Local kit on 3086b518 with Native #3920, #4140 and #4141. Try anyway for two shaders. Flew in from South Hogwarts, landed and walked past the Bell Tower in daylight. The ground stayed visible on foot and on a broom past the Quidditch pitch. Mostly 30 fps with a few short pauses."
