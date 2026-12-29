@@ -27,6 +27,9 @@ mem_reserve	0x100000000
 mem_alias	0x10000000
 mem_stack	0x10000000
 app_pool	0xCD500000
+# The rewritten main, subsdk0 and sdk take 0x5dac000 (93.7 MiB), more than the 64 MiB a game is told by default. main then asks for a heap of 0xc3400000,
+# which does not fit beside them, and stops in nninitStartup (three logs, Adreno 710 and 830). With 96 MiB it asks for 0xc1400000, which fits.
+mem_used	0x6000000
 sys_resource	0x0
 shader_groups	
 shader_note	GOD EATER 3 shaders
