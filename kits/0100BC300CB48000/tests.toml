@@ -30,4 +30,4 @@ minutes = 6
 tested_on = "2026-12-29"
 log = "https://github.com/user-attachments/files/36971321/0100BC300CB48000-20261229-151000.log"
 by = "The-Fugox"
-notes = "The game runs fine generally, but will eventually crash when entering a battle. It seems to happen faster in areas that are more taxing to render, but also happens after extended play sessions with many battle or zone transitions. crash-host: SIGSEGV, write of nro705+0x2000 (accerr), pc libnxhost.so"
+notes = "Runs fine in general, but sooner or later closes when a battle starts, earlier in heavy areas (SIGSEGV, write of nro705+0x2000)."

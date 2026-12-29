@@ -29,4 +29,4 @@ minutes = 1
 tested_on = "2026-12-29"
 log = "https://github.com/user-attachments/files/36978905/01002E7016C46000-20261229-123516.log"
 by = "eelizamitchell"
-notes = "Game crashes upon pressing any button at the startup screen. Received attached error messages. <img width=\"1920\" height=\"1080\" alt=\"Screenshot_20261229-123858\" src=\"https://github.com/user-attachments/assets/5a4b8087-a6e2-42bf-88b7-a447e795da9c\" /> <img width=\"1920\" height=\"1080\" alt=\"Screenshot_202"
+notes = "Closes when a button is pressed on the start screen: the game stops itself (nn::diag abort, main+0x6ec61c)."

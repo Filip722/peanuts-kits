@@ -60,7 +60,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Atelier Yumia: The Alchemist of Memories & the Envisioned Land (Japanese version) | `010054A020574000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Baba Is You | `01002CD00A51C000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Balatro | `0100CD801CE5E000` | Released | 0.2.3 | - | - | Broken | - | shaders | Adreno 740 (turnip), Adreno 825 (turnip), Adreno 830 (turnip) |
-| BALL x PIT | `010086A022444000` | Released | 0.2.3 | - | - | 1.308: Supported, 1.293: Untested | - | recommend, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
+| BALL x PIT | `010086A022444000` | Released | 0.2.3 | - | - | 1.308: Supported, 1.293: Untested | - | recommend, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Mali-G715 (arm) |
 | Bastion | `010038600B27E000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 830 (turnip) |
 | Batman: Arkham Asylum | `0100E870163CA000` | Released | 0.2.3 | - | 3 | Verified | - | fps, shaders | Adreno 735 (qualcomm), Adreno 735 (turnip) |
 | Batman: Arkham City | `01003F00163CE000` | Released | 0.2.3 | - | 3 | Verified | - | fps, shaders | Adreno 735 (qualcomm), Adreno 735 (turnip) |
@@ -78,7 +78,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | BLAZBLUE CENTRALFICTION Special Edition | `0100EE800C93E000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Bloodstained: Curse of the Moon | `01004B800AF5A000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Bloodstained: Curse of the Moon 2 | `01004680124E6000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
-| Bloodstained: Ritual of the Night | `0100BF500207C000` | Released | 0.2.3 | - | - | Broken | - | fps, shaders | Adreno 840 (turnip) |
+| Bloodstained: Ritual of the Night | `0100BF500207C000` | Released | 0.2.3 | - | - | Untested | - | fps, shaders | - |
 | Bluey: The Videogame | `01008C2019598000` | Released | 0.2.3 | - | - | Supported | - | shaders, prewarm | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Boomerang Fu | `010081A00EE62000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 750 (turnip) |
 | Borderlands 3 Ultimate Edition | `01009970122E4000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
@@ -207,7 +207,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Hotline Miami | `0100D0E00E51E001` | Released | 0.2.3 | - | 1 | Supported | - | shaders | Adreno 740 (qualcomm), Adreno 740 (turnip) |
 | Hotline Miami 2: Wrong Number | `0100D0E00E51E002` | Released | 0.2.3 | - | 1 | Supported | - | shaders | Adreno 740 (qualcomm), Adreno 740 (turnip) |
 | Hyrule Warriors: Age of Calamity | `01002B00111A2000` | Released | 0.2.3 | - | - | Supported | patches | fps, shaders, prewarm | Adreno 740 (turnip), Adreno 740 (qualcomm) |
-| Hyrule Warriors: Definitive Edition | `0100AE00096EA000` | Released | 0.2.3 | - | - | Supported | extra-py | fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 830 (turnip) |
+| Hyrule Warriors: Definitive Edition | `0100AE00096EA000` | Released | 0.2.3 | - | - | Supported | extra-py | fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 830 (turnip), Adreno 730 (turnip) |
 | Iconoclasts | `0100BC60099FE000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | INAZUMA ELEVEN: Victory Road | `0100B36008F90000` | Released | 0.2.3 | - | 1 | Experimental | - | fps, shaders | Adreno 740 (turnip) |
 | Inscryption | `010027F017B12000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (qualcomm), Adreno 740 (turnip) |
@@ -242,15 +242,15 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | LIVE A LIVE | `0100C29017106000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 750 (turnip) |
 | Live A Live | `0100CF801776C000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Logic Pic | `0100ADE018E72000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
-| LOLLIPOP CHAINSAW RePOP | `0100DD301A686000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 825 (turnip) |
+| LOLLIPOP CHAINSAW RePOP | `0100DD301A686000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 825 (turnip), Adreno 740 (turnip) |
 | Lonely Mountains: Downhill | `0100A0C00E0DE000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
-| Luigi's Mansion 3 | `0100DCA0064A6000` | Released | 0.2.3 | - | - | Supported | - | options, recommend, fps, aspect, shaders, prewarm | Adreno 740 (turnip), Mali-G615 (panvk) |
+| Luigi's Mansion 3 | `0100DCA0064A6000` | Released | 0.2.3 | - | - | Supported | - | options, recommend, fps, aspect, shaders, prewarm | Adreno 740 (turnip), Mali-G615 (panvk), Adreno 840 (turnip) |
 | Magical Girl Witch Trials | `01006C5027060000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Mario & Luigi: Brothership | `01006D0017F7A000` | Released | 0.2.3 | - | - | Supported | - | recommend, fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Mario + Rabbids Kingdom Battle | `010067300059A000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Mario + Rabbids® Sparks of Hope | `0100317013770000` | Released | 0.2.3 | - | - | Verified | - | shaders | Adreno 810 (turnip), Adreno 740 (turnip) |
 | Mario Kart 8 Deluxe | `0100152000022000` | Released | 0.2.3 | - | - | 4.0.0: Untested, 4.0.1: Supported | patches | aspect, local-play, online-play, shaders | Adreno 740 (turnip) |
-| Mario Party Superstars | `01006FE013472000` | Released | 0.2.3 | - | - | Supported | - | online-play, shaders | Adreno 740 (turnip) |
+| Mario Party Superstars | `01006FE013472000` | Released | 0.2.3 | - | - | Supported | - | online-play, shaders | Adreno 740 (turnip), Adreno 830 (turnip) |
 | Mario Tennis Aces | `0100BDE00862A000` | Released | 0.2.3 | - | - | Supported | - | online-play, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Mario vs. Donkey Kong | `0100B99019412000` | Released | 0.2.3 | - | - | Supported | patches | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 722 (turnip) |
 | Marvel Ultimate Alliance 3: The Black Order | `010060700AC50000` | Released | 0.2.3 | - | 2 | Verified | - | recommend, fps, shaders | Adreno 740 (qualcomm), Adreno 740 (turnip), Adreno 825 (turnip) |
@@ -375,7 +375,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Pokémon Sword | `0100ABF008968000` | Released | 0.2.3 | - | - | Supported | patches | fps, aspect, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Pokémon Violet | `01008F6008C5E000` | Released | 0.2.3 | - | - | 1.0.0: Untested, 4.0.0: Experimental | - | fps, shaders | Adreno 740 (turnip) |
 | Pokémon: Let's Go, Eevee! | `0100187003A36000` | Released | 0.2.3 | - | - | Experimental | - | shaders | Adreno 740 (turnip) |
-| Pokémon: Let's Go, Pikachu! | `010003F003A34000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), ANGLE (Imagination Technologies, Vulkan 1.4.344 (PowerVR C-Series CXTP-48-1536 MC1 (0x70061042)), PowerVR C-Series Vulkan Driver-1.677.310) (imagination) |
+| Pokémon: Let's Go, Pikachu! | `010003F003A34000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), PowerVR CXTP-48-1536 (imagination) |
 | Portal | `01007BB017812000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Portal 2 | `0100ABD01785C000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Prince of Persia: The Lost Crown | `0100210019428000` | Released | 0.2.3 | - | 2 | Supported | - | shaders | Adreno 740 (turnip) |
@@ -409,7 +409,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Scott Pilgrim vs. The World: The Game | `0100394011C30000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 650 (turnip) |
 | SD GUNDAM BATTLE ALLIANCE | `010080001783A000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 750 (turnip) |
 | Sea of Stars | `01008C0016544000` | Released | 0.2.3 | - | - | 1.0.45861: Untested, 2.0.59001: Untested, 3.0.60151: Supported | - | recommend, fps, shaders | Adreno 750 (turnip), Adreno 750 (qualcomm) |
-| Shantae: Half-Genie Hero | `0100AE0003424000` | Released | 0.2.3 | - | 3 | Supported | - | shaders | Adreno 740 (turnip) |
+| Shantae: Half-Genie Hero | `0100AE0003424000` | Released | 0.2.3 | - | 3 | Supported | - | shaders | Adreno 740 (turnip), Adreno 750 (turnip) |
 | Shin chan: Me and the Professor on Summer Vacation -The Endless Seven-Day Journey- | `01005F0017566000` | Released | 0.2.3 | - | 3 | Supported | - | fps, shaders | Adreno 740 (qualcomm), Adreno 740 (turnip) |
 | Shin chan: Shiro and the Coal Town | `010049901D704000` | Released | 0.2.3 | - | 3 | Supported | - | shaders | Adreno 740 (qualcomm), Adreno 740 (turnip) |
 | Shin Megami Tensei III Nocturne HD Remaster | `01003B0012DC2000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
@@ -423,12 +423,12 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | SIGNALIS | `0100307018934000` | Released | 0.2.3 | - | 2 | Supported | - | recommend, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Silver Pines | `0100D5B026844000` | Released | 0.2.3 | - | - | Verified | - | shaders | Adreno 740 (turnip) |
 | Slots & Daggers | `0100A23026CF6000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 650 (turnip), Adreno 740 (qualcomm) |
-| Sonic Frontiers | `01004AD014BF0000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 830 (turnip) |
+| Sonic Frontiers | `01004AD014BF0000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 830 (turnip), Adreno 725 (turnip) |
 | Sonic Racing CrossWorlds | `01006E001823C000` | Released | 0.2.3 | - | 3 | Supported | - | fps, shaders | Adreno 740 (turnip) |
 | Sonic Superstars | `01008F701C074000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | SONIC X SHADOW GENERATIONS | `01005EA01C0FC000` | Released | 0.2.3 | - | 1 | Supported | - | fps, shaders | Adreno 740 (turnip) |
 | SONIC X SHADOW GENERATIONS - Sonic Generations | `01005EA01C0FC001` | Released | 0.2.3 | - | 1 | Experimental | - | shaders | Adreno 740 (turnip) |
-| South Park: The Fractured but Whole | `01008F2005154000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
+| South Park: The Fractured but Whole | `01008F2005154000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
 | South Park: The Stick of Truth | `010095300B6A4000` | Released | 0.2.3 | - | - | Untested | patches | shaders | - |
 | South Park™: The Stick Of Truth™ | `010043600B6A6000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Spiritfarer | `0100BD400DC52000` | Released | 0.2.3 | - | - | Verified | - | shaders | Adreno 735 (qualcomm), Adreno 735 (turnip) |
@@ -459,9 +459,9 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | SUPER BOMBERMAN R 2 | `0100B87017D94000` | Released | 0.2.3 | - | 3 | Verified | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Super Mario 3D All-Stars | `010049900F546000` | Released | 0.2.3 | - | - | Experimental | - | shaders | Adreno 825 (turnip), Adreno 830 (qualcomm), Adreno 740 (turnip) |
 | Super Mario 3D World + Bowser's Fury | `010028600EBDA000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
-| Super Mario Bros. Wonder | `010015100B514000` | Released | 0.2.3 | - | - | 1.0.0: Untested, 1.0.1: Untested, 1.2.0: Untested, 1.2.1: Supported | - | fps, aspect, online-play, shaders, prewarm | Adreno 740 (turnip), Adreno 740 (qualcomm) |
-| Super Mario Galaxy | `010099C022B96000` | Released | 0.2.3 | - | - | Broken | - | shaders | Adreno 740 (turnip), Adreno 830 (turnip) |
-| Super Mario Galaxy 2 | `0100FD8022DAA000` | Released | 0.2.3 | - | - | Broken | - | shaders | Adreno 825 (turnip), Adreno 830 (turnip) |
+| Super Mario Bros. Wonder | `010015100B514000` | Released | 0.2.3 | - | - | 1.0.0: Untested, 1.0.1: Untested, 1.2.0: Untested, 1.2.1: Supported | - | fps, aspect, online-play, shaders, prewarm | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 650 (turnip) |
+| Super Mario Galaxy | `010099C022B96000` | Released | 0.2.3 | - | - | Broken | - | shaders | Adreno 740 (turnip), Adreno 830 (turnip), Adreno 829 (turnip) |
+| Super Mario Galaxy 2 | `0100FD8022DAA000` | Released | 0.2.3 | - | - | Broken | - | shaders | Adreno 825 (turnip), Adreno 830 (turnip), Adreno 829 (turnip) |
 | Super Mario Odyssey | `0100000000010000` | Released | 0.2.3 | - | - | 1.3.0: Untested, 1.4.1: Supported | - | aspect, shaders, prewarm | Adreno 740 (turnip), Adreno 830 (turnip), Adreno 830 (qualcomm) |
 | Super Mario Party | `010036B0034E4000` | Coming | 0.3.0 | hid.vibration-session | - | Supported | - | shaders | Adreno 740 |
 | Super Mario Party Jamboree | `0100965017338000` | Released | 0.2.3 | - | 2 | Supported | - | online-play, shaders | Adreno 740 (turnip), Adreno 830 (turnip) |
@@ -502,7 +502,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | The Mortuary Assistant | `010068201A48C000` | Released | 0.2.3 | - | - | Supported | - | shaders | Mali-G720 (panvk) |
 | The Rogue Prince of Persia | `01008D9022462000` | Released | 0.2.3 | - | 3 | Supported | - | fps, shaders | Adreno 740 (turnip) |
 | The Stretchers | `0100AA400A238000` | Released | 0.2.3 | - | 3 | Supported | - | shaders | Adreno 740 (turnip) |
-| The Walking Dead: The Complete First Season | `010029200B6AA000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 750 (turnip), Adreno 750 (qualcomm) |
+| The Walking Dead: The Complete First Season | `010029200B6AA000` | Released | 0.2.3 | - | - | Verified | - | shaders | Adreno 750 (turnip), Adreno 750 (qualcomm), Adreno 825 (turnip) |
 | The War of Genesis: Remnants of Gray | `0100276019E96000` | Released | 0.2.3 | - | - | 1.0.0: Untested, 1.1.0: Supported | - | shaders | Adreno 750 (turnip) |
 | The Witcher 3: Wild Hunt | `0100E67012924000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip), Adreno 735 (turnip) |
 | The Witcher 3: Wild Hunt - Complete Edition | `01003D100E9C6000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders, prewarm | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 829 (turnip), Adreno 725 (turnip) |

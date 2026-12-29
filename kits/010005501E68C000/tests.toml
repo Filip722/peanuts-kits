@@ -11,4 +11,4 @@ status = "playable"
 minutes = 13
 tested_on = "2026-12-28"
 by = "gonzy24"
-notes = "No issues after 13 minutes of gameplay testing. Look at log for the full report"
+notes = "No issues."

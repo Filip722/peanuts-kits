@@ -27,4 +27,4 @@ status = "ingame"
 minutes = 1
 tested_on = "2026-12-29"
 by = "dfffffqwwed-creator"
-notes = "كنت العب اللعبه وعند منطقه معينه تخرج من اللعبه اعتقد بسبب ذاكره الوصول العشوائي"
+notes = "Runs, but closes at a certain place. The player thinks the phone runs out of memory."
