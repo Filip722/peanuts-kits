@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 26.3.0-devel"
+game_version = "1.2.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "menus"
+tested_on = "2026-12-29"
+by = "SeverusQT"
+notes = "Update v196608, Mr. Purple's T30 driver. Built from the kit file and started to the title screen, about 59 fps; not played past it."
