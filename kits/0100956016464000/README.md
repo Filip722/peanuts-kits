@@ -29,4 +29,4 @@ AYN Thor, Snapdragon 8 Gen 2, Adreno 740, Android 13, 12 GB, Turnip 27.0.0-R2. T
 
 ## Open
 
-Three display gaps exceeded a second in the first four minutes. The longest was 8.05 seconds. The two audio outputs logged 135 and 229 ms of padding including startup. The system driver remains untested.
+Three display gaps exceeded a second in the first four minutes. The longest was 8.05 seconds. The two audio outputs logged 135 and 229 ms of padding including startup. On the same Thor with the Qualcomm 676.53 system driver and kit 1.0.0, black stripes and a grid of holes appeared in the menu. The driver crashed shortly after control returned in Walt's Dojo. The same save worked on Turnip R2.
