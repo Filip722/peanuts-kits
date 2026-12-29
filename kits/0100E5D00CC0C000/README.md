@@ -19,6 +19,6 @@ AYN Thor, Snapdragon 8 Gen 2, 12 GB, Android 13, Turnip 27.0.0-R2. Docked at the
 
 ## Open
 
-Switching from Graphics (1920×1080 at 30 fps) to Performance (1280×720 at 60 fps) in the game options left a black area across the lower left of the scene. Returning to Graphics restored the picture.
+An earlier build left a black area at the lower left when switching from Graphics to Performance. With kit 2.0.0 on a local build of `3086b5186` with both Phyre readers, I switched twice each way on the opening beach. The scene stayed visible at both 1920×1080 and 1280×720. I measured 30.01 fps in Graphics over 64 seconds and 59.91 fps in Performance over 26 seconds on the game surface.
 
 The 256 MiB fallback alias size is a survey estimate. Android uses the NPDM layout instead. Both fresh slots logged two short audio underrun bursts before player control. Local co-op, later chapters and the system driver are untested.
