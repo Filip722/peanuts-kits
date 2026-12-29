@@ -38,3 +38,6 @@ shader_note	Streets of Rage 4 shaders
 # ---- After the rewrite ----
 # used memory for the current rewritten modules, at least the default 64 MB
 mem_used	0x76d8000
+
+# Online play providers (dev.peanuts.online): offered, not tested yet on a device
+online_play	openpak@latest
