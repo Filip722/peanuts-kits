@@ -1,3 +1,5 @@
 # kit notes	format 1
+version	2.0.0	2026-12-29	0.3.0
+fixed	Check that the app can start the graphics system used by this build.	Filip722
 version	1.0.0	2026-12-23	0.2.3
 new	Add Minecraft: Story Mode The Complete Adventure 1.0.0 on Android.	Filip722
