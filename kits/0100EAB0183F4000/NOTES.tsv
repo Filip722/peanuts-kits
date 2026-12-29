@@ -1,4 +1,6 @@
 # kit notes	format 1
 known	Requires support for the paired IL2CPP tail call during Prepare.
+version	2.0.0	2026-12-29	0.3.0
+fixed	Check that Prepare can handle the method calls in this build.	Filip722
 version	1.0.0	2026-12-24	0.2.3
 new	Adds experimental support for Harvest Moon: The Winds of Anthos 1.4.3.	Filip722
