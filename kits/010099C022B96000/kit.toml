@@ -2,8 +2,8 @@ format = "pnk/1"
 id = "peanuts/010099c022b96000"
 title_id = "010099C022B96000"
 name = "Super Mario Galaxy"
-version = "2.0.0"
-released = "2026-12-28"
+version = "2.0.1"
+released = "2026-12-29"
 authors = ["igawa6"]
 license = "GPL-3.0-only"
 source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010099C022B96000"
@@ -11,7 +11,7 @@ source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010099C022B9600
 [abi]
 core_api = 2
 min_app = "0.3.0"
-needs = ["kit.guest_vulkan"]
+needs = ["kit.guest_vulkan", "vk.hagi"]
 profile_schema = 8
 shader_chain = 2
 
