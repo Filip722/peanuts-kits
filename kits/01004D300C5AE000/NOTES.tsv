@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	2.0.0	2026-12-29	0.3.0
+fixed	Require an app that can apply the area loading fix at the normal frame rate.	Filip722
 version	1.2.6	2026-12-25	0.2.3
 fixed	Create the scene effects manager before the mission notice can read it during a level load in 1.1.0.	Filip722	2597
 version	1.2.5	2026-12-24	0.2.3
