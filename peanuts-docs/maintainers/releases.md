@@ -4,7 +4,7 @@ Kits are released here, apart from the app. A release is a GitHub release named 
 holds every kit that is new or changed since the release before, and three files about all of them:
 
 - `feed.json`: what the app reads. One entry per released kit: title ID, name, kit version, tier, ABI, SHA-256, its download address and
-  the oldest app it needs. An unchanged kit keeps the address of the release that first carried it, so every release's feed lists every kit
+  the oldest app it needs, and how far each game version was played. Its `serial` grows with every release. An unchanged kit keeps the address of the release that first carried it, so every release's feed lists every kit
   and only new kits are uploaded.
 - `feed.json.sig`: the feed's Ed25519 signature by the release key.
 - `delegations.toml` and `revocations.toml`: the root-signed trust lists of `trust/public/`, so a phone learns a new release key, or a
@@ -13,7 +13,10 @@ holds every kit that is new or changed since the release before, and three files
   against: a kit whose files changed but whose version did not is refused.
 
 The app reads `https://github.com/davdxpx/peanuts-kits/releases/latest/download/feed.json`: only the latest published release, never a
-draft. A kit says the oldest app it needs (`[abi] min_app`); an older app shows that instead of the kit.
+draft. When the newest version of a kit needs something an app does not have (`[abi] needs`), that app takes the newest version it can use: the
+feed keeps such versions under `older`, with the address of the release that carried them, and the last three versions of every kit, so a player
+can go back. So a published release is never deleted. An entry
+also says what its last five versions changed, from `NOTES.tsv`.
 
 ## From dev to main
 
