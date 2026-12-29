@@ -40,3 +40,6 @@ address_space	39
 # ---- Shader split (shader_split.py; data.arc's current files, smash_arc.py) ----
 shader_groups	/data.arc/SHDR=shdr /data.arc/EFFN=effect /data.arc/SARC=ui
 shader_note	Super Smash Bros. Ultimate shaders
+
+# Online play providers (dev.peanuts.online): offered, not tested yet on a device
+online_play	rustendo:ssbu@13.0.5 openpak@latest
