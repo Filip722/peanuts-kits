@@ -5,7 +5,7 @@ Update 2.0.3 (`v458752`), SDK 14.3.0, **Unity 2021.3.4f1** (IL2CPP), rendering w
 
 ## Status
 
-Kit 1.0.1 runs on an AYN Thor Max (Adreno 740, Android 13, Peanuts Native 0.2.3, Turnip v27.0.0-R1): 15 minutes of play, to the end of the second level, in a run of 15 min 14 s, then a short second run. No crash and no fault seen in picture or sound; median frame time 16.7 ms at 60 fps. The save was there after closing the game and starting it again. Kit 1.0.0 played 10 minutes before that, to the end of the first level.
+Kit 1.0.1 runs on an AYN Thor Max (Adreno 740, Android 13, Peanuts Native 0.2.3, Turnip v27.0.0-R1): about 14 minutes of play, to the end of the second level, in a run of 15 min 14 s, then a short second run. No crash and no fault seen in picture or sound; median frame time 16.7 ms at 60 fps. The save was there after closing the game and starting it again. Kit 1.0.0 played 10 minutes before that, to the end of the first level.
 
 ## Builds
 
