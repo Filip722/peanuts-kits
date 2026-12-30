@@ -92,3 +92,29 @@ minutes = 16
 tested_on = "2026-12-28"
 by = "Jgamer69"
 notes = "Reached the Room of Awakening. There a blue and a yellow light cover half of the screen, so it cannot be played further."
+
+[[device_reports]]
+device = "ASUS_AI2302"
+gpu = "Adreno 740"
+driver = "Turnip Gen8 V41 (Vulkan 1.4.370)"
+game_version = "1.4.3"
+kit_version = "1.1.6"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 1
+tested_on = "2026-12-30"
+by = "drexxy23-lgtm"
+notes = "black screen and just some foot step"
+
+[[device_reports]]
+device = "samsung SM-S918B"
+gpu = "Adreno 740"
+driver = "Turnip Mesa Turnip v27.0.0-20261225-8G2-OneUI (Vulkan 1.4.370)"
+game_version = "1.4.3"
+kit_version = "1.1.6"
+app_version = "0.2.3"
+status = "playable"
+minutes = 82
+tested_on = "2026-12-29"
+log = "https://github.com/user-attachments/files/37003916/0100F2C0115B6000-20261229-055751.log"
+by = "PedrinSEP"

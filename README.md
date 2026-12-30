@@ -11,7 +11,7 @@
 <!-- badges:start -->
 <p align="center">
   <img alt="games" src="https://img.shields.io/badge/games-529-1E5B3A">
-  <img alt="coming next" src="https://img.shields.io/badge/coming_next-9-F2B705">
+  <img alt="coming next" src="https://img.shields.io/badge/coming_next-18-F2B705">
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--only-blue">
 </p>
 <!-- badges:end -->
@@ -64,7 +64,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | ASTLIBRA Revision | `0100F8D01A06E000` | 1.1.0 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100F8D01A06E000) | No | <a href="https://github.com/ydorb-design"><img src="https://img.shields.io/badge/ydorb--design-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ydorb-design"></a> |
 | Astral Chain | `01007300020FA000` | 1.0.1 | Supported | [1.1.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007300020FA000) | No |  |
 | ASTRONEER | `0100E63013E60000` | 1.45.1.0 | Untested | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E63013E60000) | No |  |
-| Atelier Ayesha: The Alchemist of Dusk DX | `0100D9D00EE8C000` | 1.0.0 | Experimental | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100D9D00EE8C000) | No | <a href="https://github.com/mushishixian"><img src="https://img.shields.io/badge/mushishixian-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="mushishixian"></a> |
+| Atelier Ayesha: The Alchemist of Dusk DX | `0100D9D00EE8C000` | 1.0.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100D9D00EE8C000) | No | <a href="https://github.com/mushishixian"><img src="https://img.shields.io/badge/mushishixian-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="mushishixian"></a> |
 | Atelier Ryza 2: Lost Legends & the Secret Fairy DX | `01004D5023B32000` | 1.1.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01004D5023B32000) | No |  |
 | Atelier Ryza 2: Lost Legends & the Secret Fairy DX (Asia) | `01005E9023A14000` | 1.1.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005E9023A14000) | No | <a href="https://github.com/giftederic"><img src="https://img.shields.io/badge/giftederic-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="giftederic"></a> |
 | Atelier Ryza: Ever Darkness & the Secret Hideout DX | `0100199023B2E000` | 1.2.0, 1.0.0 | 1.2.0: Untested, 1.0.0: Experimental | [1.1.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100199023B2E000) | No |  |
@@ -129,7 +129,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | DAEMON X MACHINA | `0100B6400CA56000` | 1.4.2 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100B6400CA56000) | No | <a href="https://github.com/stiben7"><img src="https://img.shields.io/badge/stiben7-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="stiben7"></a> |
 | Dark Auction | `010029A0250DE000` | 1.0.7 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010029A0250DE000) | No | <a href="https://github.com/patheticaesthetic94"><img src="https://img.shields.io/badge/patheticaesthetic94-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="patheticaesthetic94"></a> |
 | DARK SOULS: REMASTERED | `01004AB00A260000` | 1.0.3 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01004AB00A260000) | No | <a href="https://github.com/zelkibuilds"><img src="https://img.shields.io/badge/zelkibuilds-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="zelkibuilds"></a> |
-| Darkest Dungeon II | `0100E5E01C098000` | 1.0.9, 1.1.0, 1.1.1 | Supported | [1.2.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E5E01C098000) | No | <a href="https://github.com/boomerkuigi"><img src="https://img.shields.io/badge/boomerkuigi-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="boomerkuigi"></a> |
+| Darkest Dungeon II | `0100E5E01C098000` | 1.0.9, 1.1.0, 1.1.1 | 1.0.9: Supported, 1.1.0: Verified, 1.1.1: Supported | [1.2.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E5E01C098000) | No | <a href="https://github.com/boomerkuigi"><img src="https://img.shields.io/badge/boomerkuigi-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="boomerkuigi"></a> |
 | DAVE THE DIVER | `010097F018538000` | 1.0.6.1267 | Experimental | [1.1.5](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010097F018538000) | Yes |  |
 | Dead Cells | `0100646009FBE000` | 1.25.0 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100646009FBE000) | No | <a href="https://github.com/rossmessing"><img src="https://img.shields.io/badge/rossmessing-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="rossmessing"></a> |
 | DEAD OR ALIVE Xtreme 3 Scarlet | `01009CC00C97C000` | 1.0.6 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01009CC00C97C000) | No | <a href="https://github.com/marojiro"><img src="https://img.shields.io/badge/marojiro-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="marojiro"></a> |
@@ -169,8 +169,8 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Dragon's Dogma: Dark Arisen | `010032C00AC58000` | 1.0.0, 1.0.1 | Untested | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010032C00AC58000) | No | <a href="https://github.com/stiben7"><img src="https://img.shields.io/badge/stiben7-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="stiben7"></a> |
 | DreadOut | `01000B202041A000` | 1.0.3 | Verified | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01000B202041A000) | No | <a href="https://github.com/ridhanwara"><img src="https://img.shields.io/badge/ridhanwara-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ridhanwara"></a> |
 | DreadOut 2 | `010032B01C6F2000` | 0.7 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010032B01C6F2000) | No | <a href="https://github.com/ridhanwara"><img src="https://img.shields.io/badge/ridhanwara-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ridhanwara"></a> |
-| Dying Light Platinum Edition | `01008C8012920000` | 1.0.5 | Experimental | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008C8012920000) | No |  |
-| EA Sports FC 27 | `0100C49025D3E000` | 1.8d.6523, 1.8d.f570, 1.8f.2caf | 1.8d.6523: Supported, 1.8d.f570: Untested, 1.8f.2caf: Supported | [1.5.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100C49025D3E000) | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
+| Dying Light Platinum Edition | `01008C8012920000` | 1.0.5 | Verified | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008C8012920000) | No |  |
+| EA Sports FC 27 | `0100C49025D3E000` | 1.8d.6523, 1.8d.f570, 1.8f.2caf | 1.8d.6523: Supported, 1.8d.f570: Untested, 1.8f.2caf: Verified | [1.5.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100C49025D3E000) | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | Emio - The Smiling Man: Famicom Detective Club | `0100A9501759E000` | 1.0.0 | Supported | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100A9501759E000) | No | <a href="https://github.com/marcinsz89"><img src="https://img.shields.io/badge/marcinsz89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="marcinsz89"></a> |
 | ENDER LILIES: Quietus of the Knights | `0100CCF012E9A000` | 1.1.5c | Untested | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100CCF012E9A000) | No |  |
 | Europa | `0100C8E01DD16000` | 1.4.0 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100C8E01DD16000) | No |  |
@@ -190,7 +190,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | FINAL FANTASY TACTICS - The Ivalice Chronicles | `010038B015560000` | 1.2.0, 1.4.0, 1.5.0 | 1.2.0: Untested, 1.4.0: Untested, 1.5.0: Experimental | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010038B015560000) | No |  |
 | FINAL FANTASY V | `0100AA201415C000` | 1.2.0_5 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100AA201415C000) | No |  |
 | FINAL FANTASY VI (Pixel Remaster) | `0100AA001415E000` | 1.2.1_5 | Untested | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100AA001415E000) | No | <a href="https://github.com/blocker-3"><img src="https://img.shields.io/badge/blocker--3-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="blocker-3"></a> |
-| FINAL FANTASY VIII Remastered | `01008B900DC0A000` | 1.0.1_5 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008B900DC0A000) | No |  |
+| FINAL FANTASY VIII Remastered | `01008B900DC0A000` | 1.0.1_5 | Broken | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008B900DC0A000) | No |  |
 | FINAL FANTASY X/X-2 HD Remaster | `0100BC300CB48000` | 1.0.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100BC300CB48000) | No |  |
 | FINAL FANTASY XII THE ZODIAC AGE | `0100EB100AB42000` | 1.1.0 | Experimental | [1.0.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100EB100AB42000) | No | <a href="https://github.com/shamonj03"><img src="https://img.shields.io/badge/shamonj03-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="shamonj03"></a> |
 | Fire Emblem Engage | `0100A6301214E000` | 2.0.0 | Supported | [1.2.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100A6301214E000) | Yes |  |
@@ -518,7 +518,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | The Legend of Zelda: Echoes of Wisdom | `01008CF01BAAC000` | 1.1.0 | Supported | [1.1.5](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008CF01BAAC000) | Yes |  |
 | The Legend of Zelda: Link's Awakening | `01006BB00C6F0000` | 1.1.0 | Supported | [1.2.5](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01006BB00C6F0000) | Yes |  |
 | The Legend of Zelda: Skyward Sword HD | `01002DA013484000` | 1.0.1 | Supported | [1.2.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01002DA013484000) | Yes |  |
-| The Legend of Zelda: Tears of the Kingdom | `0100F2C0115B6000` | 1.4.3 | Supported | [1.1.6](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100F2C0115B6000) | Yes |  |
+| The Legend of Zelda: Tears of the Kingdom | `0100F2C0115B6000` | 1.4.3 | Verified | [1.1.6](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100F2C0115B6000) | Yes |  |
 | The Mortuary Assistant | `010068201A48C000` | 1.0.8 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010068201A48C000) | No | <a href="https://github.com/Unknown15u"><img src="https://img.shields.io/badge/Unknown15u-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Unknown15u"></a> |
 | The Rogue Prince of Persia | `01008D9022462000` | 1.1.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008D9022462000) | No | <a href="https://github.com/marcinsz89"><img src="https://img.shields.io/badge/marcinsz89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="marcinsz89"></a> |
 | The Stretchers | `0100AA400A238000` | 1.0.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100AA400A238000) | No | <a href="https://github.com/Filip722"><img src="https://img.shields.io/badge/Filip722-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Filip722"></a> |
@@ -584,12 +584,21 @@ These games have a kit here that is still being worked on and tested. They are n
 <!-- next:start -->
 | Game | Title ID | Game update |
 |---|---|---|
+| Danganronpa: Trigger Happy Havoc Anniversary Edition | `0100812014172000` | 1.0.1 |
+| Darkwood | `010033500B7B6000` | 1.0.5 |
+| Don't Starve | `0100751007ADA000` | 1.0.10 |
 | FIFA 23 Legacy Edition | `01001C8016B4E000` | 1.0.3 |
+| Ghost Song | `010096801809A000` | 1.2.12b |
+| Killing Time: Resurrected | `010065001E400000` | 1.1.0 |
 | MELTY BLOOD: TYPE LUMINA | `01001E30126A0000` | 1.4.6 |
+| Metal Slug Tactics | `0100BE6015772000` | 1.0.4 |
 | Muse Dash | `01008E200C5C2000` | 6.9.1 |
+| Opus Magnum: Complete Edition | `0100BE1025DA8000` | 1.4.1 |
+| Princess Maker 2 Regeneration (Asia) | `0100D4F01ABF2000` | 1.0.1 |
 | Resident Evil Revelations | `0100643002136000` | 1.0.1 |
 | ROMANCE OF THE THREE KINGDOMS 8 REMAKE (Asia) | `010019D01D736000` | 1.1.3 |
 | SD GUNDAM BATTLE ALLIANCE | `01002BE016054000` | 1.0.1 |
+| Shovel Knight Dig | `0100B62017E68000` | 2.0.3 |
 | Shovel Knight: Treasure Trove | `010057D0021E8000` | 4.2 |
 | STAR WARS: The Force Unleashed | `0100153014544000` | 1.0.4 |
 | Super Mario Party | `010036B0034E4000` | 1.1.0 |

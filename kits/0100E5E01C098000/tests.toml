@@ -84,3 +84,17 @@ tested_on = "2026-12-28"
 log = "https://github.com/user-attachments/files/36935238/0100E5E01C098000-20261228-163702.log"
 by = "mursaat99"
 notes = "With its DLC."
+
+[[device_reports]]
+device = "samsung SM-A256E"
+gpu = "Mali-G68"
+driver = "PanVK FristOneRR v4.0.1 (Mesa 27.0.0) (FristOneRR v4.0.1 (Mesa 27.0.0))"
+game_version = "1.1.0"
+kit_version = "1.2.0"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 19
+tested_on = "2026-12-30"
+log = "https://github.com/user-attachments/files/37016355/DOC-20261230-WA0004.txt"
+by = "atumalacaaaaa"
+notes = "I played darkest dungeon 2 on switch emulators(18-25fps) and he runs better than in peanuts native(10-19fps) even with the PanVK driver, there's something i can do ? I don't want to play this game on emulation because he crashes in \"foetor map\" and in peanuts native this not happen, thank you so muc"

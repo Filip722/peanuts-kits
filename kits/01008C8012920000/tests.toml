@@ -21,3 +21,17 @@ tested_on = "2026-12-29"
 log = "https://github.com/user-attachments/files/36959620/01008C8012920000-20261229-094733.log.txt"
 by = "aurora-lilianna"
 notes = "The Title boots into main menu, freezes after selecting new game for the first time, then freezes multiple times a few seconds into the first cutscene. Freeze after going into \"personal achievements\" tab in menu."
+
+[[device_reports]]
+device = "Moorechip Retroid Pocket 6"
+gpu = "Adreno 740"
+driver = "Turnip Adreno Driver T31 (@Mr_Purple_666) (27.0.0-T31-1.4.368)"
+game_version = "1.0.5"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 23
+tested_on = "2026-12-29"
+log = "https://github.com/user-attachments/files/36989804/01008C8012920000-20261229-161130.log"
+by = "coolsleek001"
+notes = "I've had a couple sessions with it but it always freezes with audio in the background and stays like that till I quit and restart. Longest sessions was about 40minutes but it still crashes on retroid pocket 6 8gb ram"

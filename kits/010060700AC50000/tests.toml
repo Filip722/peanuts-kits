@@ -44,3 +44,17 @@ status = "playable"
 tested_on = "2026-12-28"
 by = "pantaleonjohnpaolo-sketch"
 notes = "Playable, the phone gets hot. The app asked to prepare it again, and that stopped with 50 shaders missing."
+
+[[device_reports]]
+device = "OPPO PLE110"
+gpu = "Adreno 825"
+driver = "Turnip v27.0.0-R4-patched (Vulkan 1.4.370)"
+game_version = "4.0.1"
+kit_version = "1.0.1"
+app_version = "0.2.3"
+status = "playable"
+minutes = 1
+tested_on = "2026-12-30"
+log = "https://github.com/user-attachments/files/37004505/010060700AC50000-20261230-175652.log"
+by = "pantaleonjohnpaolo-sketch"
+notes = "Playable but the build says missing shaders."

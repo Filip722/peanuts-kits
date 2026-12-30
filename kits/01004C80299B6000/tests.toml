@@ -27,3 +27,17 @@ tested_on = "2026-12-28"
 log = "https://gist.github.com/dusphorosia/341ac86ab821ec797cda5d3afdddad83"
 by = "dusphorosia"
 notes = "10.2 minutes (36,900 frames) covering save loading, exploration, and combat at steady 60 fps (~1,221 MiB peak footprint, 164,000 audio callbacks with 0 underruns). One DrawTexture (op 51) skip logged at Bitmap.snap with no visual defect seen."
+
+[[device_reports]]
+device = "samsung SM-S731B"
+gpu = "Xclipse 940"
+driver = "RADV Xclipse (Mesa 27.0.0-devel-1fb017b) (Vulkan 1.4.368)"
+game_version = "1.0.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 14
+tested_on = "2026-12-30"
+log = "https://github.com/user-attachments/files/36997464/01004C80299B6000-20261230-081857.log.txt"
+by = "dusphorosia"
+notes = "It worked flawlessly, no issues."
