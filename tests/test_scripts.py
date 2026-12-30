@@ -50,6 +50,12 @@ class Triage(unittest.TestCase):
         self.assertEqual(r['remove'], [triage.KIT])
         self.assertIn('needs: log', r['add'])
 
+    def test_a_log_file_beside_the_placeholder_counts(self):
+        log = f'[run.zip](https://github.com/user-attachments/files/1/run.zip)\n\n```text\n{triage.PLACEHOLDER}\n```'
+        r = triage.triage(form(**{'Log of the run': log}), labels=['needs: log'])
+        self.assertNotIn('needs: log', r['add'])
+        self.assertIn('needs: log', r['remove'])
+
     def test_an_older_kit_and_an_imported_one_are_named(self):
         with tempfile.TemporaryDirectory() as d:
             r = triage.triage(form(**{'Game and version': 'Mario Kart 8 Deluxe 4.0.1 (0100152000022000)',

@@ -19,6 +19,40 @@ option	DM_NVN_CMD_OVERFLOW_HOST	Host command overflow	Keeps static command slots
 recommend	any	option.DM_NVN_CMD_OVERFLOW_HOST=on
 baseline	2
 
+# ---- Frame rate ----
+present_interval	display
+fps_limit	60
+fps_limit_max	120
+
+# ---- Aspect ratio ----
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_fmov	m0x6d5718	2218201e
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_fmov	m0x6d6210	4819291e
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_fmov	m0x6d6fb4	6118201e
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movz	m0x532510	28c79152
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movk	m0x532514	68fca772
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movz	m0x535f24	29c79152
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movk	m0x535f28	69fca772
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movz	m0x535f48	28c79152
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movk	m0x535f4c	68fca772
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movz	m0x67f4f8	28c79152
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movk	m0x67f4fc	68fca772
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movz	m0x67f504	28c79152
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movk	m0x67f508	68fca772
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movz	m0x6d5720	29c79152
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movk	m0x6d5724	69fca772
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movz	m0x6d621c	28c79152
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movk	m0x6d6220	68fca772
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movz	m0x6d6fa8	29c79152
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movk	m0x6d6fac	69fca772
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movz	m0xb284a0	29c79152
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movk	m0xb284a4	69fca772
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movz	m0xbee3bc	28c79152
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movk	m0xbee3c0	68fca772
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movz	m0xbee720	28c79152
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movk	m0xbee724	68fca772
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movz	m0xca7a50	2ac79152
+aspect_plan	cec15ed08aa674444453adf676027ac7	ratio_movk	m0xca7a54	6afca772
+
 # ---- Files ----
 # every module main imports from
 modules	main subsdk0 sdk

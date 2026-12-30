@@ -1,0 +1,15 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor Max"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R1"
+game_version = "2.0.3"
+kit_version = "1.0.1"
+app_version = "0.2.3"
+status = "playable"
+minutes = 14
+tested_on = "2026-12-30"
+log = "https://github.com/user-attachments/files/37007686/play-log-shovel-knight-dig-1.0.1.log"
+by = "Shimirus"
+notes = "About 14 minutes of play without the menus, to the end of the second level. No fault seen in picture or sound. The save was kept after closing the game and starting it again."
