@@ -105,11 +105,14 @@ scope = "restart"
 title_id = "01007A2027548000"
 program_id = "01007A2027548000"
 name = "Trails in the Sky 2nd Chapter"
-package = "v327680"
+package = "v458752"
 romfs_marker = "multilang_resource_list.json"
 shader_note = "Trails in the Sky 2nd Chapter shaders"
 baseline = 0
-builds = ["v327680\t1.0.3\tmain=5ea394e096752ee3d04debfcea6bf911\tsubsdk0=fc537f0b21c880e89d6f247d22a150ca\tsdk=148394139d9d26ca8afd5c9ba5d30601"]
+builds = [
+    "v327680\t1.0.3\tmain=5ea394e096752ee3d04debfcea6bf911\tsubsdk0=fc537f0b21c880e89d6f247d22a150ca\tsdk=148394139d9d26ca8afd5c9ba5d30601",
+    "v458752\t1.0.5\tmain=8e4e0e0b4d5d763c5c18efb5a6310fe4\tsubsdk0=fc537f0b21c880e89d6f247d22a150ca\tsdk=148394139d9d26ca8afd5c9ba5d30601",
+]
 android_builds = []
 cheats = []
 devtools = []

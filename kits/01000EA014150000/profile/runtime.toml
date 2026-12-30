@@ -87,7 +87,10 @@ package = "v262144"
 romfs_marker = "Data/StreamingAssets/aa/Switch/ff1_bgm_13_assets_all.bundle"
 shader_note = "FINAL FANTASY (Pixel Remaster) shaders: 1655 programs from 78 NVN shader containers in the RomFS, 478 MB of chunked NVN packets, version 5 (provisional profile)"
 baseline = 0
-builds = ["v262144\t1.2.0\tmain=6b0bd4f481c4114952b2702defc18bcd\tsubsdk0=c781dd63daf0ddcdb9975da50a198f93\tsdk=2aef2cffb104ee7c9e212fd2f4c731e9"]
+builds = [
+    "v196608\t1.2.0\tmain=6b0bd4f481c4114952b2702defc18bcd\tsubsdk0=c781dd63daf0ddcdb9975da50a198f93\tsdk=2aef2cffb104ee7c9e212fd2f4c731e9",
+    "v262144\t1.2.0\tmain=6b0bd4f481c4114952b2702defc18bcd\tsubsdk0=c781dd63daf0ddcdb9975da50a198f93\tsdk=2aef2cffb104ee7c9e212fd2f4c731e9",
+]
 android_builds = []
 cheats = []
 devtools = []

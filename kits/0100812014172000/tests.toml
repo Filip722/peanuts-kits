@@ -1,0 +1,43 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Samsung Galaxy Tab S9"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-T31v2"
+game_version = "1.0.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 11
+tested_on = "2026-12-30"
+log = "https://gist.github.com/dusphorosia/dac508096ab786b492d9ff50b65314e4"
+by = "dusphorosia"
+notes = "11.7 minutes (42,000 frames) covering the opening movie, menus, 3D/2D exploration, dialogue, and saving at steady 60 fps (frame p50 16.67 ms, p95 17.41 ms, on-screen p99 16.67 ms, peak footprint 1,198 MiB, 4 save commits, 306,000 audio callbacks with 0 underruns, thermal status 0). No visual defects seen."
+
+[[device_reports]]
+device = "Samsung Galaxy Tab S9"
+gpu = "Adreno 740"
+driver = "Qualcomm 512.676.1"
+game_version = "1.0.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 13
+tested_on = "2026-12-30"
+log = "https://gist.github.com/dusphorosia/1390932ef1fbc279c5e0036fca87cb47"
+by = "dusphorosia"
+notes = "13.6 minutes (48,900 frames) covering two movies, menus, exploration, dialogue, and saving at median 60.0 fps (frame p50 16.68 ms, p95 17.38 ms, on-screen p99 16.67 ms, peak footprint 885 MiB, 3 save commits, 218,000 audio callbacks with 0 underruns, thermal status 0). No visual defects seen."
+
+[[device_reports]]
+device = "Samsung Galaxy S24 FE"
+gpu = "Xclipse 940"
+driver = "RADV Xclipse (Mesa 27.0.0)"
+game_version = "1.0.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 13
+tested_on = "2026-12-30"
+log = "https://gist.github.com/dusphorosia/51138eccf3b4d884d941725a18cbfa3c"
+by = "dusphorosia"
+notes = "13.2 minutes (47,589 frames) covering movies, menus, exploration, dialogue, and saving at steady 60.0 fps (55.8-60.4 fps across all 159 samples, frame p50 16.67 ms, on-screen p99 16.94 ms, GPU busy median 4.4 ms, peak footprint 758 MiB, 11 save commits, 398,000 audio callbacks with 0 underruns, thermal status 0, headroom 0.69-0.75). No visual defects seen."

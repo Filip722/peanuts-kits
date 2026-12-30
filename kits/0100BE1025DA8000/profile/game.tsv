@@ -1,0 +1,41 @@
+# Game profile of Opus Magnum: Complete Edition (Switch, update 1.4.1 = v327680). Unity 6000.0.58f2 IL2CPP, SDK 20.5.19, NVN
+# Format: see dm/games/README.md
+# The values are nxnative's (dm/games/0100BE1025DA8000, github.com/seedds/nxnative, MIT: NXNATIVE-LICENSE.txt), but for address_space. Played on an AYN Thor (app 0.2.3, Turnip v27.0.0-R1)
+
+# ---- Identity ----
+title_id	0100BE1025DA8000
+program_id	0100BE1025DA8000
+
+# ---- App ----
+name	Opus Magnum: Complete Edition
+ipa	OpusMagnumCompleteEdition.ipa
+app_category	public.app-category.games
+
+# ---- Versions ----
+build	v327680	1.4.1	main=4ef9686a561e6c3f3ced78d0f9260a20	subsdk0=b1b31ebc17b9417164a4f5fea049367e	sdk=8bfebccd6f5c1392597b364b9ab22a8d
+package	v327680
+shader_versions	v327680
+
+# ---- Files ----
+# subsdk0 is the SDK's movie library
+modules	main subsdk0 sdk
+romfs_marker	Data/sharedassets1.assets.resS
+zip_store	.assets:.dat:.resource:.ress
+
+# ---- Memory ----
+# The NPDM declares 16 MB of system resource; Unity maps its memory itself in the alias region
+sys_resource	0x1000000
+mem_reserve	0x140000000
+mem_alias	0x118000000
+# the NPDM declares a 39-bit address space: the Switch's 64 GB alias region
+address_space	39
+mem_stack	0x10000000
+app_pool	0xCD500000
+
+# ---- Shader split ----
+shader_groups	/Data/=data
+shader_note	Opus Magnum: Complete Edition shaders
+
+# ---- Graphics ----
+# the game sets NVN's near depth to zero (nxnative)
+depth_mode	zero
