@@ -1,0 +1,32 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm 676.53"
+game_version = "1.1.1"
+status = "broken"
+notes = "From README.md: GPU hang, device lost after New Game in all four runs."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.1.1"
+status = "ingame"
+minutes = 10
+tested_on = "2026-11-24"
+notes = "From README.md: All openings and first battles at 60 fps; a first launch without pipeline cache can draw Hikari's opening green and white."
+
+[[device_reports]]
+device = "Xiaomi 2602BPC18G"
+gpu = "Immortalis-G925"
+driver = "PanVK faux123 universal v2.1.0-beta-17 (26.3.0-devel)"
+game_version = "1.1.1"
+kit_version = "1.0.2"
+app_version = "0.2.3"
+status = "playable"
+minutes = 35
+tested_on = "2026-12-29"
+log = "https://github.com/user-attachments/files/36984808/0100A3501946E000-20261229-231059.log"
+by = "besher1989"

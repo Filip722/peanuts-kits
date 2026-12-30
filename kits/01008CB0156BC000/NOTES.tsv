@@ -1,0 +1,5 @@
+# kit notes	format 1
+known	On Peanuts Native 0.2.3 the build stops with "The app found no shaders in the game files", also with a good dump. This needs a fix in the app.
+version	1.0.1	2026-12-29	0.2.3
+changed	Says which problem stops the build.	davdxpx	459
+version	1.0.0	2026-12-25	0.2.3

@@ -1,0 +1,33 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Retroid Pocket 6"
+gpu = "Adreno 740"
+driver = "Qualcomm 69e13475cb"
+game_version = "1.0.0"
+status = "playable"
+tested_on = "2026-12-02"
+notes = "From README.md: FFX played, saved. Some flicker, slow save load, brief drops to 5 fps at cutscene transitions."
+
+[[device_reports]]
+device = "Retroid Pocket 6"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.0.0"
+status = "playable"
+tested_on = "2026-12-02"
+notes = "From README.md: FFX played with no flicker; loading slows down. X-2 not checked."
+
+[[device_reports]]
+device = "Nothing A059P"
+gpu = "Adreno 810"
+driver = "Turnip_A8xx_P1-Fix (Vulkan 1.4.370)"
+game_version = "1.0.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 6
+tested_on = "2026-12-29"
+log = "https://github.com/user-attachments/files/36971321/0100BC300CB48000-20261229-151000.log"
+by = "The-Fugox"
+notes = "Runs fine in general, but sooner or later closes when a battle starts, earlier in heavy areas (SIGSEGV, write of nro705+0x2000)."

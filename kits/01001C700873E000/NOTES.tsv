@@ -1,0 +1,7 @@
+# kit notes	format 1
+known	On Peanuts Native 0.2.3 characters and places stay black. 812 of the game's shaders are in archives this app version cannot read. This needs a newer app.
+version	1.0.2	2026-12-30	0.2.3
+changed	Says why most of the picture stays black.	davdxpx	560
+version	1.0.1	2026-12-29	0.2.3
+fixed	The game should start now. The kit told it about more free memory than there is, so it closed right away.	davdxpx	468,431,521
+version	1.0.0	2026-12-25	0.2.3

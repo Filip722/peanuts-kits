@@ -1,2 +1,8 @@
 # kit notes	format 1
+known	On Peanuts Native 0.2.3 the build stops with "2624 of its compressed files use a format this app version cannot unpack". This needs a fix in the app.
+version	1.0.2	2026-12-29	0.2.3
+changed	Says which problem stops the build.	davdxpx	481
+version	1.0.1	2026-12-23	0.2.3
+new	Builds version 1.0.1 and plays at the game's own 30 fps, or with a 40 or 60 fps cap.	murizada1
+changed	It takes the app's newer defaults, which cost the phone's processor less in places with many objects, so the 60 fps cap holds better there.	murizada1
 version	1.0.0	2026-12-18	0.3.0

@@ -1,0 +1,31 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2-Oneui"
+game_version = "1.4.0"
+status = "playable"
+notes = "From README.md: Playable lobby reached; flashlight and window light faults fixed. Later floors not confirmed."
+
+[[device_reports]]
+device = "Infinix X6873"
+gpu = "Mali-G615"
+driver = "PanVK faux123 universal v2.0.0 (26.3.0-devel)"
+game_version = "1.4.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 5
+tested_on = "2026-12-25"
+by = "lucienveyr1-wq"
+
+[[device_reports]]
+device = "samsung SM-S948B"
+gpu = "Adreno 840"
+driver = "Turnip Adreno Driver T30 (@Mr_Purple_666) (26.3.0-T30-1.4.359)"
+game_version = "1.4.0"
+kit_version = "1.1.9"
+app_version = "0.2.3"
+status = "playable"
+tested_on = "2026-12-29"
+by = "matteocerbone90"

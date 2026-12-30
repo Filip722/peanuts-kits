@@ -1,0 +1,21 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "POCO F7"
+gpu = "Adreno 825"
+driver = "Turnip Gen8 V39"
+game_version = "1.0.0"
+status = "ingame"
+tested_on = "2026-12-15"
+notes = "From README.md: First stage plays without crash but only 17 to 27 fps, and the phone runs very hot."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip v42 (Mesa 2648b2059f)"
+game_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+tested_on = "2026-12-28"
+by = "EctoInkDev"
+notes = "Reaches the frame loop, then closes every time (SIGSEGV, read of 0x1a4, main+0x1139b7c, RenderThread 0). The issue quotes the crash, the full log is not attached."

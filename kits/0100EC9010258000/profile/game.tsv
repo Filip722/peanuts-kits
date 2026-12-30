@@ -26,7 +26,9 @@ zip_store	.bnk:.mp4:.otf:.png:.wem:.metallib
 mem_reserve	0x100000000
 mem_alias	0x10000000
 mem_stack	0x10000000
-app_pool	0xCD500000
+# 160 MB more than the Switch's pool: the game needs one block of 128 MB for its video player at the start, and the largest free one was 69.4 MiB of 251.8 (two logs,
+# Adreno 735). The rewritten modules are larger than the Switch's, and the host starts blocks of 64 KB and more on a 64 KB boundary (up to 120 MiB unused). The heap becomes 3291 MB
+app_pool	0xD7500000
 # the NPDM declares 0 MB of system resource: IsVirtualAddressMemoryEnabled is false, as on Horizon (Big Brain Academy: Brain vs. Brain sets a heap only then)
 sys_resource	0x0
 
@@ -38,3 +40,6 @@ shader_note	Streets of Rage 4 shaders
 # ---- After the rewrite ----
 # used memory for the current rewritten modules, at least the default 64 MB
 mem_used	0x76d8000
+
+# Online play providers (dev.peanuts.online): offered, not tested yet on a device
+online_play	openpak@latest

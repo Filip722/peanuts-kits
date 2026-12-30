@@ -1,2 +1,9 @@
 # kit notes	format 1
+version	1.1.2	2026-12-29	0.2.3
+changed	Names the update Rustendo needs for online play: 2.4.0.	davdxpx
+version	1.1.1	2026-12-28	0.2.3
+changed	Add Rustendo online_play metadata.	davdxpx
+version	1.1.0	2026-12-23	0.2.3
+game	Builds update 2.4.0 as well as 2.3.0.	RickyTr99
 version	1.0.0	2026-12-18	0.3.0
+new	Builds version 2.3.0.	igawa6,SennNova

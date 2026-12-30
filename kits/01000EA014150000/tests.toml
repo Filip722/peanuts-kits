@@ -1,0 +1,33 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.2.0"
+status = "playable"
+minutes = 17.7
+notes = "From README.md: Opening, town, battles, first boss and ship played, no crash."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm"
+game_version = "1.2.0"
+status = "boots"
+minutes = 3.2
+notes = "From README.md: Short sessions without crash, but graphical glitches; how far is not said."
+
+[[device_reports]]
+device = "Retroid Pocket 6"
+gpu = "Adreno 740"
+driver = "Turnip 26.3.0-devel"
+game_version = "1.2.0"
+kit_version = "1.1.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 15
+tested_on = "2026-12-29"
+log = "https://github.com/user-attachments/files/36951447/ff1-kit-1.1.0-retroid-pocket-6.log"
+by = "AlexanderOttenhoff"
+notes = "Update v196608. Up to the rebuilt bridge after Garland: battles, saving, reloading and a game over, nothing looked wrong. App built from source (0.2.3-dev), Mr. Purple's T30 driver."

@@ -1,0 +1,27 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip ARMSX2 Turnip axfl3-010 (27.0.0-devel)"
+game_version = "1.1.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 57
+tested_on = "2026-12-26"
+by = "taiforammar2013-coder"
+
+[[device_reports]]
+device = "samsung SM-S938B"
+gpu = "Adreno 830"
+driver = "Turnip Gen8 V41 (Vulkan 1.4.370)"
+game_version = "1.1.1"
+kit_version = "1.0.1"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 44
+tested_on = "2026-12-28"
+log = "https://github.com/user-attachments/files/36948669/01006FE013472000-20261228-204536.log.txt"
+by = "ElegantDemise"
+notes = "Closed after 45 minutes (SIGSEGV, read of 0). Water in Puddle Paddle is black while it moves, Bowser's Big Blast shows black squares and white parts, Paths of Peril stays under 45 fps."

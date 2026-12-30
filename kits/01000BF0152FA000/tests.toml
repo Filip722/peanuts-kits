@@ -1,0 +1,38 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Xiaomi 24069PC21G"
+gpu = "Adreno 735"
+driver = "Turnip v27.0.0-R4-patched (Vulkan 1.4.370)"
+game_version = "1.0.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+tested_on = "2026-12-28"
+by = "hwellbadboy-eng"
+notes = "Back screen suara ada"
+
+[[device_reports]]
+device = "Samsung Galaxy S24 Ultra"
+gpu = "Adreno 750"
+driver = "Turnip v27.0.0-R4"
+game_version = "1.1.0"
+kit_version = "1.1.0"
+app_version = "0.2.3"
+status = "playable"
+tested_on = "2026-12-27"
+log = "https://github.com/user-attachments/files/37016154/01000BF0152FA000-20261230-085959.log"
+notes = "60.1 fps (GPU busy p50/p90 14.9/15.0 ms, 1.000x game speed), selectable caps up to 120, and Display Fill (3120:1440) renders 3D Hor+ unstretched; 0 [RED] engine errors."
+by = "CarlosFGms"
+
+[[device_reports]]
+device = "Samsung Galaxy S24 Ultra"
+gpu = "Adreno 750"
+driver = "Qualcomm system driver"
+game_version = "1.1.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+tested_on = "2026-12-26"
+notes = "~10 minutes of play with no graphic glitches (lower frame rate than Turnip)."
+by = "CarlosFGms"

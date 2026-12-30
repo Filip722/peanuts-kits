@@ -1,0 +1,42 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.4.1"
+status = "ingame"
+minutes = 30
+notes = "From README.md: Needs an unmerged app fix or shaded areas draw black; T30 hangs the GPU in the open zone."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm"
+game_version = "1.4.1"
+status = "ingame"
+notes = "From README.md: Short run only: open zone terrain missing."
+
+[[device_reports]]
+device = "ayn Odin3"
+gpu = "Adreno 830"
+driver = "Turnip Gen8 V41 (Vulkan 1.4.370)"
+game_version = "1.4.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+tested_on = "2026-12-28"
+by = "Viriko23"
+notes = "The stage is dark on the first start. After that the light is wrong: shadows cover Sonic completely, also after the first cyberspace stage. The same without mods, docked and handheld, at 1x and 2x."
+
+[[device_reports]]
+device = "POCO F5"
+gpu = "Adreno 725"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.4.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+tested_on = "2026-12-28"
+by = "isaaa9702-cloud"
+notes = "Looks right in direct sunlight. In the shade the ground, enemies and characters turn black."
