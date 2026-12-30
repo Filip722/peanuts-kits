@@ -11,7 +11,7 @@ status = "ingame"
 minutes = 1
 tested_on = "2026-12-25"
 by = "charly4macos"
-notes = "There's a problem with the shadows or something like that, i already tried other drivers but same outcome. Game is playable but just that issue. \"See the screenshot to see what I mean\" <img width=\"2772\" height=\"1272\" alt=\"Screenshot_20261226-173042_Peanuts Native\" src=\"https://github.com/user-attach"
+notes = "There's a problem with the shadows or something like that, i already tried other drivers but same outcome. Game is playable but just that issue. \"See the screenshot to see what I mean\""
 
 [[device_reports]]
 device = "AYN Odin2"

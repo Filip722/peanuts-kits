@@ -1,0 +1,5 @@
+# kit notes	format 1
+known	Only game version 1.0.1 is in this kit. Later updates are not in it yet.
+known	Prepare says that 5 of the 29,055 shaders could not be made. None of them came up in the test runs.
+version	1.0.0	2026-12-28	0.2.3
+new	SD GUNDAM BATTLE ALLIANCE 1.0.1 builds and plays at the game's own 60 fps, tested through the first two missions.	SolberLight

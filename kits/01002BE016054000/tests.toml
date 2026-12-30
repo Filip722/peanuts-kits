@@ -1,0 +1,27 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.0.1"
+app_version = "0.2.1-dev"
+status = "playable"
+minutes = 8
+tested_on = "2026-12-12"
+log = "https://github.com/SolberLight/peanuts-native/blob/sd-gundam-pr-assets/555b9022/thor-turnip-27.0.0-R2-session-16min.log"
+by = "SolberLight"
+notes = "Before the profile became a kit, with the test app built at 555b9022. A 16.6-minute session from a new save: the opening, then the first two missions by hand. 59.1 fps median, no crash."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Qualcomm 676.53"
+game_version = "1.0.1"
+app_version = "0.2.1-dev"
+status = "playable"
+minutes = 1
+tested_on = "2026-12-12"
+log = "https://github.com/SolberLight/peanuts-native/blob/sd-gundam-pr-assets/555b9022/thor-qualcomm-676.53-route.log"
+by = "SolberLight"
+notes = "Before the profile became a kit, with the test app built at 555b9022. The smoke route from a new save, 468 s, stopped by hand early in the first mission. 59.1 fps median, no crash."
