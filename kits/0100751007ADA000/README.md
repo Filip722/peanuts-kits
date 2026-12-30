@@ -14,6 +14,6 @@ The movie `movies/forbidden_knowledge.mp4` is decoded by the hardware decoder.
 
 ## Open
 
-- Pauses of 1 to 4 seconds while the game runs (10 in the 38 minutes), several of them right after a save. They look like loading, but the cause is not known
+- Pauses of 1 to 4 seconds while the game runs (10 in the 38 minutes), several of them right after a save. In play only the one at the end of the first day, during the save, was noticed; the others come from the log. The cause is not known
 - The Qualcomm driver, other frame rate caps, and everything after the first day
 - The DLC: Hamlet was installed and mounted; whether it plays was not checked
