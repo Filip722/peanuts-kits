@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/010033500b7b6000"
+title_id = "010033500B7B6000"
+name = "Darkwood"
+version = "1.0.0"
+released = "2026-12-30"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010033500B7B6000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "010033500B7B6000"
+engine = "unity"
+romfs_marker = "Data/resources.assets.resS"
+
+[builds."1.0.5"]
+main = "f70bab0641292e4788e486919957f8b6"
+subsdk0 = "b2bfdeddd143de2d821031fe668d097b"
+sdk = "e29be8ad6778527aa248310d0c71a8a5"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

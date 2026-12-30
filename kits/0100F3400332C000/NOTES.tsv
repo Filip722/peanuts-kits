@@ -1,3 +1,6 @@
 # kit notes	format 1
+known	The bodies of some Blades, such as Corvin from the add-on content, are not drawn: the shader list was made without the add-ons.
+version	1.0.1	2026-12-30	0.2.3
+changed	Says which characters are drawn wrongly.	davdxpx	518
 version	1.0.0	2026-12-18	0.3.0
 new	Builds version 3.0.1.	darkwuta

@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/0100c8b00c4ae000"
+title_id = "0100C8B00C4AE000"
+name = "SpeedRunners"
+version = "1.0.0"
+released = "2026-12-28"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100C8B00C4AE000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "0100C8B00C4AE000"
+engine = "unity"
+romfs_marker = "Data/resources.assets"
+
+[builds."1.0.0"]
+main = "1ebcf5ac0966f544ad5b2ab4b45d8ee8"
+subsdk0 = "95501e203c3f39918fcc7c25fee7cc84"
+sdk = "fcf93a41b08c5193a1410d262602dc62"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

@@ -293,7 +293,7 @@ def features_page(root=ROOT):
         '- `ue-malloc`: profile configures Unreal allocator (`ue_malloc`).\n'
         '- `d16-pass-end`: profile sets `d16_pass_end` shader keys.\n'
         '- `qcom-push-desc`: profile configures `push_desc_qcom_old`.\n'
-        '- `ram-saver`: profile sets `ram_saver` auto-default (planned after `pnk-crates` bump).\n'
+        '- `ram-saver`: profile sets `ram_saver` auto-default (requires `kit.ram_saver`).\n'
         '- `code-word`: profile uses startup `code_word` rows (requires `kit.code_word`).\n'
         '- `options`: kit defines its own switches (`option`, `option_group`, `option_patch`).\n'
         '- `recommend`: kit defines recommended settings (`recommend`).\n'

@@ -46,3 +46,16 @@ tested_on = "2026-12-26"
 log = "https://github.com/user-attachments/files/36883396/0100C49025D3E000-20261225-204723.zip"
 by = "kdy6t6n76w-afk"
 notes = "Usually see a crash the first time I select this driver but after that, rarely any. LSFG 2x, 30fps cap."
+
+[[device_reports]]
+device = "samsung SM-S918B"
+gpu = "Adreno 740"
+driver = "Turnip Mesa Turnip v27.0.0-20261225-8G2-OneUI (Vulkan 1.4.370)"
+game_version = "1.8f.2caf"
+kit_version = "1.5.2"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 18
+tested_on = "2026-12-30"
+log = "https://github.com/user-attachments/files/37005960/0100C49025D3E000-20261230-070135.log"
+by = "PedrinSEP"
