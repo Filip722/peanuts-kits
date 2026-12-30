@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	2.0.1	2026-12-31	0.3.0
+fixed	Apply the draw-only shader option when the game starts.	Filip722
 version	2.0.0	2026-12-29	0.3.0
 fixed	Require support for preparing shaders from recorded draws to avoid running out of memory.	Filip722
 version	1.0.0	2026-12-23	0.2.3
