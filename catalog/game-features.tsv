@@ -307,7 +307,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 01008BC024FDE000	STEINS;GATE RE:BOOT	yes	0.2.3		custom		1.0.3: Untested, 1.0.4: Experimental		shaders	
 01008C0016544000	Sea of Stars	yes	0.2.3		unity		1.0.45861: Untested, 2.0.59001: Untested, 3.0.60151: Supported		recommend,fps,shaders	Adreno 750 (turnip), Adreno 750 (qualcomm)
 01008C2019598000	Bluey: The Videogame	yes	0.2.3		custom		Supported		shaders,prewarm	Adreno 740 (turnip), Adreno 740 (qualcomm)
-01008C8012920000	Dying Light Platinum Edition	yes	0.2.3		custom		Verified		fps,shaders	Adreno 830 (turnip), Adreno 740 (turnip)
+01008C8012920000	Dying Light Platinum Edition	yes	0.2.3		custom		Verified		fps,shaders	Adreno 830 (turnip), Adreno 740 (turnip), Adreno 825 (turnip)
 01008CB0156BC000	The Legend of Heroes: Trails into Reverie	yes	0.2.3		custom		Untested	patches	shaders	
 01008CF01BAAC000	The Legend of Zelda: Echoes of Wisdom	yes	0.2.3		nintendo		Supported	patches,firmware-fonts	fps,aspect,shaders	
 01008D300C50C000	Super Nintendo Entertainment System - Nintendo Classics	yes	0.2.3		custom		Experimental		shaders	Adreno 825 (turnip)

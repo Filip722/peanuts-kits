@@ -159,7 +159,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Dragon's Dogma: Dark Arisen | `010032C00AC58000` | Released | 0.2.3 | - | - | Untested | - | fps, shaders | - |
 | Dreadout | `01000B202041A000` | Released | 0.2.3 | - | 3 | Verified | - | shaders | Adreno 740 (qualcomm), Adreno 740 (turnip) |
 | Dreadout 2 | `010032B01C6F2000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
-| Dying Light Platinum Edition | `01008C8012920000` | Released | 0.2.3 | - | - | Verified | - | fps, shaders | Adreno 830 (turnip), Adreno 740 (turnip) |
+| Dying Light Platinum Edition | `01008C8012920000` | Released | 0.2.3 | - | - | Verified | - | fps, shaders | Adreno 830 (turnip), Adreno 740 (turnip), Adreno 825 (turnip) |
 | EA SPORTS FC 27 | `0100C49025D3E000` | Released | 0.2.3 | - | - | 1.8d.6523: Supported, 1.8d.f570: Untested, 1.8f.2caf: Verified | - | fps, aspect, shaders, prewarm | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 650 (turnip) |
 | Emio - The Smiling Man: Famicom Detective Club | `0100A9501759E000` | Released | 0.2.3 | - | - | Supported | - | shaders | - |
 | ENDER LILIES: Quietus of the Knights | `0100CCF012E9A000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
