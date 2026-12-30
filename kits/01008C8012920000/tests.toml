@@ -35,3 +35,17 @@ tested_on = "2026-12-29"
 log = "https://github.com/user-attachments/files/36989804/01008C8012920000-20261229-161130.log"
 by = "coolsleek001"
 notes = "Runs at 30 fps, but freezes at some point while the sound goes on, after 40 minutes at the longest. The game has to be closed then."
+
+[[device_reports]]
+device = "Xiaomi 25097RP43G"
+gpu = "Adreno 825"
+driver = "Turnip Gen8 V39 (Vulkan 1.4.367)"
+game_version = "1.0.5"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 9
+tested_on = "2026-12-30"
+log = "https://github.com/user-attachments/files/37017433/01008C8012920000-20261230-112248.zip"
+by = "Djvlive"
+notes = "No visual glitches, the sound stutters now and then. Freezes completely after about 8 minutes, timed twice (8:30 and 7:57), also at 0.5x resolution."
