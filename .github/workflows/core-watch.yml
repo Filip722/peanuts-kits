@@ -38,6 +38,9 @@ jobs:
           grep -E '^(games/|kits/games/|kits/tables/)' "$RUNNER_TEMP/files" | sort -u > "$RUNNER_TEMP/games" || true
           app_pin=$(gh api "repos/$app/contents/crates/Cargo.toml?ref=$branch" --jq .content 2>/dev/null | base64 -d 2>/dev/null \
             | sed -nE 's/^pnk = .*rev = "([0-9a-f]{40})".*/\1/p' || true)
+          # core.lock may be ahead of the app: only commits of the app's pin that core.lock lacks are something to do.
+          crates=$(lock pnk_crates repository | sed 's,https://github.com/,,'); new=0
+          if [ -n "$app_pin" ]; then new=$(gh api "repos/$crates/compare/$pin...$app_pin" --jq .ahead_by); fi
           {
             echo "Written by .github/workflows/core-watch.yml. core.lock: $app $branch at \`${commit:0:12}\`, pnk-crates \`${pin:0:12}\`."
             echo
@@ -49,14 +52,14 @@ jobs:
               sed 's/^/- `/; s/$/`/' "$RUNNER_TEMP/games" | head -200
               echo
             fi
-            if [ -n "$app_pin" ] && [ "$app_pin" != "$pin" ]; then
+            if [ "$new" != 0 ]; then
               echo "### The app pins another pnk-crates"
               echo
               echo "The app's crates/Cargo.toml pins \`${app_pin:0:12}\`, core.lock and tools/kitctl/Cargo.toml \`${pin:0:12}\`: move both in one pull request and run kitctl check on every kit."
             fi
           } > "$RUNNER_TEMP/body.md"
           open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty')
-          if [ -s "$RUNNER_TEMP/games" ] || { [ -n "$app_pin" ] && [ "$app_pin" != "$pin" ]; }; then
+          if [ -s "$RUNNER_TEMP/games" ] || [ "$new" != 0 ]; then
             if [ -n "$open" ]; then gh issue edit "$open" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/body.md"
             else gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --label tooling --body-file "$RUNNER_TEMP/body.md"; fi
           elif [ -n "$open" ]; then

@@ -1,0 +1,14 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor Max"
+gpu = "Adreno 740"
+driver = "Turnip_A6xx_A7xx_P1-Fix"
+game_version = "1.0.5"
+kit_version = "1.0.0"
+app_version = "0.1-bringup"
+status = "playable"
+minutes = 9
+tested_on = "2026-12-30"
+by = "marcinsz89"
+notes = "Cold-cache session in Devnuts 0.1-bringup (3086b5186177) from imported unsigned .pnk. Total session: 638.5 s (10.64 min) across 127 pace windows; 580.0 s (9.67 min) post-load gameplay past initial world generation."

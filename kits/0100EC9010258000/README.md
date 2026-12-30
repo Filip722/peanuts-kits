@@ -9,7 +9,7 @@ On the Mac (2026-10-29, a short gameplay check): the publisher logos and the int
 
 | Setting | Where | Why |
 |---|---|---|
-| 3.25 GB layout: `mem_reserve 0x100000000`, `mem_alias 0x10000000`, `mem_stack 0x10000000`, `app_pool 0xCD500000` | [`game.tsv`](game.tsv) | the provisional layout, which holds: `main` sets a heap of at most the pool − 64 MB − its 27 MB of bss |
+| 3.25 GB layout: `mem_reserve 0x100000000`, `mem_alias 0x10000000`, `mem_stack 0x10000000`, `app_pool 0xD7500000` | [`game.tsv`](game.tsv) | the provisional layout: `main` sets a heap of at most the pool − 64 MB − its 27 MB of bss. The pool is 160 MB larger than the Switch's, see [Memory](#memory) |
 | `sys_resource 0x0` | `game.tsv` | the NPDM declares 0 MB of system resource: `IsVirtualAddressMemoryEnabled` is false, as on Horizon |
 | `mem_used 0x76d8000` | `game.tsv` | the rewritten modules are over the default 64 MB (`main` has 52 MB of code and 27 MB of bss); written by the NSP script after the rewrite |
 | `shader_groups /shader/=shader` | `game.tsv` | the game's effects are the XNB files in `shader/`; the provisional guess also named the sound bank, video and gui folders, which hold none. Same shader keys either way |
@@ -30,6 +30,7 @@ On the Mac (2026-10-29, a short gameplay check): the publisher logos and the int
 
 ## Memory
 
+- **Closes after the title on Android** ([#485](https://github.com/davdxpx/peanuts-kits/issues/485), Adreno 735, app 0.2.3): `nx_video_player_init : Failed to allocate 134217728 for video player !`, then the game stops itself. The heap of 3131 MB had 251.8 MiB free, the largest block 69.4 MiB. Kit 1.0.2 gives the game a pool of `0xD7500000`, so the heap is 3291 MB, still inside the 3328 MB heap region. No run with it yet.
 - Resident memory grew from 1.85 GB at the title to 2.63 GB in stage 1 (GPU allocated 0.89 → 1.65 GB) and levelled off there.
 
 ## On the Mac
