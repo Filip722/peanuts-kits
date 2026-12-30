@@ -8,6 +8,7 @@
 mod feed;
 mod import;
 mod kit;
+mod tables;
 mod notes;
 mod reports;
 
