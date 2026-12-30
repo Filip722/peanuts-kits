@@ -1,0 +1,14 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor Max"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R1"
+game_version = "1.4.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 15
+tested_on = "2026-12-30"
+by = "Shimirus"
+notes = "About 15 minutes of play, the tutorial only. No fault seen in picture or sound. The save was kept after closing the game and starting it again."
