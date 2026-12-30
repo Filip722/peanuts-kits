@@ -288,6 +288,10 @@ pub fn build(dir: &Path, signer: Option<&Signer>) -> Res<(KitToml, Vec<u8>)> {
     let kit = KitToml::read(dir)?;
     let files = payload(dir)?;
     let sealed = sealed_toml(&kit, &files)?;
+    if dir.file_name().is_none_or(|name| name != FIXES_ID) {
+        let manifest = parse_kit_manifest(sealed.as_bytes()).map_err(|e| format!("kit.toml: {e}"))?;
+        crate::tables::validate(&files, &manifest.title_id, manifest.builds.values().map(|b| &b.shaders))?;
+    }
     let sig = signer.map(|s| sign_kit_toml(s.seed(), sealed.as_bytes()));
     let entries: Vec<(&str, &[u8], bool)> = files.iter().map(|(p, b)| (p.as_str(), b.as_slice(), true)).collect();
     let zip = build_pnk_zip_with_cert(sealed.as_bytes(), sig.as_deref(), signer.map(|s| s.cert.as_slice()), &entries)
