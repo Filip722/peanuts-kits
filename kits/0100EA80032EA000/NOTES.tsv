@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	2.0.1	2026-12-31	0.3.0
+fixed	Tell the app that this game needs the 32-bit ARM engine.	Filip722
 version	2.0.0	2026-12-28	0.3.0
 fixed	Require a version of the app that can run 32-bit ARM games.	Filip722
 version	1.0.0	2026-12-23	0.2.3
