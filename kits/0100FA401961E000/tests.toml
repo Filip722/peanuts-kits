@@ -1,0 +1,10 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip_A6xx_A7xx_P1-Fix (Mesa 27.0.0-devel git-2648b2059f)"
+game_version = "1.3.1"
+status = "playable"
+tested_on = "2026-12-29"
+notes = "Reached gameplay on Devnuts at the 60 FPS cap from a cold Vulkan cache. The 785.0 s pacing capture includes startup and movie activity. The log records 34 atomic save commits."

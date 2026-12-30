@@ -16,3 +16,16 @@ game_version = "1.0.2"
 status = "menus"
 tested_on = "2026-11-20"
 notes = "From README.md: Black 3D scenes fixed; title and Oak's lab draw, a few dark pixels flicker; intro not rerun."
+
+[[device_reports]]
+device = "Google Pixel 11"
+gpu = "PowerVR CXTP-48-1536"
+driver = "PowerVR 26.1@6967606"
+game_version = "1.0.2"
+kit_version = "1.0.3"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 1
+tested_on = "2026-12-28"
+by = "SuperSonicB11"
+notes = "Characters and the start menu are drawn only as dark shapes."

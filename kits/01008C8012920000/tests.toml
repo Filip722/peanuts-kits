@@ -7,3 +7,45 @@ driver = "Turnip"
 game_version = "1.0.5"
 status = "menus"
 notes = "From README.md: Reported run without log: reaches the Tower's first room at 60 fps."
+
+[[device_reports]]
+device = "AYN Odin2 Portal"
+gpu = "Adreno 740"
+driver = "Turnip Adreno Driver T31v2 (@Mr_Purple_666) (27.0.0-T31v2-1.4.368)"
+game_version = "1.0.5"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "menus"
+minutes = 1
+tested_on = "2026-12-29"
+log = "https://github.com/user-attachments/files/36959620/01008C8012920000-20261229-094733.log.txt"
+by = "aurora-lilianna"
+notes = "The Title boots into main menu, freezes after selecting new game for the first time, then freezes multiple times a few seconds into the first cutscene. Freeze after going into \"personal achievements\" tab in menu."
+
+[[device_reports]]
+device = "Moorechip Retroid Pocket 6"
+gpu = "Adreno 740"
+driver = "Turnip Adreno Driver T31 (@Mr_Purple_666) (27.0.0-T31-1.4.368)"
+game_version = "1.0.5"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 23
+tested_on = "2026-12-29"
+log = "https://github.com/user-attachments/files/36989804/01008C8012920000-20261229-161130.log"
+by = "coolsleek001"
+notes = "Runs at 30 fps, but freezes at some point while the sound goes on, after 40 minutes at the longest. The game has to be closed then."
+
+[[device_reports]]
+device = "Xiaomi 25097RP43G"
+gpu = "Adreno 825"
+driver = "Turnip Gen8 V39 (Vulkan 1.4.367)"
+game_version = "1.0.5"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 9
+tested_on = "2026-12-30"
+log = "https://github.com/user-attachments/files/37017433/01008C8012920000-20261230-112248.zip"
+by = "Djvlive"
+notes = "No visual glitches, the sound stutters now and then. Freezes completely after about 8 minutes, timed twice (8:30 and 7:57), also at 0.5x resolution."

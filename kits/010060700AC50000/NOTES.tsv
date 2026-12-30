@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.0.2	2026-12-30	0.2.3
+fixed	The build should no longer stop with "50 shaders still missing": no phone can make those 50 from the game files.	davdxpx	574
 version	1.0.1	2026-12-26	0.2.3
 changed	The 60 fps mode is no longer marked experimental: its game speed was measured by hand against an in-game timer and animations and matches their 30 fps timings.	zerosparrows
 version	1.0.0	2026-12-23	0.2.3

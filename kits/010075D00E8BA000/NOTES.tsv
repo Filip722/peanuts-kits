@@ -1,3 +1,5 @@
 # kit notes	format 1
+version	1.0.1	2026-12-29	0.2.3
+fixed	Match two compute programs directly from the game cache by ignoring their compile identifier.	Shape6253
 version	1.0.0	2026-12-23	0.2.3
 new	Boots, plays its intro movies, title, menu and gameplay with player control at the 60 fps cap on Turnip, with shader tables split from the game; fps tiers other than 60 are experimental.	GJR787878
