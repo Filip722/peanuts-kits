@@ -427,7 +427,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100C29017106000	LIVE A LIVE	yes	0.2.3		ue4		Supported		fps,shaders	Adreno 750 (turnip)
 0100C2A01A730000	ROMANCE OF THE THREE KINGDOMS 8 REMAKE	yes	0.2.3		custom		Untested		shaders	
 0100C3601518C000	Sid Meier's Civilization VII	yes	0.2.3		custom		Untested		shaders	
-0100C49025D3E000	EA SPORTS FC 27	yes	0.2.3		custom		1.8d.6523: Supported, 1.8d.f570: Untested, 1.8f.2caf: Verified		fps,aspect,shaders,prewarm	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 650 (turnip)
+0100C49025D3E000	EA SPORTS FC 27	yes	0.2.3		custom		1.8d.6523: Supported, 1.8d.f570: Untested, 1.8f.2caf: Supported		fps,aspect,shaders,prewarm	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 650 (turnip)
 0100C4C00E73E000	Moving Out	yes	0.2.3		unity		Supported		shaders	Adreno 740 (turnip)
 0100C5000F294000	Battle Brothers	yes	0.2.3		custom		Supported		shaders	Adreno 829 (turnip), Adreno 829 (qualcomm)
 0100C510166F0000	Chained Echoes	yes	0.2.3		unity		Experimental		aspect,shaders	Adreno 740 (turnip)
