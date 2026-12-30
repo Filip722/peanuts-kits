@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/01002e2014158000"
+title_id = "01002E2014158000"
+name = "FINAL FANTASY III (Pixel Remaster)"
+version = "1.0.0"
+authors = ["AlexanderOttenhoff"]
+released = "2026-12-29"
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01002E2014158000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01002E2014158000"
+engine = "unity"
+romfs_marker = "Data/StreamingAssets/aa/Switch/ff3_bgm_44_assets_all.bundle"
+
+[builds."1.2.0"]
+main = "a2fd98846a80b5918dab52822ad807ae"
+sdk = "2aef2cffb104ee7c9e212fd2f4c731e9"
+status = "untested"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

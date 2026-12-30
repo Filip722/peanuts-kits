@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/01001dd020796000"
+title_id = "01001DD020796000"
+name = "The Expanse: A Telltale Series - Deluxe Edition"
+version = "1.0.0"
+released = "2026-12-29"
+authors = ["Shimirus"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01001DD020796000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01001DD020796000"
+engine = "ue4"
+romfs_marker = "Artemis/Content/Paks/pakchunk0-Switch.ucas"
+
+[builds."1.0.0"]
+main = "5e86684668ef555975a39c536bf1eb8a"
+subsdk0 = "29b829cc3bb8021bbd447c98f71a66f2"
+sdk = "71b1a025aa30641a53aa4fc53ca742a6"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

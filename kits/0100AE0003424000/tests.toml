@@ -19,3 +19,16 @@ app_version = "0.2.1-dev"
 status = "playable"
 minutes = 18
 notes = "Carried over from README.md: 18.8-minute run (65,100 frames) with 8 saves, no crash."
+
+[[device_reports]]
+device = "Xiaomi 24117RK2CG"
+gpu = "Adreno 750"
+driver = "Turnip Mesa Turnip v27.0.0-20261110 (Vulkan 1.4.368)"
+game_version = "1.0.5"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "broken"
+tested_on = "2026-12-29"
+log = "https://github.com/user-attachments/files/36973097/0100AE0003424000-20261229-040533.digest.txt"
+by = "opmox"
+notes = "Closes early: the game writes to a null pointer (subsdk0+0x73b80). The link is the short digest of the log."
