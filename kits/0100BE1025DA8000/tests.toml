@@ -10,5 +10,6 @@ app_version = "0.2.3"
 status = "playable"
 minutes = 15
 tested_on = "2026-12-30"
+log = "https://github.com/user-attachments/files/37013714/play-log-opus-magnum-1.0.0.log"
 by = "Shimirus"
 notes = "About 15 minutes of play, the tutorial only. No fault seen in picture or sound. The save was kept after closing the game and starting it again."
