@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Xiaomi 23113RKC6G"
+gpu = "Adreno 740"
+driver = "Turnip Adreno Driver T31v2 (@Mr_Purple_666) (27.0.0-T31v2-1.4.368)"
+game_version = "1.42"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 9
+tested_on = "2026-12-28"
+by = "imPotato978"

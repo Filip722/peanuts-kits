@@ -19,3 +19,16 @@ status = "playable"
 minutes = 12
 tested_on = "2026-12-01"
 notes = "From README.md: About 12 minutes through two battles, stable 30 fps. Minor artifacts on some hair and flags."
+
+[[device_reports]]
+device = "Google Pixel 9"
+gpu = "Mali-G715"
+driver = "Mali malisx2 0.8.1 (62af14b8d4) (44.1.0)"
+game_version = "1.9.589692"
+kit_version = "1.0.1"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 3
+tested_on = "2026-12-30"
+by = "FredHappyface"
+notes = "The cutscenes are completely garbled, so it cannot be played."

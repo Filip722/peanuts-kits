@@ -50,6 +50,12 @@ class Triage(unittest.TestCase):
         self.assertEqual(r['remove'], [triage.KIT])
         self.assertIn('needs: log', r['add'])
 
+    def test_a_log_file_beside_the_placeholder_counts(self):
+        log = f'[run.zip](https://github.com/user-attachments/files/1/run.zip)\n\n```text\n{triage.PLACEHOLDER}\n```'
+        r = triage.triage(form(**{'Log of the run': log}), labels=['needs: log'])
+        self.assertNotIn('needs: log', r['add'])
+        self.assertIn('needs: log', r['remove'])
+
     def test_an_older_kit_and_an_imported_one_are_named(self):
         with tempfile.TemporaryDirectory() as d:
             r = triage.triage(form(**{'Game and version': 'Mario Kart 8 Deluxe 4.0.1 (0100152000022000)',
@@ -104,6 +110,11 @@ class Triage(unittest.TestCase):
             title, row = triage.reported(triage.sections(body), root=fake_repo(d))
         self.assertEqual(title, '0100152000022000')
         self.assertEqual((row['game_version'], row['minutes']), ('1.308e', 21))
+
+    def test_notes_lose_dropped_pictures_and_files(self):
+        said = 'Black shadows. <img width="9" alt="a" src="https://github.com/user-attachments/assets/1" />\n[a.log](https://github.com/user-attachments/files/1/a.log)'
+        self.assertIn('notes = "Black shadows."\n', triage.as_toml({'device': 'Phone', 'notes': said}))
+        self.assertNotIn('notes', triage.as_toml({'device': 'Phone', 'notes': '<img src="https://github.com/user-attachments/assets/1">'}))
 
     def test_app_block_extracts_log_from_what_you_saw(self):
         url = 'https://github.com/user-attachments/files/999/0100152000022000-test.log'

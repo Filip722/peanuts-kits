@@ -1,0 +1,37 @@
+format = "pnk/1"
+id = "peanuts/010054400d2e6000"
+title_id = "010054400D2E6000"
+name = "SEGA AGES Virtua Racing"
+version = "1.0.0"
+released = "2026-12-28"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010054400D2E6000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "010054400D2E6000"
+engine = "custom"
+romfs_marker = "220/stream/staff.mp4"
+
+[builds."1.1.0"]
+main = "9ffe032c6732fd46b384568cb8b70ad9"
+subsdk0 = "7440b3aa6a8857b516f254b19b9ff184"
+subsdk1 = "3ea6dab83576bfbefbbe25941aab977f"
+sdk = "0bce43d102a52d02033ca5e145d4be53"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
