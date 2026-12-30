@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/0100e6701df4e000"
+title_id = "0100E6701DF4E000"
+name = "Ravenswatch"
+version = "1.0.0"
+released = "2026-12-25"
+authors = ["Dooode"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E6701DF4E000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+engine_baseline = 3
+
+[game]
+program_id = "0100E6701DF4E000"
+engine = "custom"
+romfs_marker = "DarkTalesResources/_Cooking/Wwtdr/Drdbq_MU.agzm"
+
+[builds."1.20.0"]
+main = "eb9abecbd6a348b5cc73bd60f512ad3d"
+sdk = "a54aeb48bc09ad696a3eca7e7da37105"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

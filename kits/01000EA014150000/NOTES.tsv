@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.1.0	2026-12-29	0.2.3
+game	Also builds update v196608, which has the same code.	AlexanderOttenhoff
 version	1.0.2	2026-12-20	0.2.3
 changed	Available from Peanuts Native 0.2.3.	davdxpx
 version	1.0.1	2026-12-10	0.2.0	3740cf82e123de9b5cf1eca7447f98e69c1ad1b1d02812f6b985bf9f426df344

@@ -35,3 +35,15 @@ game_version = "1.5.12620"
 status = "playable"
 tested_on = "2026-11-30"
 notes = "From README.md: Prologue to King's Pass at caps 30 to 120 with correct game speed. (GPU by the device.)"
+
+[[device_reports]]
+device = "samsung SM-S948B"
+gpu = "Adreno 840"
+driver = "Turnip Adreno Driver T30 (@Mr_Purple_666) (26.3.0-T30-1.4.359)"
+game_version = "1.5.12620"
+app_version = "0.2.3"
+status = "playable"
+minutes = 1773
+tested_on = "2026-12-29"
+by = "matteocerbone90"
+notes = "More than 29 hours of play."
