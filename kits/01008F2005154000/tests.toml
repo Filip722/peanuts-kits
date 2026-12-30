@@ -1,0 +1,14 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip Adreno Driver T31v2 (@Mr_Purple_666) (27.0.0-T31v2-1.4.368)"
+game_version = "1.05"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+tested_on = "2026-12-28"
+log = "https://github.com/user-attachments/files/36972656/01008F2005154000-20261228-213452.log"
+by = "Argeleth"
+notes = "Colours are wrong when a manual save is loaded after the second start. Clearing the shaders and building again helps until the next start. Auto save does not work."

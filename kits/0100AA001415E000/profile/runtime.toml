@@ -89,7 +89,7 @@ shader_note = "FINAL FANTASY VI (Pixel Remaster) shaders: 3753 programs from 23 
 baseline = 0
 builds = ["v458752\t1.2.1_5\tmain=e77331aa7883b5886f853491d38d61ef\tsubsdk0=c781dd63daf0ddcdb9975da50a198f93\tsdk=2aef2cffb104ee7c9e212fd2f4c731e9"]
 android_builds = []
-cheats = ["cheats/E77331AA7883B588.txt"]
+cheats = []
 devtools = []
 graphics_scale = []
 scene_arg = []

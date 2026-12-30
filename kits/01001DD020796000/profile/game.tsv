@@ -1,0 +1,43 @@
+# Game profile of The Expanse: A Telltale Series - Deluxe Edition (Switch, base game 1.0.0 = v0). Unreal Engine 4.27, SDK 17.5.8, NVN, IoStore + pak
+# Sources: nxnative (github.com/seedds/nxnative, MIT, dm/games/01001DD020796000) and igawa6/peanuts-native PR 1728 by Zhuk86
+
+# ---- Identity ----
+title_id	01001DD020796000
+program_id	01001DD020796000
+
+# ---- App ----
+name	The Expanse: A Telltale Series - Deluxe Edition
+ipa	TheExpanseATelltaleSeriesDeluxeEdition.ipa
+app_category	public.app-category.games
+
+# ---- Versions ----
+build	v0	1.0.0	main=5e86684668ef555975a39c536bf1eb8a	subsdk0=29b829cc3bb8021bbd447c98f71a66f2	sdk=71b1a025aa30641a53aa4fc53ca742a6
+package	v0
+shader_versions	v0
+
+# ---- Files ----
+# subsdk0 is NintendoSDK_movie
+modules	main subsdk0 sdk
+romfs_marker	Artemis/Content/Paks/pakchunk0-Switch.ucas
+zip_store	.mp4:.pak:.ttf:.ucas
+
+# ---- Memory ----
+# Unreal reserves a 62 GB address region; the rewriter replaces its FMallocBinned3 pool
+mem_reserve	0x1028000000
+mem_alias	0x1000000000
+mem_stack	0x10000000
+app_pool	0xCD500000
+# the NPDM declares 80 MiB of system resource
+sys_resource	0x5000000
+
+# ---- Frame rate ----
+# Unreal's t.MaxFPS and rhi.SyncInterval, found by name
+fps_target	60
+
+# ---- Graphics ----
+# the game sets NVN's near plane to zero
+depth_mode	zero
+
+# ---- Shader split ----
+shader_groups	ShaderArchive-Global-=global ShaderArchive-=game
+shader_note	The Expanse: A Telltale Series - Deluxe Edition shaders

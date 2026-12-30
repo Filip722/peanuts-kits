@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.2.3	2026-12-29	0.2.3
+fixed	On a Mali phone with Arm's own driver, the first start should no longer show a black world in the Cap Kingdom: the kit has the pipelines of such a phone now.	rossmessing	546
 version	1.2.2	2026-12-20	0.2.3
 changed	Available from Peanuts Native 0.2.3.	davdxpx
 version	1.2.1	2026-12-10	0.2.0	1ebe5ad34c01ff357ad12b47aeac17a3c5af77d377c82a3b0723c9e509765b76

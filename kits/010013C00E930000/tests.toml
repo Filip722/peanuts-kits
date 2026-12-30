@@ -53,3 +53,16 @@ minutes = 6
 tested_on = "2026-12-24"
 by = "ZahakJ"
 notes = "A 75 % save from The Abyss at 59.5 fps, no crash. The areas the update adds were not checked."
+
+[[device_reports]]
+device = "AYN Odin2 Portal"
+gpu = "Adreno 740"
+driver = "Turnip Adreno Driver T30 (@Mr_Purple_666) (26.3.0-T30-1.4.359)"
+game_version = "1.1.33182"
+kit_version = "1.3.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 4
+tested_on = "2026-12-28"
+by = "WizzPiss00"
+notes = "Runs like butter"

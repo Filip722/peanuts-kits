@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.5.2	2026-12-30	0.2.3
+shaders	Two dual-source pixel shaders used during matches now get a dual-source entry point.	PedrinSEP	568
 version	1.5.1	2026-12-20	0.2.3
 changed	Available from Peanuts Native 0.2.3.	davdxpx
 version	1.5.0	2026-12-08	0.2.0	27cfbf4f44491892db22fc37287fbe48b9eb4c534f642a67511573da02e4eb92
