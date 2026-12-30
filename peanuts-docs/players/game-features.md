@@ -18,7 +18,7 @@ This table covers 547 game kits (529 released, 18 waiting in `dev`). It is gener
 - `ue-malloc`: profile configures Unreal allocator (`ue_malloc`).
 - `d16-pass-end`: profile sets `d16_pass_end` shader keys.
 - `qcom-push-desc`: profile configures `push_desc_qcom_old`.
-- `ram-saver`: profile sets `ram_saver` auto-default (planned after `pnk-crates` bump).
+- `ram-saver`: profile sets `ram_saver` auto-default (requires `kit.ram_saver`).
 - `code-word`: profile uses startup `code_word` rows (requires `kit.code_word`).
 - `options`: kit defines its own switches (`option`, `option_group`, `option_patch`).
 - `recommend`: kit defines recommended settings (`recommend`).
