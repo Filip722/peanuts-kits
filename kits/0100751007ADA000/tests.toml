@@ -1,0 +1,14 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor Max"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R1"
+game_version = "1.0.10"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 30
+tested_on = "2026-12-30"
+by = "Shimirus"
+notes = "About 30 minutes of play (estimate, menus and loading may be included) in a run of 38 minutes, to the end of the first day after a few early deaths. No fault seen in picture or sound. The saves were kept after closing the game and starting it again."
