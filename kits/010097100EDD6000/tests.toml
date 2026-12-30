@@ -1,0 +1,14 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "samsung SM-G781B"
+gpu = "Adreno 650"
+driver = "Turnip Adreno Driver T28-toasted (@Mr_Purple_666) (26.2.0-T28-toasted-1.4.348)"
+game_version = "1.4"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 10
+tested_on = "2026-12-28"
+by = "kaneehrman-byte"
+notes = "Working well, thank you ❤️"
