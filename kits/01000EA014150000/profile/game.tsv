@@ -15,6 +15,7 @@ ipa	FinalFantasyPixelRemaster.ipa
 app_category	public.app-category.games
 
 # ---- Versions ----
+build	v196608	1.2.0	main=6b0bd4f481c4114952b2702defc18bcd	subsdk0=c781dd63daf0ddcdb9975da50a198f93	sdk=2aef2cffb104ee7c9e212fd2f4c731e9
 build	v262144	1.2.0	main=6b0bd4f481c4114952b2702defc18bcd	subsdk0=c781dd63daf0ddcdb9975da50a198f93	sdk=2aef2cffb104ee7c9e212fd2f4c731e9
 package	v262144
 shader_versions	v262144
