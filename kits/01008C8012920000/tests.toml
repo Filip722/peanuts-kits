@@ -34,4 +34,4 @@ minutes = 23
 tested_on = "2026-12-29"
 log = "https://github.com/user-attachments/files/36989804/01008C8012920000-20261229-161130.log"
 by = "coolsleek001"
-notes = "I've had a couple sessions with it but it always freezes with audio in the background and stays like that till I quit and restart. Longest sessions was about 40minutes but it still crashes on retroid pocket 6 8gb ram"
+notes = "Runs at 30 fps, but freezes at some point while the sound goes on, after 40 minutes at the longest. The game has to be closed then."

@@ -13,3 +13,17 @@ tested_on = "2026-12-28"
 log = "https://github.com/user-attachments/files/36938332/01001C700873E000-20261228-183301.log"
 by = "mursaat99"
 notes = "Dont launch direct crash"
+
+[[device_reports]]
+device = "Realme 13 Pro"
+gpu = "Adreno 710"
+driver = "Turnip Mainline v32 (Mesa 26.3.0-devel)"
+game_version = "2.5.1"
+kit_version = "1.0.1"
+app_version = "0.2.3"
+status = "broken"
+minutes = 2
+tested_on = "2026-12-30"
+log = "https://github.com/user-attachments/files/36993034/01001C700873E000-20261230-101820.log"
+by = "gabejrrom3-star"
+notes = "Starts and reaches the base with a save, at 30 fps, but characters and places are black."

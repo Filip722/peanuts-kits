@@ -57,4 +57,4 @@ minutes = 1
 tested_on = "2026-12-30"
 log = "https://github.com/user-attachments/files/37004505/010060700AC50000-20261230-175652.log"
 by = "pantaleonjohnpaolo-sketch"
-notes = "Playable but the build says missing shaders."
+notes = "Playable, the phone gets hot. The build stopped with 50 shaders missing."
