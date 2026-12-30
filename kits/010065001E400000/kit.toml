@@ -26,3 +26,4 @@ status = "supported"
 shaders = "base"
 
 [capabilities]
+runtime_tuning = true
