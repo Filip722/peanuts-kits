@@ -1,0 +1,15 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "samsung SM-N981U1"
+gpu = "Adreno 650"
+driver = "Turnip TurnipZ v0.5.0 (TurnipZ v0.5.0)"
+game_version = "1.7.3d"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 30
+tested_on = "2026-12-29"
+log = "https://github.com/user-attachments/files/36973921/010042000A986000-20261229-172340.log"
+by = "misakidebugged"
+notes = "Works well, all cutscenes play correctly, passed and finished the totorial into the first island. From 30-40fps stable without any bugs on an SD865. Should be better on devices with better thermals."

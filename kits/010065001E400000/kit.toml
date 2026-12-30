@@ -1,0 +1,29 @@
+format = "pnk/1"
+id = "peanuts/010065001e400000"
+title_id = "010065001E400000"
+name = "Killing Time: Resurrected"
+version = "1.0.0"
+released = "2026-12-30"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010065001E400000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "010065001E400000"
+engine = "custom"
+romfs_marker = "graphics.tarc"
+
+[builds."1.1.0"]
+main = "491e6b3f484490fdef23d0cf6f3a24f8"
+sdk = "71b1a025aa30641a53aa4fc53ca742a6"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true

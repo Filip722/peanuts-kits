@@ -17,3 +17,17 @@ game_version = "1.0.1"
 status = "playable"
 minutes = 31.2
 notes = "From README.md: Episode 1 at 60 fps. Episodes 2 to 5 untested."
+
+[[device_reports]]
+device = "Xiaomi 25097RP43G"
+gpu = "Adreno 825"
+driver = "Turnip Gen8 V41 (Vulkan 1.4.370)"
+game_version = "1.0.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 47
+tested_on = "2026-12-28"
+log = "https://github.com/user-attachments/files/36928046/010029200B6AA000-20261228-073441.log"
+by = "Djvlive"
+notes = "Episode 1 from start to end without errors. The first half at 30 fps with ZeroFG, the second at 60 fps."

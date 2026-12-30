@@ -1,2 +1,5 @@
 # kit notes	format 1
+known	On Peanuts Native 0.2.3 the build finishes, but the game closes while it starts. This needs a fix in the app.
+version	1.0.1	2026-12-30	0.2.3
+changed	Says that the game does not start yet.	davdxpx	559
 version	1.0.0	2026-12-25	0.2.3

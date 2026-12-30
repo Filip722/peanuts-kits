@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/0100153014544000"
+title_id = "0100153014544000"
+name = "STAR WARS: The Force Unleashed"
+version = "1.0.0"
+released = "2026-12-29"
+authors = ["Shimirus"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100153014544000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "0100153014544000"
+engine = "custom"
+romfs_marker = "Override_NX.rkv"
+
+[builds."1.0.4"]
+main = "ac50a83a79652384e1ec6ee6d14eb3ae"
+sdk = "56ec24747ec9e7f19b3efb062483a19d"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
