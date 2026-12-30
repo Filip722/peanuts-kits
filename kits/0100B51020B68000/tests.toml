@@ -27,3 +27,15 @@ tested_on = "2026-12-29"
 log = "https://github.com/user-attachments/files/36950212/0100B51020B68000-20261229-111339.log"
 by = "Lma333Prog"
 notes = "Runs well"
+
+[[device_reports]]
+device = "Xiaomi 24069PC21G"
+gpu = "Adreno 735"
+driver = "Turnip Adreno Driver T31v2 (@Mr_Purple_666) (27.0.0-T31v2-1.4.368)"
+game_version = "1.0.4"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 5
+tested_on = "2026-12-30"
+by = "g00m00nry0ng"
