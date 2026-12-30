@@ -69,7 +69,7 @@ fn profile(text: &str, id: &str) -> Result<bool, String> {
             "guest_spirv" | "guest_vulkan" => {
                 let hex = |s: &str, len: usize| s.len() == len && s.bytes().all(|b| b.is_ascii_hexdigit() && !b.is_ascii_uppercase());
                 let valid = match v.split('\t').collect::<Vec<_>>().as_slice() {
-                    [build] => k == "guest_vulkan" && hex(build, 32),
+                    [build] | [build, "hagi"] => k == "guest_vulkan" && hex(build, 32),
                     [build, offset, size, digest] => {
                         k == "guest_spirv"
                             && hex(build, 32)
@@ -380,6 +380,11 @@ mod tests {
         assert!(profile(&format!("{PROFILE}shader_key_skip\t12+x"), "test").is_err());
         let p = "title_id\ttest\nprogram_id\ttest\nname\tTest\nmodules\tmain\nguest_vulkan\t00000000000000000000000000000000\n";
         assert!(profile(p, "test").unwrap());
+        let row = p.trim_end();
+        assert!(profile(&format!("{row}\thagi"), "test").unwrap());
+        assert!(profile(&format!("{row}\tother"), "test").is_err());
+        assert!(profile(&format!("{row}\thagi\textra"), "test").is_err());
+        assert!(profile(&format!("{PROFILE}guest_vulkan\tx\thagi"), "test").is_err());
         assert!(profile(p, "other").unwrap_err().contains("game.tsv:1:"));
         assert!(profile(&format!("{p}baseline\tbogus"), "test").unwrap_err().contains("game.tsv:6:"));
     }
