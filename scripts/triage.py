@@ -152,7 +152,8 @@ def triage(body, labels=(), root=ROOT):
     if APP in add:
         remove.add(KIT)
     log = s.get('Log of the run', s.get('Build log', None))
-    if log is not None and (not log.strip() or PLACEHOLDER in log):
+    # a file dropped beside the form's own block leaves the placeholder in place
+    if log is not None and '/user-attachments/files/' not in log and (not log.strip() or PLACEHOLDER in log):
         add.add('needs: log')
         notes.append('The log is missing. It is what a problem is traced with: the form says how to get it in a minute.')
     elif 'needs: log' in labels:
