@@ -17,3 +17,16 @@ game_version = "1.308"
 status = "ingame"
 minutes = 1.2
 notes = "From README.md: Reaches a dive at 60 fps, but a moving grid of black or stale square blocks covers the picture."
+
+[[device_reports]]
+device = "Google Pixel 9"
+gpu = "Mali-G715"
+driver = "Mali malisx2 0.8.1 (62af14b8d4) (44.1.0)"
+game_version = "1.308"
+kit_version = "1.0.3"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 21
+tested_on = "2026-12-26"
+by = "FredHappyface"
+notes = "60 fps at 1080p with 1 % lows of 45 fps, but the sprites are not drawn right. The game calls itself 1.308e, its build ID is the one of 1.308."

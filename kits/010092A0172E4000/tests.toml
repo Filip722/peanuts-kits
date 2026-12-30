@@ -8,3 +8,15 @@ game_version = "1.0.2"
 status = "playable"
 minutes = 13
 notes = "Carried over from README.md: 816 s run at 120 fps cap with sound and player control, no problem reported."
+
+[[device_reports]]
+device = "Moorechip Retroid Pocket 6"
+gpu = "Adreno 740"
+driver = "Turnip v27.0.0-R4-patched (Vulkan 1.4.370)"
+game_version = "1.0.2"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 7
+tested_on = "2026-12-28"
+by = "alvaroqc320"

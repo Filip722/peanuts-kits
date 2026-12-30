@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Google Pixel 8"
+gpu = "Mali-G715"
+driver = "PanVK 27.0.0-devel r11 (f434375)"
+game_version = "1.0.3"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+tested_on = "2026-12-27"
+by = "hasanqazi"
+notes = "Save a Mii in Peanuts before starting, then use Select. Create from scratch crashed with an empty database. With a saved Mii, reached Greenhorne, moved around and spoke to Largo at about 30 FPS. Reloaded the Easin Hills save after restarting. No battle testing."

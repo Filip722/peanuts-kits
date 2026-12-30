@@ -1,0 +1,34 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Retroid Pocket 6"
+gpu = "Adreno 740"
+driver = "Qualcomm 676.53"
+game_version = "1.0.1"
+status = "menus"
+tested_on = "2026-12-30"
+notes = "Bundled profile and desktop pack. Opening and Korean menus work. After entering a surname the prompt and most of the character grid were invisible. Only the name and highlighted letter were visible."
+
+[[device_reports]]
+device = "Retroid Pocket 6"
+gpu = "Adreno 740"
+driver = "Turnip 26.0.0-R8"
+game_version = "1.0.1"
+status = "playable"
+tested_on = "2026-12-30"
+notes = "Bundled profile and desktop pack. Korean menus, name entry, stats, January schedule, natural science class, free time and manual save in slot 1 and reload after a cold restart. Short test only."
+
+# standalone run
+[[device_reports]]
+device = "Retroid Pocket 6"
+gpu = "Adreno 740"
+driver = "Turnip 26.0.0-R8"
+game_version = "1.0.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 10
+by = "isairz"
+log = "https://github.com/isairz/peanuts-kits/raw/a051f5fdddf930ed9306b8f85799a59a6036d58d/PM2-evidence.zip"
+tested_on = "2026-12-30"
+notes = "Imported the unsigned kit in 0.2.3-dev (3086b51) and built on device. At least ten minutes of play in Korean. Eastern forest, camp, mantis encounter, town schedule, fortune teller, save and Harvest Festival tournament. Scripted touch input for repeated actions. Resumed after screen-off, reloaded slot 2 (November 30, 1217) and reached the homemaker ending, results and credits."

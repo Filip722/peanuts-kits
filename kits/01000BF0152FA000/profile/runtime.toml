@@ -16,12 +16,12 @@ stdalloc_cap = 0
 mem_map_limit = true
 
 [pacing]
-fps_limit = 0
-fps_limit_max = 0
+fps_limit = 60
+fps_limit_max = 120
 fps_limit_min = 0
 fps_target = 0
 fps_modes = []
-present_interval = "game"
+present_interval = "display"
 fps_limit_present = false
 fps_hold = true
 fps_owned_default = false

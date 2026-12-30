@@ -288,6 +288,10 @@ pub fn build(dir: &Path, signer: Option<&Signer>) -> Res<(KitToml, Vec<u8>)> {
     let kit = KitToml::read(dir)?;
     let files = payload(dir)?;
     let sealed = sealed_toml(&kit, &files)?;
+    if dir.file_name().is_none_or(|name| name != FIXES_ID) {
+        let manifest = parse_kit_manifest(sealed.as_bytes()).map_err(|e| format!("kit.toml: {e}"))?;
+        crate::tables::validate(&files, &manifest.title_id, manifest.builds.values().map(|b| &b.shaders))?;
+    }
     let sig = signer.map(|s| sign_kit_toml(s.seed(), sealed.as_bytes()));
     let entries: Vec<(&str, &[u8], bool)> = files.iter().map(|(p, b)| (p.as_str(), b.as_slice(), true)).collect();
     let zip = build_pnk_zip_with_cert(sealed.as_bytes(), sig.as_deref(), signer.map(|s| s.cert.as_slice()), &entries)
@@ -394,7 +398,7 @@ pub fn check(repo: &Path, id: &str, lock: &CoreLock, index: Option<&Index>) -> V
         (files.iter().find(|(f, _)| f == "profile/game.tsv"), files.iter().find(|(f, _)| f == "profile/runtime.toml"))
     {
         match runtime_of(id, tsv) {
-            Ok(want) if want.as_bytes() != rt.as_slice() => {
+            Ok(want) if want.as_bytes() != rt.as_slice() && older_form(&want).map(String::into_bytes).as_ref() != Ok(rt) => {
                 p.push(format!("profile/runtime.toml is not what profile/game.tsv converts to: run kitctl runtime {id}"))
             }
             Err(e) => p.push(e),
@@ -494,6 +498,18 @@ pub fn runtime_of(id: &str, game_tsv: &[u8]) -> Res<String> {
     pnk_profile::serialize_runtime_toml(&c.runtime).map_err(|e| format!("profile/runtime.toml: {e}"))
 }
 
+/// `runtime` as pnk-crates before a3011d8 wrote it: without `[[driver_rules.actions]]`, which say a `recommend` row once more. The app does the
+/// same with both, so a kit keeps the older form until its next version: a new runtime.toml alone would build the game anew on every phone.
+/// shortcut: kitctl runtime writes the newer form, so this goes once no kit has the older one.
+fn older_form(runtime: &str) -> Res<String> {
+    let mut rt = pnk_profile::parse_runtime_toml(runtime.as_bytes()).map_err(|e| e.to_string())?;
+    for rule in &mut rt.driver_rules {
+        rule.actions.clear();
+        rule.set_option = rule.set_option.take().map(|o| o.replace(' ', " option."));
+    }
+    pnk_profile::serialize_runtime_toml(&rt).map_err(|e| e.to_string())
+}
+
 /// Writes each kit's profile/runtime.toml from its profile/game.tsv.
 pub fn write_runtime(repo: &Path, ids: &[String]) -> Res<bool> {
     let mut ok = true;
@@ -557,6 +573,16 @@ mod tests {
         assert!(sealed.contains("shaders = { sha256 = \"") && sealed.contains("impact = \"shaders\""));
         assert_eq!(sealed, sealed_toml(&kit("format = \"pnk/1\"\n"), &files).unwrap());
         assert!(sealed_toml(&kit("format = \"pnk/1\"\n[modules]\n"), &files).is_err());
+    }
+
+    #[test]
+    fn a_runtime_from_before_the_actions_still_says_what_game_tsv_says() {
+        let tsv = b"title_id\t0100000000000000\nname\tX\nrecommend\tany\toption.DM_A=on option.DM_B=on\nrecommend\tany\tfps_cap=30\n";
+        let now = runtime_of("0100000000000000", tsv).unwrap();
+        let before = older_form(&now).unwrap();
+        assert!(now.contains("[[driver_rules.actions]]") && now.contains("set_option = \"DM_A=on DM_B=on\""));
+        assert!(!before.contains("actions") && before.contains("set_option = \"DM_A=on option.DM_B=on\""));
+        assert!(before.contains("set_policy = \"fps_cap=30\""));
     }
 
     #[test]
@@ -628,6 +654,8 @@ mod tests {
         assert!(check(&[], "0.2.3", &["code_word"], 0)[0].contains("must name \"kit.code_word\""));
         assert!(check(&["kit.code_word"], "0.3.0", &["code_word"], 0).is_empty());
         assert!(check(&["kit.code_word"], "0.2.3", &["code_word"], 0)[0].contains("min_app must be \"0.3.0\""));
+        assert!(check(&[], "0.2.3", &["arch"], 0)[0].contains("must name \"arch.arm32\""));
+        assert!(check(&["arch.arm32"], "0.3.0", &["arch"], 0).is_empty());
         for gate in [
             "arch.arm32",
             "hid.vibration-session",

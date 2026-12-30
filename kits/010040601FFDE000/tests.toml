@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Google Pixel 8"
+gpu = "Mali-G715"
+driver = "PanVK 27.0.0-devel r11 (f434375)"
+game_version = "1.4.643285f"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+tested_on = "2026-12-27"
+by = "hasanqazi"
+notes = "Android 17. Built from the base and v327680. Created a Sim, entered Town Hall, moved using the virtual left stick and spoke with Mayor Rosalyn. The log recorded unbound texture warnings for casFaceShiny. No visible failure or crash on this route. Later gameplay and save reload are untested."

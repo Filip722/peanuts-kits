@@ -1,0 +1,11 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip_A6xx_A7xx_P1-Fix (Mesa 27.0.0-devel git-2648b2059f)"
+game_version = "1.0.4"
+status = "playable"
+minutes = 10
+tested_on = "2026-12-30"
+notes = "Cold-cache Devnuts 0.1-bringup (3086b5186177) .pnk run: 685.3 s cumulative pace-window time (frame 40258 at 686.6 s, final frame 40320; 10.25 min active gameplay), 59.8 fps median, 300-frame window medians: p50 16.71 ms, p95 21.23 ms, peak 2162 MiB / 1424 MiB GPU, 0 errors, 127+40 pipelines (0 failed), 5 atomic save commits."
