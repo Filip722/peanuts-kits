@@ -35,14 +35,16 @@ Starts and plays on an Adreno 740 with nothing drawn wrong in the runs below. Qu
 
 | View | Turnip T30 | Qualcomm 512.676 |
 |---|---|---|
-| about 10,800 draws | 35 fps, GPU 17.4 ms, recording 20.9 ms | 27 fps, GPU 36.3 ms, recording 29.4 ms |
-| about 3,500 draws | 60 fps, GPU 9.2 ms | 47 to 48 fps, GPU 20 ms |
+| about 10,800 draws | 35 fps, GPU 27.4 ms, recording 20.9 ms | 27 fps, GPU 36.3 ms, recording 29.4 ms |
+| about 3,500 draws | 60 fps, GPU 14.5 ms | 47 to 48 fps, GPU 20 ms |
+
+- The Turnip GPU times are the log's times 1.573. T30 reports a timestamp period of 33.11 ns where the counter ticks at 52.08 ns, and Peanuts Native 0.2.3 corrects that on the Adreno 650 only.
 
 - Game speed: right at 60 and at 30 fps (`DM_FPS_LIMIT=30`), on the map with Turnip, from screen recordings. A marker's pulse takes 1.50 s at both. The ships' red lights blink every 2.04 s at 60 and 2.09 s at 30. This takes 1.5 s as the pulse's designed length.
 
 ## Open
 
-- The speed of the busiest view: the recording on the CPU and, less so, the GPU are both over 16.7 ms there.
+- The speed of the busiest view: with Turnip the GPU is busy for about 27 of the 28.4 ms a frame takes, and the recording on the CPU is over 16.7 ms too.
 
 - The base game without the update (v0).
 - `smoke.tsv`: no route recorded yet.

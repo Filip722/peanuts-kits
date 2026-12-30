@@ -1,0 +1,19 @@
+title_id	0100E000276F6000
+program_id	0100E000276F6000
+name	The Wolf Among Us Remastered
+build	v0	1.0.0	main=db4bdcde753000a91639f5c2fc36cf75	subsdk0=bd9af3397f38608dba3f01510fd206e8	sdk=b33804825108340e4cad9d080a636a3f
+package	v0
+shader_versions	v0
+modules	main subsdk0 sdk
+romfs_marker	Fables_nx_ReBase_ar_txmesh.ttarch2
+zip_store	.mp4:.ttarch2
+mem_reserve	0x100000000
+mem_alias	0x10000000
+mem_stack	0x10000000
+app_pool	0xCD500000
+# The modules take 70 MiB (0x4600000), more than the default 64 MiB: at 64 the heap request is refused at startup.
+mem_used	0x4a00000
+sys_resource	0x0
+shader_groups	/=romfs
+shader_note	The Wolf Among Us Remastered shaders
+depth_mode	zero
