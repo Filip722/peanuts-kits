@@ -7,3 +7,14 @@ driver = "Turnip v26.2.0-R5"
 game_version = "4.0.0"
 status = "menus"
 notes = "From README.md: Reached the academy opening; player stopped before free movement. (GPU by the device.)"
+
+[[device_reports]]
+device = "samsung SM-S948B"
+gpu = "Adreno 840"
+driver = "Turnip Adreno Driver T30 (@Mr_Purple_666) (26.3.0-T30-1.4.359)"
+game_version = "4.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 105
+tested_on = "2026-12-03"
+by = "matteocerbone90"

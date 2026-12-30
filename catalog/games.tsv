@@ -53,7 +53,7 @@
 0100F43008C44000	Pokémon Legends: Z-A		yes	0.1.6
 0100DAE01E4C8000	STORY OF SEASONS: Grand Bazaar		no	0.1.6	intermission88
 01006AE02236C000	Double Dragon Revive		no	0.1.6	tapionallanaire
-01007A2027548000	Trails in the Sky 2nd Chapter		no	0.1.6	tapionallanaire
+01007A2027548000	Trails in the Sky 2nd Chapter		no	0.1.6	tapionallanaire,GeigeeTech
 010035F022078000	DRAGON BALL: Sparking! ZERO		yes	0.1.6	dnyan007
 0100A3D008C5C000	Pokémon Scarlet		no	0.1.6		SV
 01008F6008C5E000	Pokémon Violet		no	0.1.6		SV
@@ -87,7 +87,7 @@
 01003D200BAA2000	Pokémon Mystery Dungeon: Rescue Team DX		yes	0.1.8	shamonj03
 01008FE00E2F6000	One Piece: Pirate Warriors 4		no	0.1.9
 0100EB100AB42000	FINAL FANTASY XII THE ZODIAC AGE		no	0.1.9	shamonj03
-01000EA014150000	FINAL FANTASY (Pixel Remaster)		no	0.1.9	shamonj03
+01000EA014150000	FINAL FANTASY (Pixel Remaster)		no	0.1.9	shamonj03,AlexanderOttenhoff
 0100C5000F294000	Battle Brothers		no	0.1.9	marojiro
 010093C0215B4000	The Hundred Line -Last Defense Academy-		no	0.1.9	buinghia98
 0100A9D01C446000	DRAGON QUEST VII Reimagined		no	0.1.9	tapionallanaire
@@ -96,7 +96,7 @@
 01004BC0166CC000	CRISIS CORE -FINAL FANTASY VII- REUNION		no	0.1.9	tapionallanaire
 0100ACD0163D0000	Batman: Arkham Knight		no	0.1.9	tapionallanaire
 010057D006492000	OCTOPATH TRAVELER		no	0.1.9	Alliance-Sky
-0100E95004038000	Xenoblade Chronicles 2		no	0.1.10	tapionallanaire
+0100E95004038000	Xenoblade Chronicles 2		no	0.1.10	tapionallanaire,AGTTEC9610
 010074F013262000	Xenoblade Chronicles 3		yes	0.1.10	tapionallanaire
 01002E7016C46000	Cult of the Lamb		yes	0.1.10	bryan-era24
 01006A800016E000	Super Smash Bros. Ultimate		no	0.1.10	bryan-era24
@@ -293,7 +293,7 @@
 01001E9023920000	Trails in the Sky 1st Chapter (Asia)		no	0.2.3	giftederic
 0100E8B028B54000	Trails in the Sky 2nd Chapter (Asia)		no	0.2.3	giftederic
 010054B01AD92000	Unicorn Overlord (Asia)		no	0.2.3
-0100254027E50000	Village in the Shade		no	0.2.3	intermission88
+0100254027E50000	Village in the Shade		no	0.2.3	intermission88,vfvx001
 0100217023F6C000	Well Dweller		no	0.2.3
 0100F3400332C000	Xenoblade Chronicles 2 (Japan)		no	0.2.3	darkwuta
 0100307018934000	SIGNALIS		no	0.2.3	marcinsz89
@@ -523,3 +523,18 @@
 0100C9801FEE6000	Yakuza Kiwami		no	0.2.3	GJR787878
 0100F4001E3A0000	Ys Memoire: The Oath in Felghana		no	0.2.3
 01000BF0152FA000	Zombie Army 4: Dead War		no	0.2.3
+010019C00E9CC000	The Witcher 3: Wild Hunt (Hong Kong / Asia)		no	0.2.3	xzpeter
+01001DD020796000	The Expanse: A Telltale Series - Deluxe Edition		no	0.2.3	Shimirus
+01006B7014156000	FINAL FANTASY II (Pixel Remaster)		no	0.2.3	SeverusQT	FF2
+01002E2014158000	FINAL FANTASY III (Pixel Remaster)		no	0.2.3	AlexanderOttenhoff	FF3
+01004B301415A000	FINAL FANTASY IV (Pixel Remaster)		no	0.2.3	AlexanderOttenhoff	FF4
+01004C80299B6000	Look Outside		no	0.2.3	dusphorosia
+0100C8B00C4AE000	SpeedRunners		no	0.2.3	marcinsz89
+01004CC023582000	SpeedRunners 2: King of Speed		no	0.2.3	marcinsz89
+010054400D2E6000	SEGA AGES Virtua Racing		no	0.2.3	marcinsz89
+01007CD01FAE0000	BAKERU		no	0.2.3	marcinsz89
+0100FA401961E000	Disney Illusion Island		no	0.2.3	marcinsz89
+0100E6701DF4E000	Ravenswatch		no	0.2.3	Dooode
+0100E000276F6000	The Wolf Among Us Remastered		no	0.2.3	Shimirus
+010040601FFDE000	MySims		no	0.2.3	hasanqazi
+01003DA010E8A000	Miitopia		no	0.2.3	hasanqazi

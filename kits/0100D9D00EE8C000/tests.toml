@@ -15,3 +15,16 @@ driver = "Turnip Turnip Z_v0.5.0"
 game_version = "1.0.0"
 status = "menus"
 notes = "From README.md: Short automated run through title and intro, no crash."
+
+[[device_reports]]
+device = "Xiaomi 25053PC47G"
+gpu = "Adreno 825"
+driver = "Turnip v27.0.0-R4-patched (Vulkan 1.4.370)"
+game_version = "1.0.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 10
+tested_on = "2026-12-30"
+by = "Nidaime-erosennin"
+notes = "There are still plenty of missing textures. Tried it with several drivers and it's the same."
