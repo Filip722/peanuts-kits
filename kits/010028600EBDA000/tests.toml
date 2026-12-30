@@ -17,3 +17,17 @@ status = "menus"
 tested_on = "2026-12-13"
 by = "ZahakJ"
 notes = "A loaded save on the World 1 map at 59.5 fps. No level and no Bowser's Fury."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip Adreno Driver T31v2 (@Mr_Purple_666) (27.0.0-T31v2-1.4.368)"
+game_version = "1.1.0"
+kit_version = "1.1.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 6
+tested_on = "2026-12-28"
+log = "https://github.com/user-attachments/files/36950278/010028600EBDA000-20261228-210654.log"
+by = "RFNajera"
+notes = "Rebuilt once after graphics issues. Played well on second build. Played all but one level of first world. No different from switch. Fast and responsive"

@@ -2,9 +2,9 @@ format = "pnk/1"
 id = "peanuts/010032c00ac58000"
 title_id = "010032C00AC58000"
 name = "Dragon's Dogma: Dark Arisen"
-version = "1.0.0"
+version = "1.0.1"
 authors = ["stiben7"]
-released = "2026-12-25"
+released = "2026-12-29"
 license = "GPL-3.0-only"
 source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010032C00AC58000"
 

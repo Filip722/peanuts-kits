@@ -18,6 +18,10 @@ The NPDM declares no system resource. `main` sets a heap of at most the pool les
 - The 30 s capture run reaches its end at about 60 fps with no crash and records 34 shaders: 18 vertex and 16 pixel. These are the profile's `shader_map.tsv` and `shader_pairs.tsv`.
 - **Open: shaders compiled after the capture.** No missing shader was reported through the first playable section, but later areas, battles or menus may compile shaders the 30 s run does not reach. A run with `DM_GLSLC_CAPTURE` collects them.
 
+## Android testing
+
+On 2026-12-30 app 0.2.3 built the kit on a Galaxy S23 Ultra, and the game closed while it loaded its modules ([#559](https://github.com/davdxpx/peanuts-kits/issues/559)): `CRASH sig=11 addr=nro8+0x2180`, the address of the resolved crash above. So the phone's own converter does not seem to move the data of Math.nro and Platform.nro as `mod_layout.py` does.
+
 ## Mac testing
 
 On 2026-11-21 a Mac build played through the intro and the first playable section with no `DM_` switches.

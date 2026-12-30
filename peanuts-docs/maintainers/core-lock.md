@@ -3,7 +3,8 @@
 `core.lock` names what every kit is checked against:
 
 - `[peanuts_native]`: the app commit whose game profiles were imported, and whose rules the kits follow;
-- `[pnk_crates]`: the `.pnk` reader of that app. `tools/kitctl/Cargo.toml` pins the same commit; kitctl refuses to run when they differ;
+- `[pnk_crates]`: the `.pnk` reader of that app, or a later one that still reads every kit (below). `tools/kitctl/Cargo.toml` pins the same
+  commit; kitctl refuses to run when they differ;
 - `[abi]`: what every `kit.toml` names in `[abi]`. Kit rules refuses a kit that names anything else. `min_app` is the first app that reads
   kits, and stays: a kit that needs a later feature says so itself (`needs`, [catalog/features.tsv](../../catalog/features.tsv)).
 
@@ -36,15 +37,17 @@ For the full architecture (including 32-bit ARM, hybrid updates, collections, an
 
 Feature names in [catalog/features.tsv](../../catalog/features.tsv) follow `<area>.<feature>` (for example `kit.*`, `nvn2.*`, `hid.*`, `friends.*`, `rewriter.*`, `movies.*`, `arch.*`). Base `0.2.3` features must not be listed in `[abi].needs`, and kits with `engine_baseline >= 4` must declare `min_app = "0.3.0"` (since `0.2.3` supports up to epoch `3`).
 
-`core.lock` stays on `pnk-crates` `093ee326a887` alongside `0.2.3` and `core-v2`; moving to `a3011d8` changes `runtime.toml` serialization for 38 existing kits (from `pnk-crates#10`), so `core.lock` moves together with the app.
+`core.lock` is on `pnk-crates` `fce5f887c1ff`, ahead of app `0.2.3` (`093ee326a887`), so that kits of 32-bit games can be written and checked (`arch`). Since `a3011d8` (`pnk-crates#10`) the converter also writes `[[driver_rules.actions]]` into `runtime.toml` for each `recommend` row. The app does the same with both forms, so `kitctl check` takes the older one as well: a kit that has it stays as it is and gets the newer one with its next version. A new `runtime.toml` alone would have every player build the game again.
+
+`fs_nan_zero` and `mesh_occlusion` convert now as well, but app `0.2.3` does not know them and no feature names them yet: leave them out of a kit until they have a row in `catalog/features.tsv`.
 
 Active gates beyond `0.2.3`:
 
 - `nvn2.mesh` (`0.3.0`, empty `keys`): NVN2 mesh shader recording and replay (Switch 2 runtime capability).
 - `nvn2.dlss` (`0.3.0`, empty `keys`): NVN2 DLSS stand-in upscaler replay (Switch 2 runtime capability).
-- `kit.code_word` (`0.3.0`, key `code_word`): startup `code_word` patch rows. Requires `pnk-profile` conversion support before kits may carry `code_word` in `profile/game.tsv`.
-- `kit.ram_saver` (`0.3.0`, key `ram_saver`): automatic RAM saver default on devices with 16 GiB RAM or less (`ram_saver\ton`). Supported by `pnk-crates` `main` (`a3011d8`) and activates once the app and `core.lock` bump together.
-- `arch.arm32` (`0.3.0`, empty `keys`): 32-bit ARM (AArch32) game execution.
+- `kit.code_word` (`0.3.0`, key `code_word`): startup `code_word` patch rows.
+- `kit.ram_saver` (`0.3.0`, key `ram_saver`): automatic RAM saver default on devices with 16 GiB RAM or less (`ram_saver\ton`).
+- `arch.arm32` (`0.3.0`, key `arch`): 32-bit ARM (AArch32) game execution.
 - `hid.vibration-session` (`0.3.0`, empty `keys`): host `hid` vibration-session HLE (`Begin/EndForcedVibrationSession`).
 - `friends.play-history-key` (`0.3.0`, empty `keys`): host friends play history key without co-op node (`peanuts-native#3777`).
 - `rewriter.jump-masked-tbnz` (`0.3.0`, empty `keys`): NSO rewriter masked `tbnz` jump-table recognizer (`peanuts-native#856`).
