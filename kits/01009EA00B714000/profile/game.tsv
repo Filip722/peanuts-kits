@@ -1,0 +1,45 @@
+# Port of PR #1300 to update 2.6.1; initial Android play is documented in README.md.
+# Build IDs measured from the local update; memory values retained provisionally from the 2.1 profile.
+# Horizon Chase Turbo (01009EA00B714000), update 2.6.1, SDK 10.4.1, Unity 2018.4.27f1 IL2CPP, FMOD, three DLC; first races tested on Android with kit 1.1.0
+
+# ---- Identity ----
+title_id	01009EA00B714000
+program_id	01009EA00B714000
+
+# ---- App ----
+name	Horizon Chase Turbo
+ipa	HorizonChaseTurbo.ipa
+app_category	public.app-category.games
+
+# ---- Versions ----
+build	v1572864	2.6.1	main=5c4c3e5cba223041868d4a831b9920e2	subsdk0=84e50460493a12f26100e5150fbff271	sdk=d9add76fc264863d85fbbd1d70076c76
+package	v1572864
+shader_versions	v1572864
+
+# ---- Files ----
+# every module main imports from
+modules	main subsdk0 sdk
+romfs_marker	Data/sharedassets2.assets.resS
+zip_store	.assets:.dat:.resource:.ress
+
+# ---- Memory ----
+# the NPDM declares 16 MB of system resource (virtual address memory) and main sets a heap: a 5 GB block with a large alias region; the heap check sizes the heap region from the heap the game asks for
+mem_reserve	0x140000000
+mem_alias	0x118000000
+mem_stack	0x10000000
+app_pool	0xCD500000
+# the NPDM declares 16 MB of system resource
+sys_resource	0x1000000
+# The update NPDM declares a 39-bit address space.
+address_space	39
+
+# ---- Shader split ----
+shader_groups	/Data/=data
+shader_note	Horizon Chase Turbo shaders (provisional profile)
+
+# Historical 2.1 heap check: 2026-11-29, no heap set
+
+# Historical 2.1 address regions: 2026-11-29, in its first 15 s in nnMain the game's regions reach alias +3.21 GB, within the profile's 4.38 GB alias region (what it takes later in play is not measured here) (rewrite 18f9b8ccd71b)
+
+# Status, Turnip T31v2 on Adreno 740: use the game-owned frame rate from the measured session.
+recommend	gpu.vendor=0x5143,gpu.device=0x43050a01,driver.id=18	fps_cap=own
