@@ -42,7 +42,7 @@ When a newer version of a kit adds a feature gate (for example `0.3.0`), the sig
 
 ### Current 0.3.0+ gates
 
-The live source of truth is [catalog/features.tsv](../../catalog/features.tsv). As of `core.lock` on `pnk-crates` `fce5f887c1ff`:
+The live source of truth is [catalog/features.tsv](../../catalog/features.tsv). As of `core.lock` on `pnk-crates` `1.1.0`:
 
 - `nvn2.mesh` (`0.3.0`): NVN2 mesh shader recording and replay.
 - `nvn2.dlss` (`0.3.0`): NVN2 DLSS stand-in upscaler replay.
