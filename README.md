@@ -11,7 +11,7 @@
 <!-- badges:start -->
 <p align="center">
   <img alt="games" src="https://img.shields.io/badge/games-529-1E5B3A">
-  <img alt="coming next" src="https://img.shields.io/badge/coming_next-18-F2B705">
+  <img alt="coming next" src="https://img.shields.io/badge/coming_next-42-F2B705">
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--only-blue">
 </p>
 <!-- badges:end -->
@@ -189,7 +189,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | FINAL FANTASY RESONANCE (Asian release) | `0100B8A026F14000` | 1.0.1 | Supported | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100B8A026F14000) | No | <a href="https://github.com/joonhyuk"><img src="https://img.shields.io/badge/joonhyuk-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="joonhyuk"></a> |
 | FINAL FANTASY TACTICS - The Ivalice Chronicles | `010038B015560000` | 1.2.0, 1.4.0, 1.5.0 | 1.2.0: Untested, 1.4.0: Untested, 1.5.0: Experimental | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010038B015560000) | No |  |
 | FINAL FANTASY V | `0100AA201415C000` | 1.2.0_5 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100AA201415C000) | Yes |  |
-| FINAL FANTASY VI (Pixel Remaster) | `0100AA001415E000` | 1.2.1_5 | Untested | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100AA001415E000) | Yes | <a href="https://github.com/blocker-3"><img src="https://img.shields.io/badge/blocker--3-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="blocker-3"></a> |
+| FINAL FANTASY VI (Pixel Remaster) | `0100AA001415E000` | 1.2.1_5 | Supported | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100AA001415E000) | Yes | <a href="https://github.com/blocker-3"><img src="https://img.shields.io/badge/blocker--3-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="blocker-3"></a> |
 | FINAL FANTASY VIII Remastered | `01008B900DC0A000` | 1.0.1_5 | Broken | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008B900DC0A000) | No |  |
 | FINAL FANTASY X/X-2 HD Remaster | `0100BC300CB48000` | 1.0.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100BC300CB48000) | Yes |  |
 | FINAL FANTASY XII THE ZODIAC AGE | `0100EB100AB42000` | 1.1.0 | Experimental | [1.0.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100EB100AB42000) | No | <a href="https://github.com/shamonj03"><img src="https://img.shields.io/badge/shamonj03-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="shamonj03"></a> |
@@ -420,7 +420,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Romancing SaGa 2: Revenge of the Seven | `010045301B86C000` | 1.1.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010045301B86C000) | No | <a href="https://github.com/ydorb-design"><img src="https://img.shields.io/badge/ydorb--design-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ydorb-design"></a> |
 | Rune Factory 3 Special | `0100E000191B4000` | 1.0.4 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E000191B4000) | No |  |
 | Rune Factory 5 | `01002F7013224000` | 1.0.2 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01002F7013224000) | No |  |
-| Rune Factory: Guardians of Azuma | `01003AF0200B0000` | 1.1.4 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01003AF0200B0000) | No | <a href="https://github.com/ARXD3ck4rd"><img src="https://img.shields.io/badge/ARXD3ck4rd-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ARXD3ck4rd"></a> |
+| Rune Factory: Guardians of Azuma | `01003AF0200B0000` | 1.1.4 | Verified | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01003AF0200B0000) | No | <a href="https://github.com/ARXD3ck4rd"><img src="https://img.shields.io/badge/ARXD3ck4rd-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ARXD3ck4rd"></a> |
 | Sakuna: Of Rice and Ruin | `0100B1400E8FE000` | 1.0.9 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100B1400E8FE000) | No |  |
 | Salt and Sanctuary | `0100D250083B4000` | 1.0.0, 1.0.3 | 1.0.0: Untested, 1.0.3: Verified | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100D250083B4000) | No | <a href="https://github.com/recon117"><img src="https://img.shields.io/badge/recon117-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="recon117"></a> |
 | Sam & Max: The Devil's Playhouse | `0100D5501857E000` | 1.8.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100D5501857E000) | No |  |
@@ -472,7 +472,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Story of Seasons: Friends of Mineral Town | `0100ED400EEC2000` | 1.0.5 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100ED400EEC2000) | No | <a href="https://github.com/Filip722"><img src="https://img.shields.io/badge/Filip722-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Filip722"></a> |
 | STORY OF SEASONS: Grand Bazaar | `0100DAE01E4C8000` | ? | Supported | [1.0.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100DAE01E4C8000) | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | Stray | `010075101EF84000` | 1.0.0 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010075101EF84000) | No | <a href="https://github.com/dnyan007"><img src="https://img.shields.io/badge/dnyan007-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="dnyan007"></a> |
-| Streets of Rage 4 | `0100EC9010258000` | 1.0.9 | Untested | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100EC9010258000) | No |  |
+| Streets of Rage 4 | `0100EC9010258000` | 1.0.9 | Verified | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100EC9010258000) | No |  |
 | Subnautica | `0100429011144000` | 1.23.83358 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100429011144000) | No |  |
 | Subnautica: Below Zero | `010014C011146000` | 1.23.55063 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010014C011146000) | No |  |
 | Suikoden I&II HD Remaster | `01004BD017080000` | 1.0.3 | Experimental | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01004BD017080000) | No | <a href="https://github.com/ydorb-design"><img src="https://img.shields.io/badge/ydorb--design-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ydorb-design"></a> |
@@ -584,24 +584,48 @@ These games have a kit here that is still being worked on and tested. They are n
 <!-- next:start -->
 | Game | Title ID | Game update |
 |---|---|---|
+| Assault Android Cactus+ | `0100DF200B24C000` | 1.0.2 |
+| Batman - The Telltale Series | `0100011005D92000` | 1.0.4 |
+| BZZZT | `010091201A3F2000` | 1.326 |
+| CARRION | `0100B1600E9AE000` | 1.0.12 |
 | Danganronpa: Trigger Happy Havoc Anniversary Edition | `0100812014172000` | 1.0.1 |
 | Darkwood | `010033500B7B6000` | 1.0.5 |
 | Don't Starve | `0100751007ADA000` | 1.0.10 |
+| Exit the Gungeon | `0100DD30110CC000` | 2.1.4 |
 | FIFA 23 Legacy Edition | `01001C8016B4E000` | 1.0.3 |
 | Ghost Song | `010096801809A000` | 1.2.12b |
+| GRIME: Definitive Edition | `0100F300169B6000` | 1.3.9 |
+| Horizon Chase Turbo | `01009EA00B714000` | 2.6.1 |
 | Killing Time: Resurrected | `010065001E400000` | 1.1.0 |
+| Life is Strange: Double Exposure | `0100B2301F4A8000` | 1.0.3 |
+| Life is Strange: True Colors | `0100500012AB4000` | 1.0.4 |
 | MELTY BLOOD: TYPE LUMINA | `01001E30126A0000` | 1.4.6 |
 | Metal Slug Tactics | `0100BE6015772000` | 1.0.4 |
 | Muse Dash | `01008E200C5C2000` | 6.9.1 |
+| OMORI | `010014E017B14000` | 1.0.4 |
 | Opus Magnum: Complete Edition | `0100BE1025DA8000` | 1.4.1 |
+| Peglin | `01000A101E9DA000` | 2.0.12 |
 | Princess Maker 2 Regeneration (Asia) | `0100D4F01ABF2000` | 1.0.1 |
+| Quake | `0100BA5012E54000` | 1.9 |
+| Quake II | `010048F0195E8000` | 1.1.1 |
 | Resident Evil Revelations | `0100643002136000` | 1.0.1 |
+| Roguebook | `0100A4B012D72000` | 1.2.0 |
 | ROMANCE OF THE THREE KINGDOMS 8 REMAKE (Asia) | `010019D01D736000` | 1.1.3 |
 | SD GUNDAM BATTLE ALLIANCE | `01002BE016054000` | 1.0.1 |
+| Shadow Labyrinth | `0100B4001E0E6000` | 1.1.0 |
 | Shovel Knight Dig | `0100B62017E68000` | 2.0.3 |
 | Shovel Knight: Treasure Trove | `010057D0021E8000` | 4.2 |
+| Star Wars: Dark Forces Remaster | `010082501B6E4000` | 1.0.4 |
 | STAR WARS: The Force Unleashed | `0100153014544000` | 1.0.4 |
+| Sunless Sea: Zubmariner Edition | `01005A700ECF8000` | 1.0.0.6 |
 | Super Mario Party | `010036B0034E4000` | 1.1.0 |
+| The DioField Chronicle | `010032B015D66000` | 1.2.0 |
+| The Invincible | `01001C70249B8000` | 1.0.0 |
+| The Mummy Demastered | `0100496004194000` | 1.0.2 |
+| The Stanley Parable: Ultra Deluxe | `010029300E5C4000` | 1.10 |
+| Turok | `010085500D5F6000` | 3.2.0 |
+| Turok 2: Seeds of Evil | `0100CDC00D8D6000` | 3.0.2 |
+| Warhammer 40,000: Mechanicus | `0100C6000EEA8000` | 1.4.4 |
 <!-- next:end -->
 
 ## Something wrong with a game?
