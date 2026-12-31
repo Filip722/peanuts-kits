@@ -1,0 +1,29 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "OnePlus 13s"
+gpu = "Adreno 830"
+driver = "Turnip T30"
+game_version = "1.0.0.6"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 9
+tested_on = "2026-12-31"
+log = "https://github.com/user-attachments/files/37044537/sunless-1.0.0-charging.log"
+by = "boomerkuigi"
+notes = "60 fps after loading, with many short hitches. Picture, sound, saving and reloading work. Over the 1.0.0 and 1.0.1 runs: left the starting port, sailed, killed a crab, used all the menus."
+
+[[device_reports]]
+device = "OnePlus 13s"
+gpu = "Adreno 830"
+driver = "Turnip T30"
+game_version = "1.0.0.6"
+kit_version = "1.0.1"
+app_version = "0.2.3"
+status = "playable"
+minutes = 16
+tested_on = "2026-12-31"
+log = "https://github.com/user-attachments/files/37044536/sunless-1.0.1-battery.log"
+by = "boomerkuigi"
+notes = "Two sessions. 60 fps after loading, about half the hitches of 1.0.0, 3.0 W on battery. Picture, sound, saving and reloading work. Over the 1.0.0 and 1.0.1 runs: left the starting port, sailed, killed a crab, used all the menus."
