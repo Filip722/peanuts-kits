@@ -9,6 +9,8 @@ kit_version = "0.1.0"
 app_version = "0.2.3"
 status = "playable"
 minutes = 20
+log = "https://github.com/user-attachments/files/37044088/0100500012AB4000-20261230-221145.log"
+by = "pwnguino"
 tested_on = "2026-12-30"
 notes = "From a new game to Alex's shift as a server in the bar: one 70-minute session, cutscenes included, at a steady 30 fps, 1x resolution, no frame generation. About 20 to 30 minutes of it were play outside cutscenes. Picture and sound looked right, and Continue loaded the save. Test kit 0.1.0 has the same settings and shaders as 1.0.0."
 
@@ -20,5 +22,8 @@ game_version = "1.0.4"
 kit_version = "1.0.0"
 app_version = "0.2.3"
 status = "playable"
+minutes = 10
+log = "https://github.com/user-attachments/files/37044093/0100500012AB4000-20261230-234539.log"
+by = "pwnguino"
 tested_on = "2026-12-30"
 notes = "Continued from the save of the first session: a 15-minute session, cutscenes included, at a steady 30 fps, 1x resolution, no frame generation, no crash."
