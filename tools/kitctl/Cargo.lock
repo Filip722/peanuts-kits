@@ -397,7 +397,7 @@ dependencies = [
  "pnk-format",
  "pnk-keys",
  "pnk-profile",
- "rpassword",
+ "rpassword 8.0.0",
  "serde_json",
  "toml",
 ]
@@ -458,8 +458,8 @@ dependencies = [
 
 [[package]]
 name = "pnk"
-version = "1.0.0"
-source = "git+https://github.com/davdxpx/pnk-crates?rev=fce5f887c1ff067c0383da6924abab01aed6cf7f#fce5f887c1ff067c0383da6924abab01aed6cf7f"
+version = "1.1.0"
+source = "git+https://github.com/davdxpx/pnk-crates?rev=ad86647a893c7c4778ba627250a4db8b4458eb48#ad86647a893c7c4778ba627250a4db8b4458eb48"
 dependencies = [
  "ed25519-dalek",
  "hex",
@@ -472,8 +472,8 @@ dependencies = [
 
 [[package]]
 name = "pnk-format"
-version = "1.0.0"
-source = "git+https://github.com/davdxpx/pnk-crates?rev=fce5f887c1ff067c0383da6924abab01aed6cf7f#fce5f887c1ff067c0383da6924abab01aed6cf7f"
+version = "1.1.0"
+source = "git+https://github.com/davdxpx/pnk-crates?rev=ad86647a893c7c4778ba627250a4db8b4458eb48#ad86647a893c7c4778ba627250a4db8b4458eb48"
 dependencies = [
  "base64",
  "crc32fast",
@@ -488,8 +488,8 @@ dependencies = [
 
 [[package]]
 name = "pnk-keys"
-version = "1.0.0"
-source = "git+https://github.com/davdxpx/pnk-crates?rev=fce5f887c1ff067c0383da6924abab01aed6cf7f#fce5f887c1ff067c0383da6924abab01aed6cf7f"
+version = "1.1.0"
+source = "git+https://github.com/davdxpx/pnk-crates?rev=ad86647a893c7c4778ba627250a4db8b4458eb48#ad86647a893c7c4778ba627250a4db8b4458eb48"
 dependencies = [
  "argon2",
  "base64",
@@ -497,15 +497,15 @@ dependencies = [
  "clap",
  "ed25519-dalek",
  "pnk-format",
- "rpassword",
+ "rpassword 7.5.5",
  "toml",
  "zeroize",
 ]
 
 [[package]]
 name = "pnk-patchops"
-version = "1.0.0"
-source = "git+https://github.com/davdxpx/pnk-crates?rev=fce5f887c1ff067c0383da6924abab01aed6cf7f#fce5f887c1ff067c0383da6924abab01aed6cf7f"
+version = "1.1.0"
+source = "git+https://github.com/davdxpx/pnk-crates?rev=ad86647a893c7c4778ba627250a4db8b4458eb48#ad86647a893c7c4778ba627250a4db8b4458eb48"
 dependencies = [
  "pnk-format",
  "toml",
@@ -513,8 +513,8 @@ dependencies = [
 
 [[package]]
 name = "pnk-profile"
-version = "1.0.0"
-source = "git+https://github.com/davdxpx/pnk-crates?rev=fce5f887c1ff067c0383da6924abab01aed6cf7f#fce5f887c1ff067c0383da6924abab01aed6cf7f"
+version = "1.1.0"
+source = "git+https://github.com/davdxpx/pnk-crates?rev=ad86647a893c7c4778ba627250a4db8b4458eb48#ad86647a893c7c4778ba627250a4db8b4458eb48"
 dependencies = [
  "crc32fast",
  "pnk-format",
@@ -570,6 +570,17 @@ dependencies = [
  "libc",
  "rtoolbox",
  "windows-sys 0.61.2",
+]
+
+[[package]]
+name = "rpassword"
+version = "8.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "31faf93cc417e2ac862450bc241c6ec2453ad2e35cf3a6721e5fd5617ef6de8f"
+dependencies = [
+ "libc",
+ "rtoolbox",
+ "windows-sys 0.101.0",
 ]
 
 [[package]]

@@ -1,0 +1,33 @@
+# GRIME: Definitive Edition (Switch, update v458752, display version 1.3.9).
+# Clover Bite / Akupara Games, Unity 2021.3.30f1 (IL2CPP) with FMOD on NVN, SDK 16.2.6.
+# Modules: main, subsdk0 (NintendoSDK_movie), sdk.
+
+# ---- Identity ----
+title_id	0100F300169B6000
+program_id	0100F300169B6000
+
+# ---- App ----
+name	GRIME: Definitive Edition
+
+# ---- Versions ----
+build	v458752	1.3.9	main=326ac32516e23370564437435eb05d35	subsdk0=220d36873cbb6d5dc39a9a37127ea80d	sdk=a5cb2175cad2ca2afdd4c13577dbd079
+package	v458752
+shader_versions	v458752
+
+# ---- Files ----
+modules	main subsdk0 sdk
+romfs_marker	Data/globalgamemanagers
+zip_store	.assets:.bundle:.dat:.jpg:.json:.png:.ress:.xml
+
+# ---- Memory ----
+sys_resource	0x1000000
+address_space	39
+mem_reserve	0x498000000
+mem_alias	0x400000000
+mem_stack	0x80000000
+app_pool	0xCD500000
+
+# ---- Shader split ----
+shader_groups	/Data/=data
+shader_note	GRIME: Definitive Edition shaders
+depth_mode	zero
