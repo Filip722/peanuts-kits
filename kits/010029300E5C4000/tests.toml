@@ -1,0 +1,12 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor Max"
+gpu = "Adreno 740"
+driver = "Turnip_A6xx_A7xx_P1-Fix (Mesa 27.0.0-devel git-2648b2059f)"
+game_version = "1.10"
+kit_version = "1.0.0"
+app_version = "0.1-bringup"
+status = "playable"
+tested_on = "2026-12-30"
+notes = "Cold-cache run on Android 13 (SDK 33) in Devnuts 3086b5186177 with an unsigned kit. Switch update v458752, main build b115edf28dee2c46aa2d647a800aa65f. The session covered 10.44 min across pace windows through frame 36,658, with 79 dropped frames. Active play time was not timed separately."
