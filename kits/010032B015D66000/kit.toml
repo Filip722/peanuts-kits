@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/010032b015d66000"
+title_id = "010032B015D66000"
+name = "The DioField Chronicle"
+version = "1.0.0"
+released = "2026-12-25"
+authors = ["UrDone4"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010032B015D66000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "010032B015D66000"
+engine = "ue4"
+romfs_marker = "DFC/Content/Paks/DFC-Switch.pak"
+
+[builds."1.2.0"]
+main = "742c48981dbc4f2ce6cb33debb7699b8"
+sdk = "5bcf525f24eb28658a8d67ac27800d9b"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

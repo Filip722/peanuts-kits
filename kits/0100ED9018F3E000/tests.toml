@@ -1,0 +1,43 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "OnePlus 13s"
+gpu = "Adreno 830"
+driver = "Turnip Gen8 patched V41"
+game_version = "1.0.7"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 17
+tested_on = "2026-12-31"
+log = "https://github.com/user-attachments/files/37064524/eiyuden-1.0.0-30fps.log"
+by = "boomerkuigi"
+notes = "The game's own 30 fps, 4.1 W. Started the quest, went outside the town, two battles. Music, movies, cutscenes, loading a save after a restart and the add-ons work. Short hitches."
+
+[[device_reports]]
+device = "OnePlus 13s"
+gpu = "Adreno 830"
+driver = "Turnip Gen8 patched V41"
+game_version = "1.0.7"
+kit_version = "1.0.1"
+app_version = "0.2.3"
+status = "playable"
+minutes = 4
+tested_on = "2026-12-31"
+log = "https://github.com/user-attachments/files/37064523/eiyuden-1.0.1-30fps-cold-cache.log"
+by = "boomerkuigi"
+notes = "The game's own 30 fps, started with an empty shader cache, screen recording on. Runs well, short hitches."
+
+[[device_reports]]
+device = "OnePlus 13s"
+gpu = "Adreno 830"
+driver = "Turnip Gen8 patched V41"
+game_version = "1.0.7"
+kit_version = "1.1.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 9
+tested_on = "2026-12-31"
+log = "https://github.com/user-attachments/files/37064522/eiyuden-1.1.0-60fps.log"
+by = "boomerkuigi"
+notes = "60 fps cap: 57.9 fps on average, 6.65 W. In the last 55 seconds it fell to 43 to 56 fps as the phone got hot. Short hitches."
