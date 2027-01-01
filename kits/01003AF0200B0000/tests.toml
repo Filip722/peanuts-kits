@@ -1,0 +1,15 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "samsung SM-N981U1"
+gpu = "Adreno 650"
+driver = "Turnip Z v0.5.0 (TurnipZ)"
+game_version = "1.1.4"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 30
+tested_on = "2026-12-31"
+log = "https://github.com/user-attachments/files/37048287/01003AF0200B0000-20261231-120045.log"
+by = "misakidebugged"
+notes = "Median 28.7 fps (339/370 windows >= 25 fps) under thermal status 2; 43 long frames >= 200 ms (worst 7.2 s) and 23 catchup stalls. Lossless.dll rejected so frame generation stayed off."

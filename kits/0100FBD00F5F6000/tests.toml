@@ -1,0 +1,15 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "OnePlus CPH2771"
+gpu = "Adreno 829"
+driver = "Turnip Gen8 V41 (Mesa 27.0.0-devel)"
+game_version = "v589824"
+kit_version = "1.0.1"
+app_version = "0.2.3"
+status = "playable"
+minutes = 17
+log = "https://github.com/user-attachments/files/37028275/0100FBD00F5F6000-20261230-121752.log"
+tested_on = "2026-12-30"
+by = "pwnguino"
+notes = "First floor of the Ashmann Inn: exploring, hiding, diversion items, being chased and killed by the chaser. Saving and loading after a restart works. No problems seen."
