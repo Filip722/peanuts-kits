@@ -60,7 +60,19 @@ app_version = "0.3.0-arjan-dev"
 status = "playable"
 tested_on = "2027-01-01"
 by = "Filip722"
-notes = "Core eef461f08c5e with the 1.2.6 profile bundled locally. Repeated conversations at Mirelands Camp, opened the Satchel and checked the map at the 30 fps cap with ZeroFG ×2. No stall in over 20,000 game frames. The 307-word plan ran without test delays. A signed 1.2.6 kit still needs a separate run."
+notes = "Core eef461f08c5e with the 1.2.6 profile bundled locally. Repeated conversations at Mirelands Camp, opened the Satchel and checked the map at the 30 fps cap with ZeroFG ×2. The camp test ran for 41 minutes without a stall. The log reached 76,200 game frames. The 307-word plan ran without test delays. A signed 1.2.6 kit still needs a separate run."
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-R2"
+game_version = "1.1.1"
+kit_version = "1.2.6"
+app_version = "0.3.0-arjan-dev"
+status = "playable"
+tested_on = "2027-01-01"
+by = "Filip722"
+notes = "Imported the unsigned PR kit on Core eef461f08c5e with matching code changes already bundled. Prepare recorded 1.2.6. Started from the title, spoke to the Galaxy Member at Mirelands Camp with Game owned and crafted three Poké Balls at the 30 fps cap. A separate 60 fps run with delays added to both render passes reached 90,900 game frames. Crafting and dialogue still worked."
 
 [[device_reports]]
 device = "AYN Thor"
