@@ -17,7 +17,7 @@ pnk-profile = { git = "https://github.com/davdxpx/pnk-crates", rev = "ad86647a89
 pnk-keys = { git = "https://github.com/davdxpx/pnk-crates", rev = "ad86647a893c7c4778ba627250a4db8b4458eb48" }
 ed25519-dalek = { version = "2", default-features = false, features = ["std"] }
 hex = "0.4"
-rpassword = "7"
+rpassword = "8"
 serde_json = "1.0"
 toml = "0.8"
 
