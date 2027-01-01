@@ -15,3 +15,17 @@ driver = "Qualcomm"
 game_version = "1.0.5"
 status = "playable"
 notes = "From README.md: Spot check only: 27 seconds of movement inside the farmhouse."
+
+[[device_reports]]
+device = "samsung SM-S918B"
+gpu = "Adreno 740"
+driver = "Turnip Adreno Driver T31v2 (@Mr_Purple_666) (27.0.0-T31v2-1.4.368)"
+game_version = "1.0.5"
+kit_version = "1.0.2"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 1
+tested_on = "2026-12-31"
+log = "https://github.com/user-attachments/files/37034657/0100ED400EEC2000-20261231-084639.log"
+by = "CoderSoLid"
+notes = "60 fps in the mine, no crash; the 3D scene is heavily blurred while the 2D HUD stays sharp."

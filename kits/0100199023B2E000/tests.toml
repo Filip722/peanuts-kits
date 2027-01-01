@@ -9,3 +9,17 @@ status = "menus"
 tested_on = "2026-12-13"
 by = "ZahakJ"
 notes = "The opening story and the first field on Kurken Island at the game's own 30 fps. No battle."
+
+[[device_reports]]
+device = "samsung SM-N981U1"
+gpu = "Adreno 650"
+driver = "Turnip TurnipZ v0.5.0 (Mesa 27.0.0-devel 052b2a04bc)"
+game_version = "1.2.0"
+kit_version = "1.1.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 33
+tested_on = "2026-12-31"
+log = "https://github.com/davdxpx/peanuts-kits/issues/656"
+by = "misakidebugged"
+notes = "Steady 30 fps on SD865 over 33 minutes (61,251 frames), 1 DLC loaded, no crash. Thermal throttling hit level 3 late in run; Lossless.dll lacked frame generation shaders; minor indirect quad draw warnings in log."

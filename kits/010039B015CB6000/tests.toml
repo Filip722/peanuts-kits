@@ -1,0 +1,42 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "OnePlus 13s"
+gpu = "Adreno 830"
+driver = "Turnip Gen8 patched V41"
+game_version = "1.02"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 17
+tested_on = "2027-01-01"
+log = "https://github.com/user-attachments/files/37074859/rising-1.0.0-30fps.log"
+by = "boomerkuigi"
+notes = "The game's own 30 fps: 30.0 fps on average, 4.1 W. Short hitches."
+
+[[device_reports]]
+device = "OnePlus 13s"
+gpu = "Adreno 830"
+driver = "Turnip Gen8 patched V41"
+game_version = "1.02"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 12
+tested_on = "2027-01-01"
+log = "https://github.com/user-attachments/files/37074856/rising-1.0.0-60fps.log"
+by = "boomerkuigi"
+notes = "60 fps cap: 59.0 fps on average, 4.9 W. Game speed normal by eye. Short hitches."
+
+[[device_reports]]
+device = "OnePlus 13s"
+gpu = "Adreno 830"
+driver = "Turnip Gen8 patched V41"
+game_version = "1.02"
+kit_version = "1.0.1"
+app_version = "0.2.3"
+status = "playable"
+minutes = 10
+tested_on = "2027-01-01"
+by = "boomerkuigi"
+notes = "No log. Loading a save, sound and cutscenes good."

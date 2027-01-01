@@ -21,3 +21,17 @@ minutes = 13
 tested_on = "2026-12-23"
 log = "https://github.com/user-attachments/files/36761576/hot-pursuit-kit-1.0.0-from-pnk.txt"
 notes = "Several races as a racer and as the police."
+
+[[device_reports]]
+device = "samsung SM-N981U1"
+gpu = "Adreno 650"
+driver = "Turnip Z v0.5.0 (TurnipZ)"
+game_version = "1.0.3"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 13
+tested_on = "2026-12-31"
+log = "https://github.com/user-attachments/files/37047044/010029B0118E8000-20261231-113314.log"
+by = "misakidebugged"
+notes = "21 to 59 fps (median 38.5) with thermal throttling (status 2) and heavy audio underruns (35,459 underruns, 52.4 s zero-padded). Lossless.dll rejected so frame generation stayed off."
