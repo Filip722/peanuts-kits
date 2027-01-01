@@ -8,3 +8,17 @@ game_version = "1.0.0"
 status = "playable"
 tested_on = "2026-12-13"
 notes = "Carried over from README.md: title screen into a match at 61.8 fps under display pacing, unsigned kit, no crash."
+
+[[device_reports]]
+device = "OnePlus CPH2767"
+gpu = "Adreno 829"
+driver = "Turnip Adreno Driver T30 (@Mr_Purple_666) (26.3.0-T30-1.4.359)"
+game_version = "1.0.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 15
+tested_on = "2027-01-01"
+log = "https://github.com/davdxpx/peanuts-kits/issues/611"
+by = "kbk18306-design"
+notes = "Smooth 30 fps for about 15 minutes (25,800 frames, 0 RED lines), then freezes while audio and Opus decoding keep running. Placed memory waited 6.3 s for the GPU around the freeze; needs restart."
