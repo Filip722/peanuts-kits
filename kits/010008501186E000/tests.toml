@@ -1,0 +1,26 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "OnePlus CPH2771"
+gpu = "Adreno 829"
+driver = "Turnip Gen8 V41 (Mesa 27.0.0-devel git-da3f9ea9b1)"
+game_version = "1.0"
+kit_version = "0.1.1"
+app_version = "0.2.3"
+status = "playable"
+tested_on = "2026-12-31"
+notes = "One session of 2 hours 14 minutes, cutscenes included, at a steady 30 fps, 1x resolution, no frame generation, no crash. Skin shows pale patches. Test kit 0.1.1 has the same settings and shaders as 1.0.0."
+
+[[device_reports]]
+device = "OnePlus CPH2771"
+gpu = "Adreno 829"
+driver = "Turnip Gen8 V41 (Mesa 27.0.0-devel git-da3f9ea9b1)"
+game_version = "1.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 10
+log = "https://github.com/user-attachments/files/37062773/010008501186E000-20261231-114733.log"
+by = "pwnguino"
+tested_on = "2026-12-31"
+notes = "One session of 20 minutes, cutscenes included, at a steady 30 fps, 1x resolution, no frame generation, no crash. About 10 minutes of it were play outside cutscenes, by the player's estimate. Skin shows pale patches."

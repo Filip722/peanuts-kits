@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/01009ea00b714000"
+title_id = "01009EA00B714000"
+name = "Horizon Chase Turbo"
+version = "1.1.1"
+released = "2026-12-30"
+authors = ["arlomonroe", "Panzarin"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01009EA00B714000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01009EA00B714000"
+engine = "custom"
+romfs_marker = "Data/sharedassets2.assets.resS"
+
+[builds."2.6.1"]
+main = "5c4c3e5cba223041868d4a831b9920e2"
+sdk = "d9add76fc264863d85fbbd1d70076c76"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

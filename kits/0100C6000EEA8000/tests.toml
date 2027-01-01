@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor Max"
+gpu = "Adreno 740"
+driver = "Turnip A6xx_A7xx_P1-Fix (Mesa 27.0.0-devel git-2648b2059f)"
+game_version = "1.4.4"
+kit_version = "1.0.0"
+app_version = "0.1-bringup"
+status = "playable"
+tested_on = "2026-12-31"
+by = "marcinsz89"
+notes = "Preliminary Devnuts 0.1-bringup (3086b5186177) run with unsigned kit (630.2 s total pace windows; ~460 s active 3D gameplay plus ~170 s intro, briefings, and menus; run predated explicit depth_mode zero in profile, matching Android's near=0 default)."

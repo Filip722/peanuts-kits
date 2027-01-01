@@ -1,0 +1,45 @@
+# Life is Strange: Double Exposure (Switch), update v196608 over the base game
+# Made from the owner's own cartridge dump: the survey (scripts/build_ipa_from_nsp.py, games/profile_guess.py), then checked by hand.
+# Unreal Engine 5 (IoStore), Nintendo SDK 18.3.2, NVN, Wwise sound. Status: plays on a OnePlus CPH2771 (Adreno 829, Turnip Gen8 V41); README.md.
+
+# ---- Identity ----
+title_id	0100B2301F4A8000
+program_id	0100B2301F4A8000
+
+# ---- App ----
+name	Life is Strange: Double Exposure
+ipa	LifeIsStrangeDoubleExposure.ipa
+app_category	public.app-category.games
+
+# ---- Versions ----
+build	v196608	1.0.3	main=bbea8745a78937506089cc5157e8b95b	subsdk0=ca1378cdd05a63438ef12ee7fbd5ca9c	sdk=f118ae1c2e7728471aaf1a0d58484968
+package	v196608
+shader_versions	v196608
+
+# ---- Files ----
+# every module main imports from (subsdk0 = NintendoSDK_movie)
+modules	main subsdk0 sdk
+romfs_marker	Chronos/Content/Paks/pakchunk0-Switch.ucas
+zip_store	.pak:.ttf:.txt:.ucas:.utoc:.metallib
+
+# ---- Memory ----
+# The survey's Unreal layout. Professor Layton and the New World of Steam (Unreal Engine 5, SDK 21) plays on a phone with these same four values.
+mem_reserve	0x1028000000
+mem_alias	0x1000000000
+# the NPDM declares 20 MB of system resource
+sys_resource	0x1400000
+# the NPDM declares a 39-bit address space: the Switch's 64 GB alias region, reserved without commit
+address_space	39
+
+# ---- Frame rate ----
+# No fps_target yet: the first runs keep the game's own rate.
+
+# ---- Shader split ----
+# the decoded shader code archives: the engine's global shaders and the game's material shaders
+shader_groups	ShaderArchive-Global-=global ShaderArchive-=game
+shader_note	Life is Strange: Double Exposure shaders
+
+# ---- Recommended settings ----
+# Background pipelines off: Max's camera draws its photo once and keeps it. With them on, the first photo came out black: the one draw of that
+# frame (vertex 18e4b85d36c115cd, pixel d232c91b4aad0cbc) was skipped while its pipeline was made. README.md, Found on this game
+recommend	any	pso_async=off

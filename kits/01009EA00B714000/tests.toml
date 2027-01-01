@@ -1,0 +1,44 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Odin 2 Pro"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-T31v2 (PurpleVK git-4679de8e41)"
+game_version = "2.6.1"
+kit_version = "1.1.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 10
+tested_on = "2026-12-29"
+by = "Panzarin"
+notes = "Completed the first career race and the first race in each of the three add-ons. The player reported no visible graphics or audio faults or perceptible slowdowns. Gameplay was at least 10 minutes within the 11m54s session. Session mean 59.65 fps, 1% low 49.38 fps; telemetry recorded 43 stutters across the session, including startup and menus."
+log = "https://github.com/user-attachments/files/37022350/Horizon-Chase-Turbo-T31v2-2026-12-29-attachments.zip"
+
+
+[[device_reports]]
+device = "AYN Odin 2 Pro"
+gpu = "Adreno 740"
+driver = "Turnip 27.0.0-T31v2 (PurpleVK git-4679de8e41)"
+game_version = "2.6.1"
+kit_version = "1.1.1"
+app_version = "0.2.3"
+status = "playable"
+minutes = 10
+tested_on = "2026-12-30"
+by = "Panzarin"
+notes = "Cold-cache run, 10 minutes of racing as reported by the player (646 s active session). No audio fault or perceptible performance problem reported. Session average 59.72 fps, 1% low 48.19 fps, 23 stutters; peak sampled PSS 2222 MiB. The longest interval of 2861.30 ms coincides with the controller-support applet. Collected 125 pipeline keys."
+log = "https://github.com/user-attachments/files/37022339/Horizon-Chase-Turbo-1.1.1-2026-12-30-driver-attachments.zip"
+
+[[device_reports]]
+device = "AYN Odin 2 Pro"
+gpu = "Adreno 740"
+driver = "Qualcomm 512.676.0 (build 1a285a84ae)"
+game_version = "2.6.1"
+kit_version = "1.1.1"
+app_version = "0.2.3"
+status = "playable"
+minutes = 10
+tested_on = "2026-12-30"
+by = "Panzarin"
+notes = "Cold-cache run, 10 minutes of racing as reported by the player (681 s session). Brief menu-layer transparency issues and flickering reported, no audio fault or perceptible performance problem. Session average 59.71 fps, 1% low 51.28 fps, 31 stutters; peak sampled PSS 2059 MiB. The 24650.16 ms maximum is a logged background interruption, not a measured racing frame. Collected 180 pipeline keys."
+log = "https://github.com/user-attachments/files/37022339/Horizon-Chase-Turbo-1.1.1-2026-12-30-driver-attachments.zip"

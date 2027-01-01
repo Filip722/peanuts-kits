@@ -1,0 +1,25 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "OnePlus CPH2771"
+gpu = "Adreno 829"
+driver = "Turnip Gen8 V41 (Mesa 27.0.0-devel git-da3f9ea9b1)"
+game_version = "1.0.3"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+tested_on = "2026-12-30"
+notes = "Two sessions in Chapter 1, 79 minutes in all with cutscenes, at 30 fps with 2x resolution and frame generation on. The first photo was black; white edges on hair and far objects at 2x, gone at 1x."
+
+[[device_reports]]
+device = "OnePlus CPH2771"
+gpu = "Adreno 829"
+driver = "Turnip Gen8 V41 (Mesa 27.0.0-devel git-da3f9ea9b1)"
+game_version = "1.0.3"
+kit_version = "1.0.1"
+app_version = "0.2.3"
+status = "playable"
+minutes = 20
+log = "https://github.com/user-attachments/files/37021260/0100B2301F4A8000-20261230-091533.log"
+tested_on = "2026-12-30"
+notes = "Episode 1 finished and Episode 2 begun, with timeline switches: a 70-minute session with cutscenes, at a steady 30 fps, 1x resolution and no frame generation. The minutes of play are a low estimate. Loading a new area stops the picture for 2 to 5 seconds."

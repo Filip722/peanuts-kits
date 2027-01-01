@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/010091201a3f2000"
+title_id = "010091201A3F2000"
+name = "BZZZT"
+version = "1.0.0"
+released = "2026-12-30"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010091201A3F2000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "010091201A3F2000"
+engine = "unity"
+romfs_marker = "Data/globalgamemanagers"
+
+[builds."1.326"]
+main = "0d0b32ef782e2b6851c43431a0520fd9"
+sdk = "311deab1f062b504f3d646a49ddcd4e8"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

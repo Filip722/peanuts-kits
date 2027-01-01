@@ -1,0 +1,5 @@
+# kit notes	format 1
+version	1.0.1	2027-01-01	0.2.3
+changed	The 60 fps start is set in the kit, and the depth mode is the one the game uses.	boomerkuigi
+version	1.0.0	2027-01-01	0.2.3
+new	Builds Eiyuden Chronicle: Rising 1.02, with a first profile and an experimental frame rate choice.	boomerkuigi

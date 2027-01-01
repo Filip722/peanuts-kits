@@ -26,3 +26,17 @@ game_version = "1.4.1"
 status = "playable"
 tested_on = "2026-11-23"
 notes = "From README.md: Cap Kingdom: one-frame bloom flashes while standing still, fixed."
+
+[[device_reports]]
+device = "samsung SM-S936U"
+gpu = "Adreno 830"
+driver = "Turnip v27.0.0-R4-patched (Vulkan 1.4.370)"
+game_version = "1.4.1"
+kit_version = "1.2.3"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 13
+tested_on = "2026-12-31"
+log = "https://github.com/davdxpx/peanuts-kits/issues/666"
+by = "Chadman246"
+notes = "Plays around 60 fps overall with RAM saver on (42,300 frames), drops to about 44 fps in Seaside Kingdom and Mario floats above water during forward swim (ground pound + Y). Log shows two missing shaders (80c8b9a022c948d6, bb08dde55a660d43)."
