@@ -1,0 +1,30 @@
+format = "pnk/1"
+id = "peanuts/0100dd30110cc000"
+title_id = "0100DD30110CC000"
+name = "Exit the Gungeon"
+version = "1.0.0"
+released = "2026-12-31"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100DD30110CC000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "0100DD30110CC000"
+engine = "unity"
+romfs_marker = "Data/StreamingAssets/Audio/GeneratedSoundBanks/Switch/SFX.bnk"
+
+[builds."2.1.4"]
+main = "ffb26fde1774784a848423a13ad03862"
+sdk = "290c9a04234847a176aa1c375c16af99"
+status = "supported"
+version = 327680
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true

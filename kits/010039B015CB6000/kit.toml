@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/010039b015cb6000"
+title_id = "010039B015CB6000"
+name = "Eiyuden Chronicle: Rising"
+version = "1.0.1"
+released = "2027-01-01"
+authors = ["boomerkuigi"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010039B015CB6000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "010039B015CB6000"
+engine = "unity"
+romfs_marker = "Data/globalgamemanagers"
+
+[builds."1.02"]
+main = "39dc785d9073c22bd0379d979532ee1a"
+sdk = "357efc198e728cb5d55265aff304f03c"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
