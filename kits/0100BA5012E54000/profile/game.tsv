@@ -1,0 +1,37 @@
+# Quake (0100BA5012E54000), SDK 20.5.28
+
+# ---- Identity ----
+title_id	0100BA5012E54000
+program_id	0100BA5012E54000
+
+# ---- App ----
+name	Quake
+
+# ---- Versions ----
+build	v589824	1.9	main=6754b00b77346e7b6fec9e843886ad3a	subsdk2=7e5b952013e907d36f2dda62210eabb2	sdk=5f92c62d545bd33edcc4fc1353350873
+package	v589824
+shader_versions	v589824
+
+# ---- Files ----
+# not loaded, main takes nothing from them the host does not supply: subsdk0 (NintendoSDK_Vulkan), subsdk1 (NintendoSDK_OpenGL)
+modules	main subsdk2 sdk
+romfs_marker	QuakeEX.kpf
+zip_store	.kpf:.nro:.ogg:.pak
+
+# ---- Memory ----
+# guess: main sets a heap of at most the pool − 64 MB − 236 MB of bss (counted as used memory): a 3072 MB heap region
+mem_reserve	0xf0000000
+# guess
+mem_alias	0x10000000
+# the NPDM declares 0 MB of system resource: IsVirtualAddressMemoryEnabled is false, as on Horizon (Big Brain Academy: Brain vs. Brain sets a heap only then)
+sys_resource	0x0
+# the NPDM declares a 39-bit address space: the Switch's 64 GB alias region, reserved without commit
+address_space	39
+
+# ---- Graphics ----
+# Confirmed KEX Engine depth convention (near = 0) on device.
+depth_mode	zero
+
+# ---- Shader split ----
+shader_groups	/id1/=id1 /hipnotic/=hipnotic /rogue/=rogue /dopa/=dopa /ctf/=ctf /mg1/=mg1 /mg3/=mg3 /nro/=nro /.nrr/=nrr
+shader_note	Quake shaders

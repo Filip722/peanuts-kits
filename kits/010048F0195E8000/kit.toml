@@ -1,0 +1,30 @@
+format = "pnk/1"
+id = "peanuts/010048f0195e8000"
+title_id = "010048F0195E8000"
+name = "Quake II"
+version = "1.0.0"
+released = "2026-12-30"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010048F0195E8000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "010048F0195E8000"
+engine = "custom"
+romfs_marker = "baseq2/pak0.pak"
+
+[builds."1.1.1"]
+main = "7c8300554b47a1ffe063da9fea2311b4"
+sdk = "2aef2cffb104ee7c9e212fd2f4c731e9"
+status = "supported"
+version = 196608
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
