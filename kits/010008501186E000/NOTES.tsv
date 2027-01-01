@@ -1,0 +1,6 @@
+# kit notes	format 1
+known	Skin on faces, necks and hands shows pale patches with thin bright outlines. A Switch does not show them.
+known	Loading a new scene can pause the picture for a few seconds.
+known	Use 1x resolution with frame generation off: an early test version ran out of memory at 2x with frame generation on a 12 GB phone.
+version	1.0.0	2026-12-31	0.2.3
+new	Builds version 1.0.	pwnguino

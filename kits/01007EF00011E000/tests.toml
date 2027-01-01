@@ -91,6 +91,20 @@ by = "PedroLA26"
 notes = "El videojuego no es estable en 30 fps, incluso le baje a 0.5 y no llegaba a ser estables"
 
 [[device_reports]]
+device = "Xiaomi 24069PC21G"
+gpu = "Adreno 735"
+driver = "Turnip Adreno Driver T30 (@Mr_Purple_666) (26.3.0-T30-1.4.359)"
+game_version = "1.9.0"
+kit_version = "1.3.9"
+app_version = "0.2.3"
+status = "playable"
+minutes = 15
+tested_on = "2026-12-31"
+log = "https://github.com/davdxpx/peanuts-kits/issues/670"
+by = "g00m00nry0ng"
+notes = "Plays smoothly for 15 minutes in this log (40,200 frames, median 43.3 game fps, 60 presented with ZeroFG). Thermal stayed at 0 in this log; reporter notes slowdowns after long heated sessions."
+
+[[device_reports]]
 device = "AYN Thor"
 gpu = "Adreno 740"
 driver = "Turnip 27.0.0-R2"
