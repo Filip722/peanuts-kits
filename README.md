@@ -11,7 +11,7 @@
 <!-- badges:start -->
 <p align="center">
   <img alt="games" src="https://img.shields.io/badge/games-529-1E5B3A">
-  <img alt="coming next" src="https://img.shields.io/badge/coming_next-42-F2B705">
+  <img alt="coming next" src="https://img.shields.io/badge/coming_next-48-F2B705">
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--only-blue">
 </p>
 <!-- badges:end -->
@@ -65,9 +65,9 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Astral Chain | `01007300020FA000` | 1.0.1 | Supported | [1.1.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007300020FA000) | No |  |
 | ASTRONEER | `0100E63013E60000` | 1.45.1.0 | Untested | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E63013E60000) | No |  |
 | Atelier Ayesha: The Alchemist of Dusk DX | `0100D9D00EE8C000` | 1.0.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100D9D00EE8C000) | No | <a href="https://github.com/mushishixian"><img src="https://img.shields.io/badge/mushishixian-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="mushishixian"></a> |
-| Atelier Ryza 2: Lost Legends & the Secret Fairy DX | `01004D5023B32000` | 1.1.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01004D5023B32000) | No |  |
+| Atelier Ryza 2: Lost Legends & the Secret Fairy DX | `01004D5023B32000` | 1.1.0 | Verified | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01004D5023B32000) | No |  |
 | Atelier Ryza 2: Lost Legends & the Secret Fairy DX (Asia) | `01005E9023A14000` | 1.1.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01005E9023A14000) | No | <a href="https://github.com/giftederic"><img src="https://img.shields.io/badge/giftederic-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="giftederic"></a> |
-| Atelier Ryza: Ever Darkness & the Secret Hideout DX | `0100199023B2E000` | 1.2.0, 1.0.0 | 1.2.0: Untested, 1.0.0: Experimental | [1.1.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100199023B2E000) | No |  |
+| Atelier Ryza: Ever Darkness & the Secret Hideout DX | `0100199023B2E000` | 1.2.0, 1.0.0 | 1.2.0: Verified, 1.0.0: Experimental | [1.1.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100199023B2E000) | No |  |
 | Atelier Ryza: Ever Darkness & the Secret Hideout DX (Asia) | `01003B7023A12000` | 1.2.0 | Experimental | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01003B7023A12000) | No | <a href="https://github.com/giftederic"><img src="https://img.shields.io/badge/giftederic-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="giftederic"></a> |
 | Atelier Yumia: The Alchemist of Memories & the Envisioned Land | `0100544020572000` | 1.7.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100544020572000) | No | <a href="https://github.com/Lostforever07"><img src="https://img.shields.io/badge/Lostforever07-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Lostforever07"></a> |
 | Atelier Yumia: The Alchemist of Memories & the Envisioned Land (Japanese version) | `010054A020574000` | 1.0.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010054A020574000) | No |  |
@@ -120,10 +120,10 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Crash Bandicoot 4: It's About Time | `010073401175E000` | 1.2 | Supported | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010073401175E000) | No | <a href="https://github.com/aaron4567891-prog"><img src="https://img.shields.io/badge/aaron4567891--prog-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="aaron4567891-prog"></a> |
 | Crash Bandicoot N. Sane Trilogy | `0100D1B006744000` | 1.0.0 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100D1B006744000) | No | <a href="https://github.com/Sed-El"><img src="https://img.shields.io/badge/Sed--El-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="Sed-El"></a> |
 | Crash Team Racing Nitro-Fueled | `0100F9F00C696000` | 1.0.15 | Supported | [1.1.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100F9F00C696000) | Yes |  |
-| Cricket 24 | `010026501B4C6000` | 1.0.0, 1.2.0 | 1.0.0: Supported, 1.2.0: Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010026501B4C6000) | No |  |
+| Cricket 24 | `010026501B4C6000` | 1.0.0, 1.2.0 | 1.0.0: Verified, 1.2.0: Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010026501B4C6000) | No |  |
 | CRISIS CORE -FINAL FANTASY VII- REUNION | `01004BC0166CC000` | 1.0.0 | Supported | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01004BC0166CC000) | No | <a href="https://github.com/tapionallanaire"><img src="https://img.shields.io/badge/tapionallanaire-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="tapionallanaire"></a> |
 | Cruis'n Blast | `0100B41013C82000` | 1.07 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100B41013C82000) | No | <a href="https://github.com/marcinsz89"><img src="https://img.shields.io/badge/marcinsz89-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="marcinsz89"></a> |
-| Cult of the Lamb | `01002E7016C46000` | 1.5.28 | Experimental | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01002E7016C46000) | Yes | <a href="https://github.com/bryan-era24"><img src="https://img.shields.io/badge/bryan--era24-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="bryan-era24"></a> |
+| Cult of the Lamb | `01002E7016C46000` | 1.5.28 | Supported | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01002E7016C46000) | Yes | <a href="https://github.com/bryan-era24"><img src="https://img.shields.io/badge/bryan--era24-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="bryan-era24"></a> |
 | Cuphead | `0100A5C00D162000` | 1.3.7 | Verified | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100A5C00D162000) | No |  |
 | Cytus α | `010063100B2C2000` | 1.0.6 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010063100B2C2000) | No |  |
 | DAEMON X MACHINA | `0100B6400CA56000` | 1.4.2 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100B6400CA56000) | No | <a href="https://github.com/stiben7"><img src="https://img.shields.io/badge/stiben7-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="stiben7"></a> |
@@ -194,7 +194,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | FINAL FANTASY X/X-2 HD Remaster | `0100BC300CB48000` | 1.0.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100BC300CB48000) | Yes |  |
 | FINAL FANTASY XII THE ZODIAC AGE | `0100EB100AB42000` | 1.1.0 | Experimental | [1.0.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100EB100AB42000) | No | <a href="https://github.com/shamonj03"><img src="https://img.shields.io/badge/shamonj03-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="shamonj03"></a> |
 | Fire Emblem Engage | `0100A6301214E000` | 2.0.0 | Supported | [1.2.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100A6301214E000) | Yes |  |
-| Fire Emblem: Three Houses | `010055D009F78000` | 1.2.0 | Experimental | [1.2.6](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010055D009F78000) | Yes |  |
+| Fire Emblem: Three Houses | `010055D009F78000` | 1.2.0 | Supported | [1.2.6](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010055D009F78000) | Yes |  |
 | Five Nights at Freddy's: Help Wanted 2 | `010032F01F7CC000` | 0.3 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010032F01F7CC000) | No |  |
 | Five Nights at Freddy's: Into the Pit | `010015F01C8EC000` | 1.0.15 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010015F01C8EC000) | No |  |
 | Five Nights at Freddy's: Security Breach | `01009060193C4000` | 0.5 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01009060193C4000) | No |  |
@@ -458,7 +458,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | SPY×ANYA: Operation Memories | `010089B01AB44000` | 1.0.1 | Experimental | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010089B01AB44000) | No | <a href="https://github.com/nomnomab"><img src="https://img.shields.io/badge/nomnomab-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="nomnomab"></a> |
 | Squeakross: Home Squeak Home | `0100E1D01EB2E000` | 1.2 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E1D01EB2E000) | No |  |
 | Stacklands | `01008B701BEE8000` | 1.4.2.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01008B701BEE8000) | No |  |
-| STAR OCEAN First Departure R | `0100EBF00E702000` | 1.0.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100EBF00E702000) | No |  |
+| STAR OCEAN First Departure R | `0100EBF00E702000` | 1.0.0 | Experimental | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100EBF00E702000) | No |  |
 | Star Ocean The Second Story R | `010065301A2E0000` | 1.1.0 | Supported | [1.0.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010065301A2E0000) | Yes |  |
 | Stardew Valley | `0100E65002BB8000` | 1.6.15.13 | Supported | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E65002BB8000) | No |  |
 | SteamWorld Dig | `01009320084A4000` | 1.12.0 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01009320084A4000) | No |  |
@@ -482,7 +482,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Super Mario Bros. Wonder | `010015100B514000` | 1.0.0, 1.0.1, 1.2.0, 1.2.1 | 1.0.0: Untested, 1.0.1: Untested, 1.2.0: Untested, 1.2.1: Supported | [2.2.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010015100B514000) | Yes |  |
 | Super Mario Galaxy | `010099C022B96000` | 1.3.1 | Broken | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010099C022B96000) | No |  |
 | Super Mario Galaxy 2 | `0100FD8022DAA000` | 1.4.0 | Broken | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100FD8022DAA000) | No |  |
-| Super Mario Odyssey | `0100000000010000` | 1.3.0, 1.4.1 | 1.3.0: Untested, 1.4.1: Supported | [1.2.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100000000010000) | Yes |  |
+| Super Mario Odyssey | `0100000000010000` | 1.3.0, 1.4.1 | 1.3.0: Untested, 1.4.1: Verified | [1.2.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100000000010000) | Yes |  |
 | Super Mario Party Jamboree | `0100965017338000` | 2.3.0, 2.4.0 | Supported | [1.1.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100965017338000) | No | <a href="https://github.com/SennNova"><img src="https://img.shields.io/badge/SennNova-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="SennNova"></a> |
 | Super Mario RPG | `0100BC0018138000` | 1.0.1 | Supported | [1.0.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100BC0018138000) | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | Super Monkey Ball Banana Rumble | `010031F019294000` | 2.20 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010031F019294000) | No |  |
@@ -584,6 +584,7 @@ These games have a kit here that is still being worked on and tested. They are n
 <!-- next:start -->
 | Game | Title ID | Game update |
 |---|---|---|
+| Anomaly Agent | `010004401BFDE000` | 1.1.0.04 |
 | Assault Android Cactus+ | `0100DF200B24C000` | 1.0.2 |
 | Batman - The Telltale Series | `0100011005D92000` | 1.0.4 |
 | BZZZT | `010091201A3F2000` | 1.326 |
@@ -591,12 +592,15 @@ These games have a kit here that is still being worked on and tested. They are n
 | Danganronpa: Trigger Happy Havoc Anniversary Edition | `0100812014172000` | 1.0.1 |
 | Darkwood | `010033500B7B6000` | 1.0.5 |
 | Don't Starve | `0100751007ADA000` | 1.0.10 |
+| Eiyuden Chronicle: Hundred Heroes | `0100ED9018F3E000` | 1.0.7 |
+| Eiyuden Chronicle: Rising | `010039B015CB6000` | 1.02 |
 | Exit the Gungeon | `0100DD30110CC000` | 2.1.4 |
 | FIFA 23 Legacy Edition | `01001C8016B4E000` | 1.0.3 |
 | Ghost Song | `010096801809A000` | 1.2.12b |
 | GRIME: Definitive Edition | `0100F300169B6000` | 1.3.9 |
 | Horizon Chase Turbo | `01009EA00B714000` | 2.6.1 |
 | Killing Time: Resurrected | `010065001E400000` | 1.1.0 |
+| Life is Strange: Before the Storm Remastered | `010008501186E000` | 1.0 |
 | Life is Strange: Double Exposure | `0100B2301F4A8000` | 1.0.3 |
 | Life is Strange: True Colors | `0100500012AB4000` | 1.0.4 |
 | MELTY BLOOD: TYPE LUMINA | `01001E30126A0000` | 1.4.6 |
@@ -605,9 +609,11 @@ These games have a kit here that is still being worked on and tested. They are n
 | OMORI | `010014E017B14000` | 1.0.4 |
 | Opus Magnum: Complete Edition | `0100BE1025DA8000` | 1.4.1 |
 | Peglin | `01000A101E9DA000` | 2.0.12 |
+| Plants vs. Zombies: Replanted | `01008C50239BE000` | 1.5.1 |
 | Princess Maker 2 Regeneration (Asia) | `0100D4F01ABF2000` | 1.0.1 |
 | Quake | `0100BA5012E54000` | 1.9 |
 | Quake II | `010048F0195E8000` | 1.1.1 |
+| Remothered: Broken Porcelain | `0100FBD00F5F6000` | v589824 |
 | Resident Evil Revelations | `0100643002136000` | 1.0.1 |
 | Roguebook | `0100A4B012D72000` | 1.2.0 |
 | ROMANCE OF THE THREE KINGDOMS 8 REMAKE (Asia) | `010019D01D736000` | 1.1.3 |

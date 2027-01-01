@@ -604,6 +604,11 @@ mod tests {
                 "rewriter.jump-masked-tbnz",
                 "movies.eos-last-time",
                 "kit.guest_vulkan",
+                "shader.phyre-compute",
+                "shader.phyre-kit",
+                "reader.vfs3-v1",
+                "shaders.ktgl-zl",
+                "archives.ue-pak-v3",
             ]
         );
         let check = |needs: &[&str], app: &str, keys: &[&str], baseline: i64| {

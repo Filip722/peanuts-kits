@@ -54,6 +54,11 @@ The live source of truth is [catalog/features.tsv](../../catalog/features.tsv). 
 - `rewriter.jump-masked-tbnz` (`0.3.0`): NSO rewriter masked `tbnz` jump-table recognizer (`peanuts-native#856`).
 - `movies.eos-last-time` (`0.3.0`): movie decoder end-of-stream last frame timestamp fix (`peanuts-native#1311`).
 - `kit.guest_vulkan` (`0.3.0`, keys `guest_vulkan`, `guest_spirv`): preserves `guest_vulkan` and `guest_spirv` profile keys in the `.pnk` index overlay (`peanuts-native#4010`).
+- `shader.phyre-compute` (`0.3.0`): PhyreEngine compute shader splitting and translation support.
+- `shader.phyre-kit` (`0.3.0`): PhyreEngine kit shader table support.
+- `reader.vfs3-v1` (`0.3.0`): VFS3 v1 archive reader support.
+- `shaders.ktgl-zl` (`0.3.0`): KTGL `.ZL_` chunked-zlib shader package reader for the shader split (`peanuts-native#679`).
+- `archives.ue-pak-v3` (`0.3.0`): Unreal Engine version 3 pak archive reader (`peanuts-kits#659`).
 
 ## 3. 32-bit ARM (`arch.arm32`) and mixed-architecture titles (planned for 0.3.0+ / `core-v2`)
 
