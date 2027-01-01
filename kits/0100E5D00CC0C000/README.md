@@ -3,22 +3,20 @@
 
 ## Status
 
-Unravel Two 1.0.1 reaches Foreign Shore in single player. Earlier tests covered Continue and the cave past the lighthouse. The kit 2.0.1 checks below used new slots.
+Unravel Two 1.0.1 reaches Foreign Shore in single player. I switched Yarnys, carried one through the fence and jumped over the first log. The scene stayed visible, including the lower left, through two round trips between Graphics and Performance on each driver.
 
-Prepare needs the split KIT and Phyre compute readers in [Core v2 #721](https://github.com/davdxpx/peanuts-native/pull/721) or [Native #3525](https://github.com/igawa6/peanuts-native/pull/3525) and [#2561](https://github.com/igawa6/peanuts-native/pull/2561). The Chapter 1 crash fix landed in [#3822](https://github.com/igawa6/peanuts-native/pull/3822). It preserves a compute write before the game reads the buffer count.
-
-The 2.0.0 kit had the right 2,629 shader keys, but its source labels used offsets in the numbered files. Android rejected the different row order from #721. Kit 2.0.1 uses KIT member name hashes so the readers agree on every row.
+Prepare reads the split KIT archives and the compute shaders inside them with [Core v2 #721](https://github.com/davdxpx/peanuts-native/pull/721). The shader map uses KIT member name hashes so the source labels and row order match the reader. [The Chapter 1 fix](https://github.com/igawa6/peanuts-native/pull/3822) preserves a compute write before the game reads the buffer count.
 
 ## Tested on
 
-On an AYN Thor (Snapdragon 8 Gen 2, 12 GB, Android 13) I imported the unsigned 2.0.1 kit into a local build of #721 at `6d1fdbd55`. Android Prepare found all 2,629 shaders with the Rust reader. All 3,975 Vulkan modules in the resulting library passed validation on the host.
+On January 1 I imported the unsigned 2.0.1 kit on an AYN Thor (Adreno 740, 12 GB, Android 13) running Core v2 `b61b8aa049c6`. Prepare found 2,629 shaders, including 398 compute shaders. All 3,975 Vulkan modules from the device passed validation.
 
-I switched Yarnys, carried one through the fence and jumped over the first log. Switching from Graphics to Performance and back twice on each driver kept the lower left of the scene visible. These are brief game surface samples on the beach, docked with frame generation off.
+Each driver started with an empty pipeline cache and its own save. I sampled the game surface on the beach for 16 seconds in Graphics and 20 seconds in Performance, docked with frame generation off.
 
-| Adreno 740 driver | Graphics, 1920×1080 | Performance, 1280×720 | Peak sampled game PSS |
+| Driver | Graphics, 1920×1080 | Performance, 1280×720 | Peak PSS during samples |
 |---|---|---|---|
-| Turnip 27.0.0-R2 | 30 fps over 16 s | 60 fps over 20 s | 2.17 GiB |
-| Qualcomm 512.676.53 | 30 fps over 16 s | 60 fps over 19 s | 1.91 GiB |
+| Turnip 27.0.0-R2 | 30 fps | 60 fps | 2,186 MiB |
+| Qualcomm 512.676.53 | 30 fps | 60 fps | 1,931 MiB |
 
 ## Builds
 
@@ -28,4 +26,4 @@ I switched Yarnys, carried one through the fence and jumped over the first log. 
 
 ## Open
 
-Both runs logged brief audio underruns. The system driver run also logged one dropped AAC frame during a movie. Local co-op and later chapters are untested. The 256 MiB fallback alias size is an estimate. Android uses the NPDM layout.
+Both drivers logged brief audio underruns and a pause of about 1.15 seconds at startup. Local co-op and later chapters are untested. The 256 MiB fallback alias size is an estimate. Android uses the NPDM layout.
