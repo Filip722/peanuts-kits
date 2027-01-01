@@ -1,0 +1,35 @@
+# The Invincible (Switch, 1.0.0 / v0), Unreal Engine 4.27 (++UE427+ue427_release-CL-38903), SDK 22.2.4, NVN, FMOD.
+# Format: see dm/games/README.md
+
+# ---- Identity ----
+title_id	01001C70249B8000
+program_id	01001C70249B8000
+
+# ---- App ----
+name	The Invincible
+
+# ---- Versions ----
+build	v0	1.0.0	main=82e39daa0ee93f36a755e957d2dbd74b	subsdk0=d76d4593f0ec30eac461f2b3c6308d29	sdk=fcebd88f8a34cf80fc08a0917da662d7
+package	v0
+shader_versions	v0
+
+# ---- Files ----
+modules	main subsdk0 sdk
+romfs_marker	TheInvincible/Content/Paks/pakchunk1-Switch.ucas
+zip_store	.avi:.bank:.mp4:.pak:.ttf:.ucas:.utoc
+
+# ---- Memory ----
+mem_reserve	0x1028000000
+mem_alias	0x1000000000
+mem_stack	0x10000000
+app_pool	0xCD500000
+sys_resource	0x1800000
+address_space	39
+pool_giveback	async
+
+# ---- Graphics ----
+depth_mode	zero
+
+# ---- Shader split ----
+shader_groups	ShaderArchive-Global-=global ShaderArchive-=game
+shader_note	The Invincible shaders

@@ -1,0 +1,15 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor"
+gpu = "Adreno 740"
+driver = "Turnip T31v2 (PurpleVK 27.0.0-devel, git-4679de8e41)"
+game_version = "1.5.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 15
+tested_on = "2026-12-31"
+log = "https://github.com/user-attachments/files/37066028/kit-logs.zip"
+by = "iTriedGit"
+notes = "Five runs, together about 15 minutes in levels 4-6, 5-1, 5-6, 5-8 and 5-10 (menus and loading not counted). 59.6 fps, no crash. A second-screen companion was running."
