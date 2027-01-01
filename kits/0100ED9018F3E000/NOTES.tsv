@@ -1,0 +1,9 @@
+# kit notes	format 1
+version	1.1.1	2027-01-01	0.2.3
+fixed	The game starts at 30 fps. 1.1.0 started at 60.	boomerkuigi
+version	1.1.0	2026-12-31	0.2.3
+new	Experimental frame rate choice: 30 or 60 fps.	boomerkuigi
+version	1.0.1	2026-12-31	0.2.3
+changed	Memory is given back in the background, to reduce short hitches.	boomerkuigi
+version	1.0.0	2026-12-31	0.2.3
+new	Builds Eiyuden Chronicle: Hundred Heroes 1.0.7, with a first profile.	boomerkuigi

@@ -1,0 +1,5 @@
+# kit notes	format 1
+known	A few textures can be black for a moment the first time they appear.
+known	The game saves by itself during play, not when you close it: what you played since the last autosave is lost.
+version	1.0.2	2026-12-30	0.2.3
+new	First kit for version 1.0.4.	Shimirus

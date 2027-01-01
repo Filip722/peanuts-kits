@@ -1,0 +1,30 @@
+format = "pnk/1"
+id = "peanuts/010082501b6e4000"
+title_id = "010082501B6E4000"
+name = "Star Wars: Dark Forces Remaster"
+version = "1.0.0"
+released = "2026-12-31"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010082501B6E4000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "010082501B6E4000"
+engine = "custom"
+romfs_marker = "DarkEX.kpf"
+
+[builds."1.0.4"]
+main = "2540e3f2af08139b0cb159d990ab41c7"
+sdk = "a5cb2175cad2ca2afdd4c13577dbd079"
+status = "supported"
+version = 131072
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
