@@ -37,7 +37,7 @@ For the full architecture (including 32-bit ARM, hybrid updates, collections, an
 
 Feature names in [catalog/features.tsv](../../catalog/features.tsv) follow `<area>.<feature>` (for example `kit.*`, `nvn2.*`, `hid.*`, `friends.*`, `rewriter.*`, `movies.*`, `arch.*`). Base `0.2.3` features must not be listed in `[abi].needs`, and kits with `engine_baseline >= 4` must declare `min_app = "0.3.0"` (since `0.2.3` supports up to epoch `3`).
 
-`core.lock` is on `pnk-crates` `fce5f887c1ff`, ahead of app `0.2.3` (`093ee326a887`), so that kits of 32-bit games can be written and checked (`arch`). Since `a3011d8` (`pnk-crates#10`) the converter also writes `[[driver_rules.actions]]` into `runtime.toml` for each `recommend` row. The app does the same with both forms, so `kitctl check` takes the older one as well: a kit that has it stays as it is and gets the newer one with its next version. A new `runtime.toml` alone would have every player build the game again.
+`core.lock` is on `pnk-crates` `1.1.0` (`ad86647a893c`), ahead of app `0.2.3` (`093ee326a887`), so that kits of 32-bit games can be written and checked (`arch`). Within `1.x` an unchanged `game.tsv` converts to the same `runtime.toml`: a new `runtime.toml` alone would have every player build the game again. `[[driver_rules.actions]]` stands only in the `runtime.toml` of a kit whose `recommend` row names several different settings.
 
 `fs_nan_zero` and `mesh_occlusion` convert now as well, but app `0.2.3` does not know them and no feature names them yet: leave them out of a kit until they have a row in `catalog/features.tsv`.
 

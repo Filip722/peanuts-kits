@@ -1,0 +1,15 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "samsung SM-N981U1"
+gpu = "Adreno 650"
+driver = "Turnip TurnipZ v0.5.0 (Mesa 27.0.0-devel 052b2a04bc)"
+game_version = "1.1.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 32
+tested_on = "2026-12-31"
+log = "https://github.com/davdxpx/peanuts-kits/issues/657"
+by = "misakidebugged"
+notes = "Steady 30 fps on SD865 over 32 minutes (59,171 frames), no crash. Thermal throttling hit level 3 late in run; Lossless.dll lacked frame generation shaders; minor GPU stall and indirect quad draw warnings in log."
