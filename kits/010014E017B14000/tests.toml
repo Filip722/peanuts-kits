@@ -1,0 +1,43 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Samsung Galaxy Tab S9"
+gpu = "Adreno 740"
+driver = "Turnip 26.3.0-T30"
+game_version = "1.0.4"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 13
+tested_on = "2026-12-30"
+log = "https://gist.github.com/dusphorosia/0582f2dd4b08e2e22409bc926d98dd06"
+by = "dusphorosia"
+notes = "13.3 minutes (47,958 frames) at steady 60.0 fps (frame p50 16.66 ms, p95 16.96 ms, GPU busy 1.2 ms), peak footprint 2,216 MiB, 2 save commits, 212,000 audio callbacks with 0 underruns, thermal status 0, 0 [RED] lines, no visual defects."
+
+[[device_reports]]
+device = "Samsung Galaxy Tab S9"
+gpu = "Adreno 740"
+driver = "Qualcomm 512.676.1"
+game_version = "1.0.4"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 12
+tested_on = "2026-12-30"
+log = "https://gist.github.com/dusphorosia/6615832fa355c2cac6e8fe99e5234837"
+by = "dusphorosia"
+notes = "12.1 minutes (43,500 frames) at steady 60.0 fps (frame p50 16.66 ms, p95 16.96 ms, on-screen p99 16.67 ms, GPU busy 3.1-3.7 ms), peak footprint 924 MiB, 192,000 audio callbacks, thermal status 0, 0 [RED] lines, no visual defects."
+
+[[device_reports]]
+device = "Samsung Galaxy S24 FE"
+gpu = "Xclipse 940"
+driver = "RADV Mesa 27.0.0"
+game_version = "1.0.4"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "playable"
+minutes = 12
+tested_on = "2026-12-30"
+log = "https://gist.github.com/dusphorosia/9a00650f8e5a5b5029799dccf2433c50"
+by = "dusphorosia"
+notes = "12.0 minutes (42,600 frames) at steady 60.0 fps (frame p50 16.66 ms, p95 17.27 ms, GPU busy 1.9-2.0 ms), peak footprint 1,251 MiB, 1 save commit, 356,000 audio callbacks with 0 underruns, thermal status 0, no visual defects."

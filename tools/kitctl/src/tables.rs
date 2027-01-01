@@ -33,16 +33,16 @@ fn fact(field: &str, v: &Value) -> bool {
     }
 }
 
-fn profile(text: &str, id: &str) -> Result<bool, String> {
+fn profile(text: &str, id: &str, needs: &[String]) -> Result<bool, String> {
     let mut fields = HashSet::new();
     for (i, line) in text.lines().enumerate() {
         if line.trim().is_empty() || line.trim_start().starts_with('#') {
             continue;
         }
         let err = |msg: &str| format!("profile/game.tsv:{}: {msg}", i + 1);
-        let (k, v) = line.split_once('\t').ok_or_else(|| err("expected a tab after the field name"))?;
+        let (k, raw) = line.split_once('\t').ok_or_else(|| err("expected a tab after the field name"))?;
         let k = k.trim();
-        let v = v.trim();
+        let v = raw.trim();
         match k {
             "title_id" | "program_id"
                 if !v
@@ -68,8 +68,14 @@ fn profile(text: &str, id: &str) -> Result<bool, String> {
             }
             "guest_spirv" | "guest_vulkan" => {
                 let hex = |s: &str, len: usize| s.len() == len && s.bytes().all(|b| b.is_ascii_hexdigit() && !b.is_ascii_uppercase());
-                let valid = match v.split('\t').collect::<Vec<_>>().as_slice() {
-                    [build] | [build, "hagi"] => k == "guest_vulkan" && hex(build, 32),
+                let valid = match raw.trim_matches(' ').split('\t').collect::<Vec<_>>().as_slice() {
+                    [build] => k == "guest_vulkan" && hex(build, 32),
+                    [build, "hagi"] if k == "guest_vulkan" && hex(build, 32) => {
+                        if !needs.iter().any(|n| n == "vk.hagi") {
+                            return Err(err("guest_vulkan hagi requires vk.hagi in kit.toml [abi] needs"));
+                        }
+                        true
+                    }
                     [build, offset, size, digest] => {
                         k == "guest_spirv"
                             && hex(build, 32)
@@ -184,6 +190,7 @@ fn table(path: &str, bytes: &[u8], indices: &mut HashMap<String, usize>) -> Resu
 pub fn validate<'a>(
     files: &[(String, Vec<u8>)],
     id: &str,
+    needs: &[String],
     modes: impl Iterator<Item = &'a pnk_format::ShaderResolutionMode>,
 ) -> Result<(), String> {
     let mut sets = BTreeMap::<_, BTreeMap<_, _>>::new();
@@ -211,7 +218,7 @@ pub fn validate<'a>(
         }
     }
     let text = profile_text.ok_or("profile/game.tsv: missing")?;
-    let guest = profile(text, id)?;
+    let guest = profile(text, id, needs)?;
     let mut full = HashSet::new();
     for mode in modes {
         if mode.uses_base() {
@@ -298,17 +305,18 @@ mod tests {
     const PROFILE: &str = "title_id\ttest\nprogram_id\ttest\nname\tTest\nmodules\tmain\n";
     #[test]
     fn missing_inputs() {
-        assert!(validate(&[], "test", std::iter::empty()).unwrap_err().contains("game.tsv"));
+        assert!(validate(&[], "test", &[], std::iter::empty()).unwrap_err().contains("game.tsv"));
         assert!(
             validate(
                 &[("profile/game.tsv".into(), PROFILE.as_bytes().to_vec())],
                 "test",
+                &[],
                 std::iter::empty()
             )
             .unwrap_err()
             .contains("shaders/base")
         );
-        assert!(profile(&format!("{PROFILE} title_id\ttest"), "test").is_err());
+        assert!(profile(&format!("{PROFILE} title_id\ttest"), "test", &[]).is_err());
         assert!(check(&[("shader_seen.tsv", ""), ("shader_pairs.tsv", "")]).is_err());
         assert!(check(&[("shader_map.tsv", "package\tbad"), ("shader_pairs.tsv", "")]).is_err());
     }
@@ -320,6 +328,7 @@ mod tests {
                 .chain([("profile/game.tsv".into(), PROFILE.as_bytes().to_vec())])
                 .collect::<Vec<_>>(),
             "test",
+            &[],
             std::iter::empty(),
         )
     }
@@ -367,25 +376,35 @@ mod tests {
             ("shaders/base/shader_pairs.tsv".into(), vec![]),
             ("shaders/update/shader_map.tsv".into(), ROW.as_bytes().to_vec()),
         ];
-        validate(&files, "test", [BasePlus("update".into())].iter()).unwrap();
+        validate(&files, "test", &[], [BasePlus("update".into())].iter()).unwrap();
         assert!(
-            validate(&files, "test", [Standalone("update".into())].iter())
+            validate(&files, "test", &[], [Standalone("update".into())].iter())
                 .unwrap_err()
                 .contains("update/shader_pairs.tsv")
         );
     }
     #[test]
     fn profile_fields() {
-        assert!(profile(&format!("{PROFILE}guest_vulkan\tx"), "test").is_err());
-        assert!(profile(&format!("{PROFILE}shader_key_skip\t12+x"), "test").is_err());
+        assert!(profile(&format!("{PROFILE}guest_vulkan\tx"), "test", &[]).is_err());
+        assert!(profile(&format!("{PROFILE}shader_key_skip\t12+x"), "test", &[]).is_err());
         let p = "title_id\ttest\nprogram_id\ttest\nname\tTest\nmodules\tmain\nguest_vulkan\t00000000000000000000000000000000\n";
-        assert!(profile(p, "test").unwrap());
-        let row = p.trim_end();
-        assert!(profile(&format!("{row}\thagi"), "test").unwrap());
-        assert!(profile(&format!("{row}\tother"), "test").is_err());
-        assert!(profile(&format!("{row}\thagi\textra"), "test").is_err());
-        assert!(profile(&format!("{PROFILE}guest_vulkan\tx\thagi"), "test").is_err());
-        assert!(profile(p, "other").unwrap_err().contains("game.tsv:1:"));
-        assert!(profile(&format!("{p}baseline\tbogus"), "test").unwrap_err().contains("game.tsv:6:"));
+        assert!(profile(p, "test", &[]).unwrap());
+        assert!(profile(p, "other", &[]).unwrap_err().contains("game.tsv:1:"));
+        assert!(profile(&format!("{p}baseline\tbogus"), "test", &[]).unwrap_err().contains("game.tsv:6:"));
+    }
+    #[test]
+    fn hagi_is_an_opt_in_guest_vulkan_mode() {
+        let build = "00112233445566778899aabbccddeeff";
+        let row = format!("guest_vulkan\t{build}\thagi");
+        let needs = ["kit.guest_vulkan".into(), "vk.hagi".into()];
+        let check = |rows: &str| profile(&format!("{PROFILE}{rows}"), "test", &needs);
+        assert!(check(&row).unwrap());
+        assert!(profile(&format!("{PROFILE}{row}"), "test", &needs[..1]).unwrap_err().contains("vk.hagi"));
+        assert!(check(&format!("guest_spirv\t{build}\thagi")).is_err());
+        assert!(check(&format!("{row}\n{row}")).is_err());
+        assert!(check("guest_vulkan\tx\thagi").is_err());
+        for suffix in ["HAGI", "other", "hagi\textra", "hagi\t", "\thagi", ""] {
+            assert!(check(&format!("guest_vulkan\t{build}\t{suffix}")).is_err(), "{suffix:?}");
+        }
     }
 }
