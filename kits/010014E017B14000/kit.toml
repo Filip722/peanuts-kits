@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/010014e017b14000"
+title_id = "010014E017B14000"
+name = "OMORI"
+version = "1.0.0"
+released = "2026-12-30"
+authors = ["dusphorosia"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010014E017B14000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+engine_baseline = 3
+
+[game]
+program_id = "010014E017B14000"
+engine = "custom"
+romfs_marker = "Assets.dat"
+
+[builds."1.0.4"]
+main = "318e91dded917c19dee42932587da4c4"
+sdk = "357efc198e728cb5d55265aff304f03c"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

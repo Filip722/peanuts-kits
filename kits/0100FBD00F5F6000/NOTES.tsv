@@ -1,0 +1,5 @@
+# kit notes	format 1
+version	1.0.1	2026-12-29	0.2.3
+fixed	Fix a crash when a video with sound starts	pwnguino
+version	1.0.0	2026-12-29	0.2.3
+new	First kit for Remothered: Broken Porcelain v589824.	pwnguino

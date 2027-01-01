@@ -290,7 +290,12 @@ pub fn build(dir: &Path, signer: Option<&Signer>) -> Res<(KitToml, Vec<u8>)> {
     let sealed = sealed_toml(&kit, &files)?;
     if dir.file_name().is_none_or(|name| name != FIXES_ID) {
         let manifest = parse_kit_manifest(sealed.as_bytes()).map_err(|e| format!("kit.toml: {e}"))?;
-        crate::tables::validate(&files, &manifest.title_id, manifest.builds.values().map(|b| &b.shaders))?;
+        crate::tables::validate(
+            &files,
+            &manifest.title_id,
+            &manifest.abi.needs,
+            manifest.builds.values().map(|b| &b.shaders),
+        )?;
     }
     let sig = signer.map(|s| sign_kit_toml(s.seed(), sealed.as_bytes()));
     let entries: Vec<(&str, &[u8], bool)> = files.iter().map(|(p, b)| (p.as_str(), b.as_slice(), true)).collect();
@@ -398,7 +403,7 @@ pub fn check(repo: &Path, id: &str, lock: &CoreLock, index: Option<&Index>) -> V
         (files.iter().find(|(f, _)| f == "profile/game.tsv"), files.iter().find(|(f, _)| f == "profile/runtime.toml"))
     {
         match runtime_of(id, tsv) {
-            Ok(want) if want.as_bytes() != rt.as_slice() && older_form(&want).map(String::into_bytes).as_ref() != Ok(rt) => {
+            Ok(want) if want.as_bytes() != rt.as_slice() => {
                 p.push(format!("profile/runtime.toml is not what profile/game.tsv converts to: run kitctl runtime {id}"))
             }
             Err(e) => p.push(e),
@@ -498,18 +503,6 @@ pub fn runtime_of(id: &str, game_tsv: &[u8]) -> Res<String> {
     pnk_profile::serialize_runtime_toml(&c.runtime).map_err(|e| format!("profile/runtime.toml: {e}"))
 }
 
-/// `runtime` as pnk-crates before a3011d8 wrote it: without `[[driver_rules.actions]]`, which say a `recommend` row once more. The app does the
-/// same with both, so a kit keeps the older form until its next version: a new runtime.toml alone would build the game anew on every phone.
-/// shortcut: kitctl runtime writes the newer form, so this goes once no kit has the older one.
-fn older_form(runtime: &str) -> Res<String> {
-    let mut rt = pnk_profile::parse_runtime_toml(runtime.as_bytes()).map_err(|e| e.to_string())?;
-    for rule in &mut rt.driver_rules {
-        rule.actions.clear();
-        rule.set_option = rule.set_option.take().map(|o| o.replace(' ', " option."));
-    }
-    pnk_profile::serialize_runtime_toml(&rt).map_err(|e| e.to_string())
-}
-
 /// Writes each kit's profile/runtime.toml from its profile/game.tsv.
 pub fn write_runtime(repo: &Path, ids: &[String]) -> Res<bool> {
     let mut ok = true;
@@ -576,16 +569,6 @@ mod tests {
     }
 
     #[test]
-    fn a_runtime_from_before_the_actions_still_says_what_game_tsv_says() {
-        let tsv = b"title_id\t0100000000000000\nname\tX\nrecommend\tany\toption.DM_A=on option.DM_B=on\nrecommend\tany\tfps_cap=30\n";
-        let now = runtime_of("0100000000000000", tsv).unwrap();
-        let before = older_form(&now).unwrap();
-        assert!(now.contains("[[driver_rules.actions]]") && now.contains("set_option = \"DM_A=on DM_B=on\""));
-        assert!(!before.contains("actions") && before.contains("set_option = \"DM_A=on option.DM_B=on\""));
-        assert!(before.contains("set_policy = \"fps_cap=30\""));
-    }
-
-    #[test]
     fn title_ids_are_sixteen_upper_hex() {
         assert!(is_title_id("0100152000022000") && !is_title_id("0100152000022000a") && !is_title_id("0100152000022o00"));
     }
@@ -626,15 +609,12 @@ mod tests {
                 "rewriter.jump-masked-tbnz",
                 "movies.eos-last-time",
                 "kit.guest_vulkan",
-                "shader.ttdat-v13",
-                "shader.nvn-copy-source",
-                "vk.b2t-volume",
-                "vk.b2t-gather",
-                "vk.b2t-grid",
-                "vk.gw-upload",
                 "vk.hagi",
-                "rewriter.large-modules",
-                "vk.sdk-resolver",
+                "shader.phyre-compute",
+                "shader.phyre-kit",
+                "reader.vfs3-v1",
+                "shaders.ktgl-zl",
+                "archives.ue-pak-v3",
             ]
         );
         let check = |needs: &[&str], app: &str, keys: &[&str], baseline: i64| {
@@ -656,22 +636,7 @@ mod tests {
         assert!(check(&["kit.code_word"], "0.2.3", &["code_word"], 0)[0].contains("min_app must be \"0.3.0\""));
         assert!(check(&[], "0.2.3", &["arch"], 0)[0].contains("must name \"arch.arm32\""));
         assert!(check(&["arch.arm32"], "0.3.0", &["arch"], 0).is_empty());
-        for gate in [
-            "arch.arm32",
-            "hid.vibration-session",
-            "friends.play-history-key",
-            "rewriter.jump-masked-tbnz",
-            "movies.eos-last-time",
-            "shader.ttdat-v13",
-            "shader.nvn-copy-source",
-            "vk.b2t-volume",
-            "vk.b2t-gather",
-            "vk.b2t-grid",
-            "vk.gw-upload",
-            "vk.hagi",
-            "rewriter.large-modules",
-            "vk.sdk-resolver",
-        ] {
+        for gate in ["arch.arm32", "hid.vibration-session", "friends.play-history-key", "rewriter.jump-masked-tbnz", "movies.eos-last-time"] {
             assert!(check(&[gate], "0.3.0", &[], 0).is_empty(), "{gate}");
             assert!(check(&[gate], "0.2.3", &[], 0)[0].contains("min_app must be \"0.3.0\""), "{gate}");
         }

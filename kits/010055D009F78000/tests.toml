@@ -19,3 +19,16 @@ status = "menus"
 minutes = 1
 tested_on = "2026-11-21"
 notes = "From README.md: Title-screen boots render text near 60 fps. Fill the screen picture not looked at. (GPU by the device.)"
+
+[[device_reports]]
+device = "Moorechip Retroid Pocket G2"
+gpu = "Adreno 735"
+driver = "Turnip A22 TUNED v6 (Mesa 27.0-devel) (27.0.0-devel (git-ade68f7f4f))"
+game_version = "1.2.0"
+app_version = "0.2.2.1"
+status = "playable"
+minutes = 117
+tested_on = "2026-12-22"
+log = "https://github.com/davdxpx/peanuts-kits/issues/676"
+by = "micheljack600-cmd"
+notes = "About 117 active minutes (411,300 frames, 17 save commits) on app 0.2.2.1 without kit version (form listed 0.2.3 and Adreno 22; log reports Adreno 735). Median 59.9 fps with 60 fps cap. Screenshot shows vertex stretching on a character model in dialogue."
