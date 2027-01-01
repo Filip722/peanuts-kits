@@ -1,0 +1,30 @@
+format = "pnk/1"
+id = "peanuts/010085500d5f6000"
+title_id = "010085500D5F6000"
+name = "Turok"
+version = "1.0.0"
+released = "2026-12-30"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010085500D5F6000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "010085500D5F6000"
+engine = "custom"
+romfs_marker = "game.kpf"
+
+[builds."3.2.0"]
+main = "f79f8a1b4fef006cf33a742c0716f5ca"
+sdk = "0023a1b06130cd795f7bc4613772af0a"
+status = "supported"
+version = 393216
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true

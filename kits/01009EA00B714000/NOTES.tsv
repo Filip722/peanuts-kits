@@ -1,0 +1,8 @@
+# kit notes	format 1
+known	Brief flickering and transparency-layer issues were reported in menus on the Qualcomm system driver; races remained playable. Turnip T31v2 was tested.
+version	1.1.1	2026-12-30	0.2.3
+changed	Keep the game-owned frame rate on the tested Adreno 740 with Turnip.	Panzarin
+version	1.1.0	2026-12-29	0.2.3
+game	Builds update 2.6.1, with Summer Vibes, Rookie Series and Senna Forever supplied by the player.	arlomonroe,Panzarin
+version	1.0.0	2026-12-29	0.2.3
+about	Migrated the 2.1 reference profile.	arlomonroe

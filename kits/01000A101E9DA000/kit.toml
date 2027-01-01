@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/01000a101e9da000"
+title_id = "01000A101E9DA000"
+name = "Peglin"
+version = "1.0.0"
+released = "2026-12-31"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01000A101E9DA000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01000A101E9DA000"
+engine = "unity"
+romfs_marker = "Data/StreamingAssets/aa/Switch/defaultlocalgroup_scenes_all_24a409c1668109d2e2f47587b55eac23.bundle"
+
+[builds."2.0.12"]
+main = "df6e27b7d33f7693b6aea0465a5ad89b"
+sdk = "d83a56a5558798414c78ec722867a7da"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

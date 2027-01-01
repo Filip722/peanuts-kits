@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Odin 3"
+gpu = "Adreno 830"
+driver = "Turnip 27.0.0-devel Gen8 V41 (da3f9ea9b1)"
+game_version = "1.2.0"
+status = "playable"
+minutes = 15
+app_version = "0.2.3"
+tested_on = "2026-12-25"
+by = "UrDone4"
+notes = "15 minutes of play through the opening tutorial at about 60 fps (18 from a new game); menus, characters, the battle map, movies and sound right. Played with an earlier unsigned zip kit of the same profile and shaders."
