@@ -1,0 +1,15 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Xiaomi 24069PC21G"
+gpu = "Adreno 735"
+driver = "Turnip Adreno Driver T31v2 (@Mr_Purple_666) (27.0.0-T31v2-1.4.368)"
+game_version = "1.0.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "boots"
+minutes = 10
+tested_on = "2026-12-31"
+log = "https://github.com/davdxpx/peanuts-kits/issues/612"
+by = "g00m00nry0ng"
+notes = "Ran 10.7 minutes at 60 fps (36,300 frames, 7 dropped), 0 RED lines, no crash. Reporter did not describe how far they progressed."
