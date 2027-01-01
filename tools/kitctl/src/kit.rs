@@ -290,7 +290,12 @@ pub fn build(dir: &Path, signer: Option<&Signer>) -> Res<(KitToml, Vec<u8>)> {
     let sealed = sealed_toml(&kit, &files)?;
     if dir.file_name().is_none_or(|name| name != FIXES_ID) {
         let manifest = parse_kit_manifest(sealed.as_bytes()).map_err(|e| format!("kit.toml: {e}"))?;
-        crate::tables::validate(&files, &manifest.title_id, manifest.builds.values().map(|b| &b.shaders))?;
+        crate::tables::validate(
+            &files,
+            &manifest.title_id,
+            &manifest.abi.needs,
+            manifest.builds.values().map(|b| &b.shaders),
+        )?;
     }
     let sig = signer.map(|s| sign_kit_toml(s.seed(), sealed.as_bytes()));
     let entries: Vec<(&str, &[u8], bool)> = files.iter().map(|(p, b)| (p.as_str(), b.as_slice(), true)).collect();
@@ -604,6 +609,7 @@ mod tests {
                 "rewriter.jump-masked-tbnz",
                 "movies.eos-last-time",
                 "kit.guest_vulkan",
+                "vk.hagi",
                 "shader.phyre-compute",
                 "shader.phyre-kit",
                 "reader.vfs3-v1",

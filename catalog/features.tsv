@@ -17,6 +17,7 @@ friends.play-history-key	0.3.0		Host friends play history key without co-op node
 rewriter.jump-masked-tbnz	0.3.0		NSO rewriter masked tbnz jump-table recognizer (peanuts-native#856)
 movies.eos-last-time	0.3.0		Movie decoder end-of-stream last frame timestamp fix (peanuts-native#1311)
 kit.guest_vulkan	0.3.0	guest_vulkan,guest_spirv	Guest Vulkan and SPIR-V profile keys preserved in .pnk index overlay (peanuts-native#4010)
+vk.hagi	0.3.0		Hagi Vulkan surfaces and presentation on Android (peanuts-native#2818)
 shader.phyre-compute	0.3.0		PhyreEngine compute shader splitting and translation support
 shader.phyre-kit	0.3.0		PhyreEngine kit shader table support
 reader.vfs3-v1	0.3.0		VFS3 v1 archive reader support
