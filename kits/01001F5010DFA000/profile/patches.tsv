@@ -1,0 +1,9 @@
+format	1
+# 1.1.1 has two render barriers. Each starts at 1 for the coordinator and
+# waits for 1 again after dispatching two helpers. A helper can finish as
+# soon as its queue is unlocked. Count both before publishing either job.
+# Keep the second queue mutex argument. Both helpers still run and signal.
+cut	aee8f150dda1b5a838806e1a5ea6827a	0x2ac24e4	08050011	08090011	Render pass 1: count both helpers before waking the first
+cut	aee8f150dda1b5a838806e1a5ea6827a	0x2ac2560	683b41b908050011e00314aa683b01b9	1f2003d51f2003d5e00314aa1f2003d5	Render pass 1: pass the second queue mutex without racing the first completion
+cut	aee8f150dda1b5a838806e1a5ea6827a	0x2ac2b24	08050011	08090011	Render pass 2: count both helpers before waking the first
+cut	aee8f150dda1b5a838806e1a5ea6827a	0x2ac2ba0	683b41b908050011e00315aa683b01b9	1f2003d51f2003d5e00315aa1f2003d5	Render pass 2: pass the second queue mutex without racing the first completion
