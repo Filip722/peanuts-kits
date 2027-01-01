@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/0100b1600e9ae000"
+title_id = "0100B1600E9AE000"
+name = "CARRION"
+version = "1.0.0"
+released = "2026-12-30"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100B1600E9AE000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "0100B1600E9AE000"
+engine = "custom"
+romfs_marker = "Content/Switch/MasterBank.bank"
+
+[builds."1.0.12"]
+main = "8c63dc11b503ff7984c660e5b91d7c55"
+sdk = "2d369d9999e3e10e665106f840ffff9b"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

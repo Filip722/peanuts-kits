@@ -1,0 +1,13 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "AYN Thor Max"
+gpu = "Adreno 740"
+driver = "Turnip A6xx_A7xx_P1-Fix (Mesa 27.0.0-devel git-2648b2059f)"
+game_version = "3.0.2"
+kit_version = "1.0.0"
+app_version = "0.1-bringup"
+status = "playable"
+tested_on = "2026-12-30"
+by = "marcinsz89"
+notes = "Preliminary Devnuts 0.1-bringup (3086b5186177) run with unsigned kit (625.5 s total; 560.5 s rendering-window estimate at >=15 draws/frame from 30.0 s to 590.5 s, followed by 35 s in menu)."

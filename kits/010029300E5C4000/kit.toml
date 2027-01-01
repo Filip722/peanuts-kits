@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/010029300e5c4000"
+title_id = "010029300E5C4000"
+name = "The Stanley Parable: Ultra Deluxe"
+version = "1.0.0"
+released = "2026-12-29"
+authors = ["marcinsz89"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010029300E5C4000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "010029300E5C4000"
+engine = "unity"
+romfs_marker = "Data/StreamingAssets/voice.default"
+
+[builds."1.10"]
+main = "b115edf28dee2c46aa2d647a800aa65f"
+subsdk0 = "a8cb97803f7f442a3b6cce1c7cd4ee4a"
+sdk = "357efc198e728cb5d55265aff304f03c"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
