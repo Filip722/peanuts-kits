@@ -1,0 +1,5 @@
+# kit notes	format 1
+version	1.0.1	2026-12-31	0.2.3
+changed	Memory is given back in the background, to reduce short hitches.	boomerkuigi
+version	1.0.0	2026-12-31	0.2.3
+new	Builds Sunless Sea: Zubmariner Edition 1.0.0.6, with a first profile.	boomerkuigi
