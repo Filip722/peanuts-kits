@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.2.6	2027-01-01	0.2.3
+fixed	In 1.1.1 the game could freeze during a conversation or while exploring.	Filip722
 version	1.2.5	2026-12-31	0.2.3
 fixed	In 1.1.1, pressing A could do nothing on the title screen with a frame rate cap selected.	Filip722
 fixed	Crafting could freeze before the game showed what you made.	Filip722

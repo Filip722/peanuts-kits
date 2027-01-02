@@ -63,6 +63,14 @@ PEANUTS: built on the device and played on an AYN Thor (Adreno 740, Turnip) thro
 
 <!-- PEANUTS --> The [targeted shader split](../../peanuts-docs/development/android/SHADERS.md#targeted-split) for 1.1.1 uses [the observed file list](shader_files.tsv). With the Linux Oodle decoder, it read 1,874 of 19,095 RomFS files and reproduced all 12,851 shader records by package SHA-256.
 
+## Render worker freeze in 1.1.1
+
+In [#567](https://github.com/davdxpx/peanuts-kits/issues/567) the render coordinator was waiting at `main+0x2ac2644`. Its two helpers were already back in their work queues. All three dumps show zero at `x27 + 0x138`, eight bytes into the block printed for the mutex. The coordinator waits for **one**, its own share of the work.
+
+In each of two render passes, the coordinator counted each helper just before waking it. The helpers take the same mutex to subtract one when they finish, but the coordinator added the second helper outside that mutex. If the first helper and the coordinator both read two, their stores can overwrite each other. The last helper can then leave zero or two. With both helpers back in their queues, nobody can change the count.
+
+[The four changes](profile/patches.tsv) reserve both helpers before the first wake in each pass and remove the second increment. Both queues, signals and waits still run. The cuts match the 1.1.1 main build and its original instructions. They apply during Prepare, including for Game owned. The 307-word frame rate plan is unchanged.
+
 ## Android community FPS timing corrections
 
 Android defaults to 60 with a reviewed port of Fl4sh9174's 1.1.1 Dynamic FPS clock. It measures elapsed time through the game's system-tick import, bounds a simulation step to 1/15 second, and replaces two former 1/30-second constants. The game's nanosecond frame period follows the selected target. The source mod's fixed 60 FPS minimum period is replaced by the live cap; 90/120 remain experimental.
