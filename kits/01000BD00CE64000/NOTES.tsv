@@ -1,0 +1,6 @@
+# kit notes	format 1
+known	Needs an app that reads version 3 Unreal paks: the build fails in 0.2.3. Played with the test build core-0.1.7.
+known	Runs at 30 fps by default, as on a Switch. 60 can be picked, but made the test phone very hot.
+known	Loading can pause the picture for a few seconds.
+version	1.0.0	2026-12-31	0.3.0
+new	Builds version 0.4.	pwnguino

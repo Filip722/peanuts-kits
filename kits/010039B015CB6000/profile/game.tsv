@@ -44,7 +44,7 @@ pool_giveback	async
 # ---- Frame rate ----
 # Display-paced 30 and 60 fps caps, starting at 60. About 12 minutes at 60 ran at 59.0 fps, and the player found the game's speed normal, by eye.
 # Game owned keeps the game's own pacing (present interval 2, 30 fps). The 30 cap has not run
-fps_limit	60
+# No fps_limit: app 0.2.3 then starts at 60 and paces by the display. With fps_limit 60 and no present_interval display (kit 1.0.1) it does not, and no cap is applied
 fps_limit_present	1
 fps_modes	30,60
 

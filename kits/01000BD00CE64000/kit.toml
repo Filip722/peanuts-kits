@@ -1,0 +1,36 @@
+format = "pnk/1"
+id = "peanuts/01000bd00ce64000"
+title_id = "01000BD00CE64000"
+name = "Vampyr"
+version = "1.0.0"
+released = "2026-12-31"
+authors = ["pwnguino"]
+license = "GPL-3.0-only"
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/01000BD00CE64000"
+
+[abi]
+core_api = 2
+min_app = "0.3.0"
+needs = ["archives.ue-pak-v3"]
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "01000BD00CE64000"
+engine = "ue4"
+romfs_marker = "AVGame/Content/Paks/GameA.pak"
+
+[builds."0.4"]
+main = "e417100ffeefd1deb62edffc312a7dc0"
+sdk = "3ae34e689d7a35f13cbf42bfd672af8b"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false

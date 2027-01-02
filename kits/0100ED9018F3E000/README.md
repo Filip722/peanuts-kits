@@ -39,7 +39,8 @@ On a PC all 21,773 translate, and the 27,123 SPIR-V modules are valid for `spirv
   it was still growing slowly (+5.01 GB early on, +5.77 GB about 15 minutes in). The 10-minute run at 60 fps reached
   +7.02 GB.
 - **Frame rate:** Game owned keeps the game's own pacing: present interval 2 (30 fps) in play, interval 1 (60 fps) for short stretches. Since kit 1.1.1 the game
-  starts at the 30 fps cap (1.1.0 started at 60, the app's default for a kit without `fps_limit`), and Game owned is a choice. Kit 1.1.0 also
+  starts at the 30 fps cap (1.1.0 started at 60, the app's default for a kit without `fps_limit`), and Game owned is a choice. In 1.1.1 the caps
+  did nothing (no `present_interval display` beside `fps_limit`, so app 0.2.3 does not pace by the display); 1.1.2 adds it, as Good Job! has. Kit 1.1.0 also
   offers 30 and 60 fps caps, paced by the display and marked experimental. At 60: median frame 16.61 ms, p95 17.2 ms, with short hitches from the pool placements
   below. After about 10 minutes the phone slowed from heat. The player walked at both caps and found both fine, by eye;
   there is no log of the 30 cap.
@@ -67,6 +68,7 @@ On a PC all 21,773 translate, and the 27,123 SPIR-V modules are valid for `spirv
 
 ## Open
 
+- Kit 1.1.2 on a device.
 - Frame times at the 30 fps cap. At 60 fps: game speed against a clock, cutscenes, minigames, timed button presses, and whether the phone settles or slows further after 10 minutes.
 - Kit 1.0.1 in a session longer than 6 minutes.
 - A session longer than 27 minutes, and later areas.

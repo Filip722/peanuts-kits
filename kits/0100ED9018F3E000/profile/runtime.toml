@@ -26,7 +26,7 @@ fps_modes = [
     30,
     60,
 ]
-present_interval = "game"
+present_interval = "display"
 fps_limit_present = true
 fps_hold = true
 fps_owned_default = false

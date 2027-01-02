@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.1.2	2027-01-01	0.2.3
+fixed	The 60 fps choice works again. In 1.1.1 it did nothing. The game still starts at 30 fps.	boomerkuigi
 version	1.1.1	2027-01-01	0.2.3
 fixed	The game starts at 30 fps. 1.1.0 started at 60.	boomerkuigi
 version	1.1.0	2026-12-31	0.2.3

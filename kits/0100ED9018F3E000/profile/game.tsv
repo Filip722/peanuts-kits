@@ -43,7 +43,9 @@ pool_giveback	async
 # ---- Frame rate ----
 # Experimental: display-paced 30 and 60 fps caps, as in Star Ocean The Second Story R (Unity 2021.3). Game owned keeps the game's own pacing (present interval 2, 30 fps, in play).
 # 60 ran for 10 min 40 s at 57.9 fps; the phone slowed from heat in the last minute. The player found walking fine at both caps, by eye; no log of the 30 cap
-# Starts at 30 fps, as in Good Job! (0100B0500FE4E000): without fps_limit the app starts at 60 (kit 1.1.0 did)
+# Starts at 30 fps, as in Good Job! (0100B0500FE4E000): without fps_limit the app starts at 60 (kit 1.1.0 did).
+# present_interval display goes with fps_limit: without it app 0.2.3 does not pace by the display, and no cap is applied (kit 1.1.1)
+present_interval	display
 fps_limit	30
 fps_limit_present	1
 fps_modes	30,60

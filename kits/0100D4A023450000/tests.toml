@@ -1,0 +1,14 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "Xiaomi M2101K6G"
+gpu = "Adreno 618"
+driver = "Turnip Adreno Driver T31v2 (@Mr_Purple_666) (27.0.0-T31v2-1.4.368)"
+game_version = "1.0.2"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "menus"
+tested_on = "2027-01-01"
+log = "https://github.com/davdxpx/peanuts-kits/issues/684"
+by = "aldzifr"
+notes = "Reached menus and manager creation (about 54 s, 1,550 frames on PurpleVK with ZeroFG on, no crashes or failed pipelines; also reported in #677). All UI text renders as solid white/purple rectangles and the 3D preview model is mostly invisible; Adreno 618 PurpleVK reports compute-only subgroups (4 shaders rewritten)."

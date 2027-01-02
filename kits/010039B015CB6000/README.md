@@ -7,7 +7,7 @@ Modules `main`, `subsdk0` (`NintendoSDK_movie`) and `sdk`.
 ## Status
 
 Runs on one phone with Turnip: about 17 minutes at the game's own 30 fps and about 12 minutes at a 60 fps cap with kit 1.0.0, and 10 minutes with kit 1.0.1,
-which sets the depth mode and the 60 fps start in the profile. The player found the game's speed normal at 60, and loading a save, sound and cutscenes good.
+which set the depth mode and, by mistake, a 60 fps start that the app does not apply (Frame rate, below). The player found the game's speed normal at 60, and loading a save, sound and cutscenes good.
 
 ## Builds
 
@@ -27,7 +27,8 @@ The base game alone is not registered.
 - **Memory:** the alias region was mapped up to +8.25 GB, over the survey's 4.375 GB. The layout is the one of THE HOUSE OF THE DEAD: Remake and
   AI: THE SOMNIUM FILES - nirvanA Initiative (both Unity 2020.3): a 16 GB alias region, address space only. `mem_used` covers the rewritten modules (84 MB).
 - **Frame rate:** the game asks for present interval 2 (30 fps). The kit starts at a 60 fps cap paced by the display, marked experimental; 30 and Game owned
-  are choices. At 60: median frame 16.6 ms. Game speed was judged by eye, not timed. The 30 cap has not run.
+  are choices. Kit 1.0.1 had `fps_limit 60`, with which app 0.2.3 does not pace by the display (`optInPresentRate` in `Profile.java`), so its caps did
+  nothing and the game's own 30 stayed. 1.0.2 goes back to the rows of 1.0.0, which the two 60 fps runs used. At 60: median frame 16.6 ms. Game speed was judged by eye, not timed. The 30 cap has not run.
   The public FPSLocker patch for this build changes only the frame times that the game's dynamic resolution aims for; this kit has no such patch.
 - **Long frames:** after the first two minutes, 64 in the 30 fps run (56 over 40 ms) and 271 in the 60 fps run (107 over 40 ms, 38 over 100 ms).
   In the longest ones the game's own main thread was busy.
@@ -48,5 +49,6 @@ The same phone, 2027-01-01, kit 1.0.1: 10 minutes by the player's report, no log
 
 ## Open
 
+- Kit 1.0.2 itself has not been run; its frame rate rows are those of 1.0.0.
 - The 30 fps cap, game speed against a clock, and sessions longer than 17 minutes.
 - Qualcomm's driver and other devices: not run.

@@ -1,0 +1,5 @@
+# kit notes	format 1
+version	1.0.1	2027-01-01	0.2.3
+changed	Updated README.md and tests.toml metrics and device details to match the uploaded play logs.	delusional-png	652
+version	1.0.0	2026-12-31	0.2.3
+new	Initial kit for Sam & Max Save the World (2.2.0 / v851968, 60 fps).	delusional-png

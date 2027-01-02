@@ -9,3 +9,17 @@ status = "playable"
 minutes = 10
 tested_on = "2026-12-21"
 notes = "From README.md: Walking and a battle at 30 fps without a crash."
+
+[[device_reports]]
+device = "AYN Odin 3"
+gpu = "Adreno 830"
+driver = "Turnip A8xx P1-Fix (Vulkan 1.4.370)"
+game_version = "1.0.1"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 6
+tested_on = "2027-01-01"
+log = "https://github.com/davdxpx/peanuts-kits/issues/706"
+by = "Gorebalash"
+notes = "Runs at 30 fps (game sets present interval 2), then crashes with SIGSEGV on PthreadWorker (libc.so+0x4d314, svc 0x16 from sdk+0xca1d30) right below a 4 KB MapMemory call both with and without RAM saver (6.1 min and 1.6 min)."
