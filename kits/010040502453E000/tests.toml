@@ -8,6 +8,8 @@ game_version = "v1.5.1"
 kit_version = "1.0.0"
 app_version = "0.1-bringup"
 status = "playable"
+minutes = 9
+log = "https://github.com/user-attachments/files/37080302/010040502453E000-tier-b-evidence.zip"
 tested_on = "2027-01-01"
 by = "marcinsz89"
 notes = "Preliminary Devnuts 0.1-bringup (3086b5186177) cold-cache run with unsigned kit (36,431 frames, 80 dropped, 615.0 s across 123 pace windows / 575.0 s across 115 >=15-draw windows, 60 FPS target median 59.7 FPS, p50/p95 16.71/18.84 ms, GPU busy 3.4 ms median, 340 gfx + 68 cs pipelines with 0 failed, 192 prewarm keys, 0 audio underruns across 164,000 callbacks, 14 atomic save commits, 0 [RED]; stopped by user so digest reports cut_short)."
