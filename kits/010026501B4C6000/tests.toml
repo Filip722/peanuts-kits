@@ -22,3 +22,17 @@ tested_on = "2027-01-01"
 log = "https://github.com/davdxpx/peanuts-kits/issues/611"
 by = "kbk18306-design"
 notes = "Smooth 30 fps for about 15 minutes (25,800 frames, 0 RED lines), then freezes while audio and Opus decoding keep running. Placed memory waited 6.3 s for the GPU around the freeze; needs restart."
+
+[[device_reports]]
+device = "OnePlus CPH2767"
+gpu = "Adreno 829"
+driver = "Qualcomm 0x8034a038 (build 3b1a33a44e, Vulkan 1.4.295)"
+game_version = "1.0.0"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 12
+tested_on = "2027-01-01"
+log = "https://github.com/davdxpx/peanuts-kits/issues/611"
+by = "kbk18306-design"
+notes = "System driver run (17 saves): smooth 30 fps initially, then degrades to under 1 fps after about 9.5 min as footprint hits 5.3 GiB and memory maps reach 30.5k (8 RED command encoder wait lines, 10.9 s placed memory GPU wait) before Android kills it for low memory."

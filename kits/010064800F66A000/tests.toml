@@ -1,0 +1,15 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "nubia NX789J"
+gpu = "Adreno 830"
+driver = "Turnip Gen8 V41 (Vulkan 1.4.370)"
+game_version = "1.0.2"
+kit_version = "1.0.0"
+app_version = "0.2.3"
+status = "ingame"
+minutes = 5
+tested_on = "2027-01-01"
+log = "https://github.com/davdxpx/peanuts-kits/issues/680"
+by = "Madnevil"
+notes = "Plays stably at 30 fps (0 RED lines), but saving fails on both default and custom save folders with fs ftruncate/pwrite errno=9 (EBADF), err::ShowError Result=0x2a2, and 0 save writes; game stays on the Saving dialog when exiting."
