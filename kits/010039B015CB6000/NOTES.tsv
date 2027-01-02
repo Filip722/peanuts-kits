@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.0.2	2027-01-01	0.2.3
+fixed	The 60 fps cap works again. In 1.0.1 it did nothing and the game stayed at 30 fps.	boomerkuigi
 version	1.0.1	2027-01-01	0.2.3
 changed	The 60 fps start is set in the kit, and the depth mode is the one the game uses.	boomerkuigi
 version	1.0.0	2027-01-01	0.2.3
