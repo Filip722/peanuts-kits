@@ -1,0 +1,29 @@
+format = "pnk-tests/1"
+
+[[device_reports]]
+device = "OnePlus CPH2771"
+gpu = "Adreno 829"
+driver = "Turnip Gen8 V41 (Mesa 27.0.0-devel git-da3f9ea9b1)"
+game_version = "0.4"
+kit_version = "0.1.1"
+app_version = "0.3.0.7-core.1.7"
+status = "playable"
+minutes = 20
+log = "https://github.com/user-attachments/files/37066154/runtime-log-01000BD00CE64000-20261231-152544-3a0c325513a24e1ca7b64e2c30aee2b3.zip"
+by = "pwnguino"
+tested_on = "2026-12-31"
+notes = "One session of 30 minutes, at least 20 of them in control by the player's estimate, cutscenes included, at a steady 30 fps, 1x resolution, no frame generation, no crash and no fault seen. Test kit 0.1.1 has the same settings and shaders as 1.0.0."
+
+[[device_reports]]
+device = "OnePlus CPH2771"
+gpu = "Adreno 829"
+driver = "Turnip Gen8 V41 (Mesa 27.0.0-devel git-da3f9ea9b1)"
+game_version = "0.4"
+kit_version = "1.0.0"
+app_version = "0.3.0.7-core.1.7"
+status = "playable"
+minutes = 20
+log = "https://github.com/user-attachments/files/37075484/runtime-log-01000BD00CE64000-20270101-034402-dd2383fa07c4488e810aa97ac76e8658.zip"
+by = "pwnguino"
+tested_on = "2027-01-01"
+notes = "One session of 32 minutes, cutscenes included, at a steady 30 fps, 1x resolution, no frame generation, no crash. Minutes in control are the player's estimate."
