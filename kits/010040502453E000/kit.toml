@@ -1,0 +1,35 @@
+format = "pnk/1"
+id = "peanuts/010040502453e000"
+title_id = "010040502453E000"
+name = "Vampire Crawlers"
+version = "1.0.0"
+released = "2027-01-01"
+license = "GPL-3.0-only"
+authors = ["marcinsz89"]
+source = "https://github.com/davdxpx/peanuts-kits/tree/main/kits/010040502453E000"
+
+[abi]
+core_api = 2
+min_app = "0.2.3"
+profile_schema = 8
+shader_chain = 2
+
+[game]
+program_id = "010040502453E000"
+engine = "unity"
+romfs_marker = "Data/sharedassets0.assets.resS"
+
+[builds."v1.5.1"]
+main = "ee2c9ed5e1cc3e552eb21441cdbb3d1e"
+sdk = "8bfebccd6f5c1392597b364b9ab22a8d"
+status = "supported"
+shaders = "base"
+
+[capabilities]
+runtime_tuning = true
+typed_patches = false
+raw_code_cuts = false
+content_recipes = false
+native_screen_fill = false
+custom_readers = false
+anchors = false
